@@ -23,11 +23,14 @@
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
  * Firmware: fw_min / fw_max as major*100+minor (10.40 -> 1040) from json/payload-firmware.json (per catalog id; only ranges the authors state).
+ * Dependencies: requires / recommends from the repository's ps5-payload.json (fetched by update-db.js) and
+ * json/payload-deps.json (per catalog id; a level given there replaces the project's level), see payload-deps.js.
  */
 
 const fs = require('fs');
 const path = require('path');
 const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
+const { projectItemFor, dependenciesFor, appendDependencies } = require('./payload-deps');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -36,6 +39,7 @@ const ALL_PATH = path.join(JSON_DIR, 'payload_all.json');
 const ICONS_FILE = 'payload_icons.json';
 const PORTS_PATH = path.join(JSON_DIR, 'repo-ports.json'); // { "owner/repo": { port, protocol, ... } }
 const FIRMWARE_PATH = path.join(JSON_DIR, 'payload-firmware.json'); // { "<id>": { fw_min: "4.03", fw_max: "10.40", evidence, url } }
+const DEPS_PATH = path.join(JSON_DIR, 'payload-deps.json'); // { "<id>": { requires: [...], recommends: [...] } }
 const PACKAGES_FILE = 'package_all.json';
 const PACKAGE_ICONS_FILE = 'package_icons.json';
 const PACKAGE_CACHE_PATH = path.join(JSON_DIR, 'package-cache.json'); // { "<asset url>": { kind, ... } | null }
@@ -292,6 +296,7 @@ async function main() {
 
   const seen = new Set();
   const payloads = [];
+  const projectDeps = new Map(); // payload -> matching item of its repository's ps5-payload.json
   const ports = fs.existsSync(PORTS_PATH) ? JSON.parse(fs.readFileSync(PORTS_PATH, 'utf8')) : {};
 
   const firmware = fs.existsSync(FIRMWARE_PATH) ? JSON.parse(fs.readFileSync(FIRMWARE_PATH, 'utf8')) : {};
@@ -350,6 +355,7 @@ async function main() {
         ...(fwNumber(firmware[id]?.fw_max) ? { fw_max: fwNumber(firmware[id].fw_max) } : {}),
         icon_key: own && own.icon ? assetIconKey(own.icon) : iconKey
       });
+      projectDeps.set(payloads[payloads.length - 1], projectItemFor(repo.ps5Payload, asset.name));
     }
   }
 
@@ -391,6 +397,9 @@ async function main() {
     p.icon_key = await p.icon_key;
     if (!p.icon_key) delete p.icon_key;
   }
+  // after icon_key: requires / recommends must be the entries' last keys
+  const curatedDeps = fs.existsSync(DEPS_PATH) ? JSON.parse(fs.readFileSync(DEPS_PATH, 'utf8')) : {};
+  for (const p of payloads) appendDependencies(p, dependenciesFor(p.id, projectDeps.get(p), curatedDeps[p.id], payloads));
   packages.splice(0, packages.length, ...withoutDoubles(packages, payloads));
   packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));

@@ -2,7 +2,7 @@
 
 // node scripts/zip-packages.test.js
 const assert = require('assert');
-const { classify, parseDirectory, findDirectory } = require('./zip-packages');
+const { classify, parseDirectory, findDirectory, CLASSIFY_VERSION } = require('./zip-packages');
 
 const f = (name, size = 10) => ({ name, size });
 
@@ -11,7 +11,7 @@ assert.deepStrictEqual(app, { kind: 'app', title_id: 'PPSA99575', installed_size
 assert.strictEqual(classify([f('PPSA99575/eboot.bin'), f('PPSA99575/readme.txt')]), null, 'no param.json: no app');
 assert.strictEqual(classify([f('app/eboot.bin'), f('app/sce_sys/param.json')]), null, 'the folder must be a title ID');
 assert.strictEqual(classify([f('PPSA00001/eboot.bin'), f('PPSA00001/sce_sys/param.json'), f('PPSA00002/eboot.bin'), f('PPSA00002/sce_sys/param.json')]), null, 'two apps in one zip are left alone');
-assert.deepStrictEqual(classify([f('bin/kstuff.elf', 5), f('README.md', 1)]), { kind: 'payloads', installed_size: 6, elfs: ['bin/kstuff.elf'] }, 'payloads inside');
+assert.deepStrictEqual(classify([f('bin/kstuff.elf', 5), f('README.md', 1)]), { kind: 'payloads', installed_size: 6, elfs: ['bin/kstuff.elf'], v: CLASSIFY_VERSION }, 'payloads inside');
 assert.strictEqual(classify([f('tool.exe'), f('README.md')]), null, 'a PC tool is nothing');
 
 // A zip made by hand: one central directory entry for "a/b.elf" (uncompressed size 7), then the end record.

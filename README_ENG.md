@@ -14,6 +14,7 @@ This is a fork of [nexgen999/PS5-Repository-List](https://github.com/nexgen999/P
 * **Checksums and icons**: SHA-256 from GitHub's asset digest; original icons from [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), otherwise the owner's GitHub avatar (`json/payload_icons.json`).
 * **Ports**: a `port` field (the main port the payload listens on, on the PS5), taken from the READMEs and kept in `json/repo-ports.json`.
 * **Firmware**: `fw_min` / `fw_max` fields (supported PS5 firmware as major*100+minor, 10.40 -> 1040), only where the author states a range; kept with the source of each statement in `json/payload-firmware.json`.
+* **Dependencies**: `requires` / `recommends` lists, see [Dependencies for payload authors](#-dependencies-for-payload-authors).
 * **Options dialog**: new *PS5 Payload Manager* section with all catalog URLs and copy buttons.
 * **English**: English is the default UI language, the Options dialog is translated, English README and workflow.
 * **Automatic upstream sync**: the hourly workflow merges new commits from the original repository before updating the data.
@@ -22,6 +23,39 @@ This is a fork of [nexgen999/PS5-Repository-List](https://github.com/nexgen999/P
 Add a catalog in Payload Manager via **Settings → Manage Sources → Add Source**, e.g. `https://corgan2222.github.io/PS5-Repository-List/json/payload_all.json`:
 
 ![PS5 Payload Manager with the PS5 Payloads catalog](docs/payload-manager.webp)
+
+---
+
+## 🔗 Dependencies for payload authors
+
+A catalog entry can name other payloads it needs (`requires`) or works better with (`recommends`). Payload Manager reads both lists; they are the last keys of the entry. Each item is an object:
+
+| Field | Meaning |
+|---|---|
+| `id` | Catalog entry id, `[a-z0-9._-]`, 1 to 127 characters |
+| `repo` | GitHub `owner/name` of the needed payload |
+| `file` | Asset file name pattern, `*` is the only wildcard, no `/` or `\`; only together with `repo` |
+| `min_version` | Lowest version that works, 1 to 31 characters of `[A-Za-z0-9._+-]` |
+| `order` | `before` (default) or `after`: load the dependency before or after this payload |
+| `note` | Short text for the user, at most 160 characters |
+
+Every item needs `id` or `repo`. With `repo` (and `file`), the builder adds the `id` of the one catalog entry built from that repository whose file name matches; it adds none if several match. An `id` you write is kept. Unknown fields, broken items and items pointing to the entry itself are dropped; at most 8 items per entry, `requires` first.
+
+**In your own repository**: put `ps5-payload.json` in the root of the default branch. `file` picks the release asset it applies to; the first matching item wins:
+
+```json
+{
+  "payloads": [
+    { "file": "my-payload*.elf",
+      "requires": [ { "repo": "EchoStretch/kstuff", "file": "kstuff.elf", "min_version": "1.6" } ],
+      "recommends": [ { "id": "ps5-mvfg-custom", "note": "for the in-game menu" } ] }
+  ]
+}
+```
+
+The file is read on the next hourly run after a push to the repository. A missing or broken file is ignored; it may be at most 64 KiB.
+
+**Curated**: `json/payload-deps.json` in this repository, keyed by entry id, holds the same two lists. A list given there replaces the project's list of the same name as a whole; an empty list removes it.
 
 ---
 
