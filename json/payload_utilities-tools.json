@@ -142,7 +142,7 @@
       "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 250,
+      "stars": 253,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -245,7 +245,7 @@
       "group": "Utilities",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "author": "zerodayofficial",
-      "stars": 157,
+      "stars": 158,
       "fw_min": 600,
       "fw_max": 1360,
       "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
@@ -1380,7 +1380,7 @@
       "group": "Utilities",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "author": "bizkut",
-      "stars": 33,
+      "stars": 32,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {

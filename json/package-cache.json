@@ -1117,19 +1117,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923283242,
+  "installed_size": 923318251,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 40350961,
+  "installed_size": 91437225,
   "elfs": []
  },
  "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
@@ -1861,11 +1861,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-13.1.26-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-Play-FAKE99261-13.1.26.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-Play-FAKE99261-13.1.27.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52020927,

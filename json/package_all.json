@@ -3,6 +3,51 @@
   "icons_url": "package_icons.json",
   "packages": [
     {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-test.zip",
+      "size": 321191151,
+      "installed_size": 923318251,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-11",
+      "version": "v2.6.2-test9",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "c5d688bf14a9268ac4a1b93bbcb61860082a415e92bbed0a5f1e11c96254cba6",
+      "author": "bornaradusin",
+      "stars": 221,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.27.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-Play-FAKE99261-13.1.27.zip",
+      "size": 19909378,
+      "installed_size": 52020927,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-11",
+      "version": "v13.1.27",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "ca07c1d58844f426407dd72091aa7a11fe3fd1320ba45489b0f75ab656746cb8",
+      "author": "phantomptr",
+      "port": 9120,
+      "stars": 1745,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
       "id": "alembic",
       "name": "Alembic",
       "kind": "app",
@@ -114,7 +159,7 @@
       "category": "Networking & Servers",
       "sha256": "0cb83bf0da3df8a10df1f4c7ed95c17db13e6c534eda65c4dfb64eb76ddb85cc",
       "author": "LedyBacer",
-      "stars": 178,
+      "stars": 179,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -158,51 +203,6 @@
       "port": 8086,
       "stars": 26,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.26.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/PS5Upload-Play-FAKE99261-13.1.26.zip",
-      "size": 19909392,
-      "installed_size": 52020927,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-10",
-      "version": "v13.1.26",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "9cf4540fddc744fffb025dcb863c50f96be22a4729e659f9c5079b446eab361c",
-      "author": "phantomptr",
-      "port": 9120,
-      "stars": 1741,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "pc5-ppsa11018-test",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test8/PPSA11018-test.zip",
-      "size": 321172481,
-      "installed_size": 923283242,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-09",
-      "version": "v2.6.2-test8",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "a87e9e18badc19b7a605809f51de3b2a225f9979fb75ed7c8ba3ec53f9dad467",
-      "author": "bornaradusin",
-      "stars": 219,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -320,7 +320,7 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
-      "stars": 103,
+      "stars": 106,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -389,7 +389,7 @@
       "group": "Recomp ports",
       "sha256": "1668a93840396185790f339970733cc15eed889023c3f60f820ef596879e178f",
       "author": "mateo-cogeanu",
-      "stars": 64,
+      "stars": 65,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -414,7 +414,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 621,
+      "stars": 622,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -439,7 +439,7 @@
       "sha256": "bd2b567b92a99f735ea2fea52ae93557c78495b3a1c209cd57c29d64b4863b3c",
       "author": "ThatGuyKalvin",
       "port": 8888,
-      "stars": 89,
+      "stars": 90,
       "icon_key": "7e513b1d1b43d20a2b6b4ea361275f44d238f81e2ebe50e56c8f676793da8ed0"
     },
     {
@@ -596,7 +596,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 44,
+      "stars": 45,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -624,7 +624,7 @@
       "group": "Free shops",
       "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
       "author": "D3ATHLY",
-      "stars": 944,
+      "stars": 945,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -1033,7 +1033,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 478,
+      "stars": 479,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1125,7 +1125,7 @@
       "sha256": "733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
       "author": "saawant12",
       "port": 34177,
-      "stars": 1515,
+      "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1174,7 +1174,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 472,
+      "stars": 473,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1596,7 +1596,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 339,
+      "stars": 340,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -3896,7 +3896,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 840,
+      "stars": 839,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

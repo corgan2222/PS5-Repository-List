@@ -3,6 +3,41 @@
   "icons_url": "payload_icons.json",
   "payloads": [
     {
+      "id": "gta6-free-radio-fm",
+      "name": "PS5 GTA VI Free Radio FM",
+      "filename": "gta6-free-radio-fm.elf",
+      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/gta6-free-radio-fm.elf",
+      "source": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases",
+      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/gta6-free-radio-fm.elf",
+      "description": "Your own music on the radio of GTA VI on a jailbroken PS5: SoundCloud, internet radio, MP3, NAS, Jellyfin and DLNA, with a web page and an in-game menu",
+      "last_update": "2026-12-11",
+      "version": "v0.82",
+      "category": "PPSA38500",
+      "group": "GTA VI",
+      "checksum": "325a6d3054809978a27d2a466d3a2d691b3a5ae4a346d32eff85462e2b6c8851",
+      "author": "corgan2222",
+      "port": 9180,
+      "stars": 1,
+      "icon_key": "3e0c905ec5a169b23b4920c4e22cbbec932d3151e820609c04e46d1e7dfdfeb8"
+    },
+    {
+      "id": "ps5-mvfg-custom",
+      "name": "ps5-mvfg custom (for Free Radio FM)",
+      "filename": "auto-mvfg120_custom_0.10.elf",
+      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/auto-mvfg120_custom_0.10.elf",
+      "source": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases",
+      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/auto-mvfg120_custom_0.10.elf",
+      "description": "ps5-mvfg V0.10 with its auto-launcher, the build the in-game menu of Free Radio FM needs",
+      "last_update": "2026-12-11",
+      "version": "v0.10",
+      "category": "PPSA38500",
+      "group": "GTA VI",
+      "checksum": "f70004481994f5afce14333a473ef86427ce067b024a773c06c369d3e3c69b29",
+      "author": "corgan2222",
+      "stars": 1,
+      "icon_key": "ab597276eb3830b90c98f0e83ea3e9a5492cd5a0820e84c804b91552a2c00328"
+    },
+    {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
       "filename": "ViceTuner_v2.2.0.elf",
@@ -17,7 +52,7 @@
       "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
       "author": "HSgod",
       "port": 6160,
-      "stars": 806,
+      "stars": 807,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -52,7 +87,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1315,
+      "stars": 1321,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -69,7 +104,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 735,
+      "stars": 746,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -86,7 +121,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 735,
+      "stars": 746,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -103,7 +138,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 735,
+      "stars": 746,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
