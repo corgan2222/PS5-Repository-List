@@ -229,7 +229,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 258,
+      "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -248,7 +248,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 258,
+      "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -267,7 +267,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 258,
+      "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -504,7 +504,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 726,
+      "stars": 727,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -525,7 +525,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 726,
+      "stars": 727,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

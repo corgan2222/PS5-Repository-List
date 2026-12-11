@@ -1,21 +1,21 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T16:45:19Z",
+  "updated": "2026-12-11T17:56:19Z",
   "payloads": [
     {
       "id": "ps-export-bridge",
       "name": "ps-export-bridge",
       "filename": "ps5-export-bridge.elf",
-      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.0/ps5-export-bridge.elf",
+      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.1/ps5-export-bridge.elf",
       "source": "https://github.com/corgan2222/ps-export-bridge/releases",
-      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.0/ps5-export-bridge.elf",
+      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.1/ps5-export-bridge.elf",
       "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
       "last_update": "2026-12-11",
-      "version": "v0.50.0",
+      "version": "v0.50.1",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "7138948caff58b1fd5b5a7b3e6f61ec7c9c674eab29cccfee85e73269a647d2b",
+      "checksum": "0fb496c969d5c36f1db789811a9e0910bcfc2684dc85bf3b864dbd4657831f78",
       "author": "corgan2222",
       "port": 9161,
       "stars": 2,
@@ -149,7 +149,7 @@
       "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 253,
+      "stars": 254,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {

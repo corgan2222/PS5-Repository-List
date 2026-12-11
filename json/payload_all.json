@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T16:45:19Z",
+  "updated": "2026-12-11T17:56:19Z",
   "payloads": [
     {
       "id": "gta6-free-radio-fm",
@@ -20,12 +20,12 @@
       "port": 9180,
       "stars": 1,
       "icon_key": "3e0c905ec5a169b23b4920c4e22cbbec932d3151e820609c04e46d1e7dfdfeb8",
-      "recommends": [
+      "requires": [
         {
           "id": "ps5-mvfg-custom",
           "min_version": "0.10",
           "order": "before",
-          "note": "for the in-game menu and the now-playing card"
+          "note": "needed for the in-game menu and the now-playing card"
         }
       ]
     },
@@ -44,7 +44,7 @@
       "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 736,
+      "stars": 737,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -52,15 +52,15 @@
       "id": "ps-export-bridge",
       "name": "ps-export-bridge",
       "filename": "ps5-export-bridge.elf",
-      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.0/ps5-export-bridge.elf",
+      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.1/ps5-export-bridge.elf",
       "source": "https://github.com/corgan2222/ps-export-bridge/releases",
-      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.0/ps5-export-bridge.elf",
+      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.1/ps5-export-bridge.elf",
       "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
       "last_update": "2026-12-11",
-      "version": "v0.50.0",
+      "version": "v0.50.1",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "7138948caff58b1fd5b5a7b3e6f61ec7c9c674eab29cccfee85e73269a647d2b",
+      "checksum": "0fb496c969d5c36f1db789811a9e0910bcfc2684dc85bf3b864dbd4657831f78",
       "author": "corgan2222",
       "port": 9161,
       "stars": 2,
@@ -467,7 +467,7 @@
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "author": "gasb07",
       "port": 8765,
-      "stars": 275,
+      "stars": 276,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -576,7 +576,7 @@
       "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 253,
+      "stars": 254,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -593,7 +593,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1323,
+      "stars": 1324,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -747,7 +747,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 752,
+      "stars": 753,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1",
       "process_names": [
         "auto-ps5-mvfg.elf",
@@ -768,7 +768,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 752,
+      "stars": 753,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -785,7 +785,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 752,
+      "stars": 753,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1726,7 +1726,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 258,
+      "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1745,7 +1745,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 258,
+      "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1764,7 +1764,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 258,
+      "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -3587,7 +3587,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 666,
+      "stars": 668,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -3830,7 +3830,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 726,
+      "stars": 727,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -3851,7 +3851,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 726,
+      "stars": 727,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
