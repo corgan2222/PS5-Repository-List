@@ -14,7 +14,7 @@ This is a fork of [nexgen999/PS5-Repository-List](https://github.com/nexgen999/P
 * **Checksums and icons**: SHA-256 from GitHub's asset digest; original icons from [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), otherwise the owner's GitHub avatar (`json/payload_icons.json`).
 * **Ports**: a `port` field (the main port the payload listens on, on the PS5), taken from the READMEs and kept in `json/repo-ports.json`.
 * **Firmware**: `fw_min` / `fw_max` fields (supported PS5 firmware as major*100+minor, 10.40 -> 1040), only where the author states a range; kept with the source of each statement in `json/payload-firmware.json`.
-* **Dependencies**: `requires` / `recommends` lists, see [Dependencies for payload authors](#-dependencies-for-payload-authors).
+* **Dependencies**: `requires` / `recommends` lists, see [Dependencies for payload authors](#-dependencies-for-payload-authors); `conflicts` and `process_names` likewise.
 * **Options dialog**: new *PS5 Payload Manager* section with all catalog URLs and copy buttons.
 * **English**: English is the default UI language, the Options dialog is translated, English README and workflow.
 * **Automatic upstream sync**: the hourly workflow merges new commits from the original repository before updating the data.
@@ -55,7 +55,21 @@ Every item needs `id` or `repo`. With `repo` (and `file`), the builder adds the 
 
 The file is read on the next hourly run after a push to the repository. A missing or broken file is ignored; it may be at most 64 KiB.
 
-**Curated**: `json/payload-deps.json` in this repository, keyed by entry id, holds the same two lists. A list given there replaces the project's list of the same name as a whole; an empty list removes it.
+**Curated**: `json/payload-deps.json` in this repository, keyed by entry id, holds the same lists. A list given there replaces the project's list of the same name as a whole; an empty list removes it.
+
+**Conflicts**: `conflicts` names payloads that must not run together with this one, two frame generation builds on one game for example. Items are written like `requires` items (`id`, or `repo` with `file`, and `note`); `min_version` and `order` do not apply and are dropped. A conflict counts both ways, so one of the two entries declaring it is enough. At most 8 items. Payload Manager NG then keeps the pair out of one autoload sequence and asks before starting one while the other runs.
+
+```json
+"conflicts": [ { "id": "ps5-mvfg-auto-mvfg120", "note": "Both are ps5-mvfg builds; only one may run." } ]
+```
+
+**Process names**: `process_names` lists the names the payload's processes run under when they differ from its file name, an auto-launcher and the payload it starts for example. At most 8 names of 1 to 31 characters of `[A-Za-z0-9._-]`. Payload Manager NG then shows the payload as running.
+
+```json
+"process_names": [ "auto-ps5-mvfg.elf", "ps5-mvfg.elf" ]
+```
+
+Both lists come after `requires` and `recommends`, as the last keys of the entry. A Payload Manager that does not know them skips them.
 
 ---
 

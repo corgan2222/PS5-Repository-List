@@ -3,5 +3,15 @@
     "recommends": [
       { "id": "ps5-mvfg-custom", "min_version": "0.10", "order": "before", "note": "for the in-game menu and the now-playing card" }
     ]
+  },
+  "ps5-mvfg-custom": {
+    "conflicts": [
+      { "id": "ps5-mvfg-auto-mvfg120", "note": "Both are ps5-mvfg builds; only one may run." },
+      { "id": "ps5-mvfg-mvfg120", "note": "Both are ps5-mvfg builds; only one may run." }
+    ],
+    "process_names": ["auto-ps5-mvfg.elf", "ps5-mvfg.elf"]
+  },
+  "ps5-mvfg-auto-mvfg120": {
+    "process_names": ["auto-ps5-mvfg.elf", "ps5-mvfg.elf"]
   }
 }

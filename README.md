@@ -14,7 +14,7 @@ Ce dépôt est un fork de [nexgen999/PS5-Repository-List](https://github.com/nex
 * **Checksums et icônes** : SHA-256 issu du digest GitHub ; icônes originales de [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), sinon l'avatar GitHub du propriétaire (`json/payload_icons.json`).
 * **Ports** : champ `port` (port d'écoute principal du payload sur la PS5), relevé dans les README et maintenu dans `json/repo-ports.json`.
 * **Firmware** : champs `fw_min` / `fw_max` (firmware PS5 pris en charge, majeur*100+mineur, 10.40 -> 1040), uniquement quand l'auteur indique une plage ; maintenus avec la source de chaque indication dans `json/payload-firmware.json`.
-* **Dépendances** : listes `requires` / `recommends`, voir [Dépendances pour les auteurs de payloads](#-dépendances-pour-les-auteurs-de-payloads).
+* **Dépendances** : listes `requires` / `recommends`, voir [Dépendances pour les auteurs de payloads](#-dépendances-pour-les-auteurs-de-payloads) ; de même `conflicts` et `process_names`.
 * **Fenêtre Options** : nouvelle section *PS5 Payload Manager* avec toutes les URL des catalogues et des boutons de copie.
 * **Anglais** : l'anglais est la langue par défaut de l'interface, la fenêtre Options est traduite, README et workflow en anglais.
 * **Synchronisation automatique avec l'upstream** : le workflow horaire fusionne les nouveaux commits du dépôt original avant de mettre à jour les données.
@@ -55,7 +55,21 @@ Chaque élément a besoin de `id` ou de `repo`. Avec `repo` (et `file`), le gén
 
 Le fichier est lu au prochain passage horaire après un push sur le dépôt. Un fichier absent ou invalide est ignoré ; il fait 64 Kio au plus.
 
-**Liste maintenue ici** : `json/payload-deps.json` dans ce dépôt, indexé par id d'entrée, contient les deux mêmes listes. Une liste donnée là remplace en entier la liste du même nom du projet ; une liste vide la supprime.
+**Liste maintenue ici** : `json/payload-deps.json` dans ce dépôt, indexé par id d'entrée, contient les mêmes listes. Une liste donnée là remplace en entier la liste du même nom du projet ; une liste vide la supprime.
+
+**Conflits** : `conflicts` nomme les payloads qui ne doivent pas tourner en même temps que celui-ci, par exemple deux builds de génération d'images sur un même jeu. Les éléments s'écrivent comme ceux de `requires` (`id`, ou `repo` avec `file`, et `note`) ; `min_version` et `order` ne s'appliquent pas et sont retirés. Un conflit vaut dans les deux sens : il suffit qu'une des deux entrées le déclare. 8 éléments au plus. Payload Manager NG garde alors la paire hors d'une même séquence d'autoload et demande avant d'en lancer un pendant que l'autre tourne.
+
+```json
+"conflicts": [ { "id": "ps5-mvfg-auto-mvfg120", "note": "Both are ps5-mvfg builds; only one may run." } ]
+```
+
+**Noms de processus** : `process_names` liste les noms sous lesquels tournent les processus du payload quand ils diffèrent du nom de fichier, par exemple un lanceur automatique et le payload qu'il démarre. 8 noms au plus, de 1 à 31 caractères `[A-Za-z0-9._-]`. Payload Manager NG affiche alors le payload comme lancé.
+
+```json
+"process_names": [ "auto-ps5-mvfg.elf", "ps5-mvfg.elf" ]
+```
+
+Les deux listes viennent après `requires` et `recommends`, comme dernières clés de l'entrée. Un Payload Manager qui ne les connaît pas les ignore.
 
 ---
 

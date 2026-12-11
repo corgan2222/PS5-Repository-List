@@ -23,7 +23,7 @@
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
  * Firmware: fw_min / fw_max as major*100+minor (10.40 -> 1040) from json/payload-firmware.json (per catalog id; only ranges the authors state).
- * Dependencies: requires / recommends from the repository's ps5-payload.json (fetched by update-db.js) and
+ * Dependencies: requires / recommends / conflicts and process_names from the repository's ps5-payload.json (fetched by update-db.js) and
  * json/payload-deps.json (per catalog id; a level given there replaces the project's level), see payload-deps.js.
  */
 
@@ -397,7 +397,7 @@ async function main() {
     p.icon_key = await p.icon_key;
     if (!p.icon_key) delete p.icon_key;
   }
-  // after icon_key: requires / recommends must be the entries' last keys
+  // after icon_key: requires / recommends / conflicts / process_names must be the entries' last keys
   const curatedDeps = fs.existsSync(DEPS_PATH) ? JSON.parse(fs.readFileSync(DEPS_PATH, 'utf8')) : {};
   for (const p of payloads) appendDependencies(p, dependenciesFor(p.id, projectDeps.get(p), curatedDeps[p.id], payloads));
   packages.splice(0, packages.length, ...withoutDoubles(packages, payloads));
