@@ -14,6 +14,7 @@ Ce dépôt est un fork de [nexgen999/PS5-Repository-List](https://github.com/nex
 * **Checksums et icônes** : SHA-256 issu du digest GitHub ; icônes originales de [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror), sinon l'avatar GitHub du propriétaire (`json/payload_icons.json`).
 * **Ports** : champ `port` (port d'écoute principal du payload sur la PS5), relevé dans les README et maintenu dans `json/repo-ports.json`.
 * **Firmware** : champs `fw_min` / `fw_max` (firmware PS5 pris en charge, majeur*100+mineur, 10.40 -> 1040), uniquement quand l'auteur indique une plage ; maintenus avec la source de chaque indication dans `json/payload-firmware.json`.
+* **Dépendances** : listes `requires` / `recommends`, voir [Dépendances pour les auteurs de payloads](#-dépendances-pour-les-auteurs-de-payloads).
 * **Fenêtre Options** : nouvelle section *PS5 Payload Manager* avec toutes les URL des catalogues et des boutons de copie.
 * **Anglais** : l'anglais est la langue par défaut de l'interface, la fenêtre Options est traduite, README et workflow en anglais.
 * **Synchronisation automatique avec l'upstream** : le workflow horaire fusionne les nouveaux commits du dépôt original avant de mettre à jour les données.
@@ -22,6 +23,39 @@ Ce dépôt est un fork de [nexgen999/PS5-Repository-List](https://github.com/nex
 Ajoutez un catalogue dans Payload Manager via **Settings → Manage Sources → Add Source**, par ex. `https://corgan2222.github.io/PS5-Repository-List/json/payload_all.json` :
 
 ![PS5 Payload Manager avec le catalogue PS5 Payloads](docs/payload-manager.webp)
+
+---
+
+## 🔗 Dépendances pour les auteurs de payloads
+
+Une entrée du catalogue peut nommer d'autres payloads dont elle a besoin (`requires`) ou qui l'améliorent (`recommends`). Payload Manager lit les deux listes ; ce sont les dernières clés de l'entrée. Chaque élément est un objet :
+
+| Champ | Signification |
+|---|---|
+| `id` | Id d'une entrée du catalogue, `[a-z0-9._-]`, 1 à 127 caractères |
+| `repo` | `owner/name` GitHub du payload requis |
+| `file` | Motif du nom de fichier de l'asset, `*` est le seul joker, sans `/` ni `\` ; uniquement avec `repo` |
+| `min_version` | Plus petite version qui fonctionne, 1 à 31 caractères parmi `[A-Za-z0-9._+-]` |
+| `order` | `before` (par défaut) ou `after` : charger la dépendance avant ou après ce payload |
+| `note` | Court texte pour l'utilisateur, 160 caractères au plus |
+
+Chaque élément a besoin de `id` ou de `repo`. Avec `repo` (et `file`), le générateur ajoute l'`id` de l'unique entrée du catalogue construite depuis ce dépôt dont le nom de fichier correspond ; il n'en ajoute aucun si plusieurs correspondent. Un `id` écrit par l'auteur est conservé. Les champs inconnus, les éléments invalides et ceux qui pointent vers l'entrée elle-même sont retirés ; 8 éléments au plus par entrée, `requires` d'abord.
+
+**Dans votre propre dépôt** : placez `ps5-payload.json` à la racine de la branche par défaut. `file` choisit l'asset de la release concerné ; le premier élément qui correspond l'emporte :
+
+```json
+{
+  "payloads": [
+    { "file": "my-payload*.elf",
+      "requires": [ { "repo": "EchoStretch/kstuff", "file": "kstuff.elf", "min_version": "1.6" } ],
+      "recommends": [ { "id": "ps5-mvfg-custom", "note": "for the in-game menu" } ] }
+  ]
+}
+```
+
+Le fichier est lu au prochain passage horaire après un push sur le dépôt. Un fichier absent ou invalide est ignoré ; il fait 64 Kio au plus.
+
+**Liste maintenue ici** : `json/payload-deps.json` dans ce dépôt, indexé par id d'entrée, contient les deux mêmes listes. Une liste donnée là remplace en entier la liste du même nom du projet ; une liste vide la supprime.
 
 ---
 
