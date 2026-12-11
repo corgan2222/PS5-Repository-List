@@ -609,7 +609,15 @@
     "protocol": "tcp",
     "purpose": "AVA1 encrypted upload connection",
     "confidence": "medium",
-    "evidence": "AVA1 (Noise-encrypted, port 9120) / payload/ps5upload.elf"
+    "evidence": "AVA1 (Noise-encrypted, port 9120) / payload/ps5upload.elf",
+    "more": [
+      {
+        "port": 9115,
+        "purpose": "package installer",
+        "protocol": "tcp",
+        "evidence": "PS5Upload's own port list on the PS5 (11.12.26)"
+      }
+    ]
   },
   "pharaoh2k/ps5debug-ng": {
     "port": 744,

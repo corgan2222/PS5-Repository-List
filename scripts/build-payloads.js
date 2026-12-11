@@ -21,7 +21,8 @@
  * Group: readable name of the repository's list category in repos-config.json (e.g. "Fan & cooling"), on payloads and packages.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs); further named
- *   ports (`more` there) become `ports: [{ port, name }]`, the entry's last key, see payload-ports.js.
+ *   ports (`more` there) become `ports: [{ port, name, protocol? }]`, the entry's last key, see payload-ports.js.
+ *   A protocol other than http goes along: `port_protocol` next to `port`, `protocol` in a further port.
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
  * Firmware: fw_min / fw_max as major*100+minor (10.40 -> 1040) from json/payload-firmware.json (per catalog id; only ranges the authors state).
  * updated: top-level, when a catalog's content last changed (stars excluded), see catalog-updated.js.
@@ -34,7 +35,7 @@ const path = require('path');
 const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
 const { projectItemFor, dependenciesFor, appendDependencies } = require('./payload-deps');
 const { withUpdated } = require('./catalog-updated');
-const { extraPorts, appendPorts } = require('./payload-ports');
+const { extraPorts, appendPorts, portProtocolField } = require('./payload-ports');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -363,7 +364,8 @@ async function main() {
         ...groupField(repo),
         checksum,
         author: repo.owner,
-        ...(ports[repoKey(repo.htmlUrl)] && !(own && own.port === false) ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
+        ...(ports[repoKey(repo.htmlUrl)] && !(own && own.port === false)
+          ? { port: ports[repoKey(repo.htmlUrl)].port, ...portProtocolField(ports[repoKey(repo.htmlUrl)]) } : {}),
         ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
         ...(fwNumber(firmware[id]?.fw_min) ? { fw_min: fwNumber(firmware[id].fw_min) } : {}),
         ...(fwNumber(firmware[id]?.fw_max) ? { fw_max: fwNumber(firmware[id].fw_max) } : {}),
@@ -403,7 +405,7 @@ async function main() {
       ...groupField(repo),
       sha256: (asset.digest || '').replace(/^sha256:/, '') || null, // not hashed here: packages are large
       author: repo.owner,
-      ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port } : {}),
+      ...(ports[repoKey(repo.htmlUrl)] ? { port: ports[repoKey(repo.htmlUrl)].port, ...portProtocolField(ports[repoKey(repo.htmlUrl)]) } : {}),
       ...(Number.isInteger(repo.stars) ? { stars: repo.stars } : {}),
       icon_key: iconKeyFor(repo, mirrorEntry, packageIcons)
     });
