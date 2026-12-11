@@ -1,14 +1,18 @@
 'use strict';
 
 /**
- * Dependencies between catalog entries: `requires` (needed) and `recommends` (useful).
+ * Relations between catalog entries: `requires` (needed), `recommends` (useful) and
+ * `conflicts` (must not run together), plus `process_names` (what the entry's processes
+ * are called when that differs from its file name).
  * Sources: the project's own ps5-payload.json (cached by update-db.js) and the curated
  * json/payload-deps.json. Per level, a curated level replaces the project's level as a whole.
  * Order of work: merge, validate, resolve repo+file to an id, drop self references, cap at MAX_DEPS.
  */
 
-const LEVELS = ['requires', 'recommends'];
+const DEP_LEVELS = ['requires', 'recommends'];
+const LEVELS = [...DEP_LEVELS, 'conflicts', 'process_names'];
 const MAX_DEPS = 8;
+const PROCESS_NAME = /^[A-Za-z0-9._-]{1,31}$/;
 const MAX_NOTE = 160;
 const RE = {
   id: /^[a-z0-9._-]{1,127}$/,
@@ -38,8 +42,9 @@ function mergeLevels(project, curated) {
   return out;
 }
 
-/** A clean dependency object (known keys only, fixed key order), or a string saying why it is malformed. */
-function cleanDep(dep) {
+/** A clean dependency object (known keys only, fixed key order), or a string saying why it is malformed.
+ * A conflict has no load order and no minimum version: those keys are dropped. */
+function cleanDep(dep, level = 'requires') {
   if (!dep || typeof dep !== 'object' || Array.isArray(dep)) return 'not an object';
   const out = {};
   for (const key of ['id', 'repo', 'file', 'min_version']) {
@@ -49,7 +54,8 @@ function cleanDep(dep) {
   }
   if (!out.id && !out.repo) return 'needs id or repo';
   if (out.file && !out.repo) return 'file without repo';
-  if (dep.order !== undefined) {
+  if (level === 'conflicts') delete out.min_version;
+  else if (dep.order !== undefined) {
     if (dep.order !== 'before' && dep.order !== 'after') return 'bad order';
     out.order = dep.order;
   }
@@ -80,6 +86,21 @@ function dependenciesFor(entryId, project, curated, catalog, log = console.warn)
   const out = {};
   let room = MAX_DEPS;
   for (const level of LEVELS) {
+    // Conflicts and process names have limits of their own.
+    if (!DEP_LEVELS.includes(level)) room = MAX_DEPS;
+    if (level === 'process_names') {
+      if (merged[level] === undefined) continue;
+      if (!Array.isArray(merged[level])) { warn(`${level} is not an array, ignored`); continue; }
+      const names = [];
+      for (const name of merged[level]) {
+        if (typeof name !== 'string' || !PROCESS_NAME.test(name)) warn(`process name dropped: ${JSON.stringify(name)}`);
+        else if (names.includes(name)) continue;
+        else if (names.length >= MAX_DEPS) warn(`more than ${MAX_DEPS} process names, ${name} dropped`);
+        else names.push(name);
+      }
+      if (names.length) out[level] = names;
+      continue;
+    }
     if (merged[level] === undefined) continue;
     if (!Array.isArray(merged[level])) {
       warn(`${level} is not an array, ignored`);
@@ -87,7 +108,7 @@ function dependenciesFor(entryId, project, curated, catalog, log = console.warn)
     }
     const list = [];
     for (const raw of merged[level]) {
-      let dep = cleanDep(raw);
+      let dep = cleanDep(raw, level);
       if (typeof dep === 'string') {
         warn(`${level} entry dropped (${dep}): ${JSON.stringify(raw)}`);
         continue;
@@ -113,10 +134,11 @@ function dependenciesFor(entryId, project, curated, catalog, log = console.warn)
 }
 
 /* Payload Manager up to 0.5.x finds an entry's id by a text search for the first "id" in the entry
- * object, so the dependency levels (whose objects carry "id" too) must be the entry's last keys. */
+ * object, so the levels (whose objects carry "id" too) must be the entry's last keys, in LEVELS order.
+ * Payload Manager versions that do not know a level skip it. */
 function appendDependencies(entry, deps) {
   for (const level of LEVELS) delete entry[level];
   return Object.assign(entry, deps);
 }
 
-module.exports = { globMatch, projectItemFor, mergeLevels, cleanDep, dependenciesFor, appendDependencies, MAX_DEPS, MAX_NOTE };
+module.exports = { globMatch, projectItemFor, mergeLevels, cleanDep, dependenciesFor, appendDependencies, LEVELS, MAX_DEPS, MAX_NOTE };

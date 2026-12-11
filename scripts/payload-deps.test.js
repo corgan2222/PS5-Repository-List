@@ -75,4 +75,16 @@ const written = appendDependencies({ requires: [], id: 'radio', name: 'Radio', u
 assert.deepStrictEqual(Object.keys(written), ['id', 'name', 'url', 'icon_key', 'requires', 'recommends'], 'levels last');
 const text = JSON.stringify(written, null, 2);
 assert.strictEqual(/"id": "([^"]*)"/.exec(text)[1], 'radio', 'first "id" is the entry id');
+// conflicts: same references without order and min_version, a cap of their own; process names: kernel names only
+const many8 = Array.from({ length: 8 }, (_, i) => ({ id: `d${i}` }));
+const both = dependenciesFor('mvfg', null, {
+  requires: many8,
+  conflicts: [{ repo: 'EchoStretch/kstuff', file: 'kstuff.elf', order: 'after', min_version: '1', note: 'only one' }, { id: 'mvfg' }],
+  process_names: ['auto-ps5-mvfg.elf', 'ps5-mvfg.elf', 'ps5-mvfg.elf', 'bad name', 7, 'x'.repeat(32)]
+}, catalog, quiet);
+assert.strictEqual(both.requires.length, 8, 'eight requires');
+assert.deepStrictEqual(both.conflicts, [{ id: 'kstuff', repo: 'EchoStretch/kstuff', file: 'kstuff.elf', note: 'only one' }], 'conflict cleaned, resolved, self dropped');
+assert.deepStrictEqual(both.process_names, ['auto-ps5-mvfg.elf', 'ps5-mvfg.elf'], 'process names validated and deduplicated');
+const ordered = appendDependencies({ conflicts: [], id: 'mvfg', icon_key: 'k' }, both);
+assert.deepStrictEqual(Object.keys(ordered), ['id', 'icon_key', 'requires', 'conflicts', 'process_names'], 'conflicts and process names come last');
 console.log('payload-deps: ok');

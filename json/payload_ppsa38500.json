@@ -43,7 +43,21 @@
       "checksum": "f70004481994f5afce14333a473ef86427ce067b024a773c06c369d3e3c69b29",
       "author": "corgan2222",
       "stars": 1,
-      "icon_key": "ab597276eb3830b90c98f0e83ea3e9a5492cd5a0820e84c804b91552a2c00328"
+      "icon_key": "ab597276eb3830b90c98f0e83ea3e9a5492cd5a0820e84c804b91552a2c00328",
+      "conflicts": [
+        {
+          "id": "ps5-mvfg-auto-mvfg120",
+          "note": "Both are ps5-mvfg builds; only one may run."
+        },
+        {
+          "id": "ps5-mvfg-mvfg120",
+          "note": "Both are ps5-mvfg builds; only one may run."
+        }
+      ],
+      "process_names": [
+        "auto-ps5-mvfg.elf",
+        "ps5-mvfg.elf"
+      ]
     },
     {
       "id": "ps5-fpsunlocker-gta6",
@@ -113,7 +127,11 @@
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
       "stars": 747,
-      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1",
+      "process_names": [
+        "auto-ps5-mvfg.elf",
+        "ps5-mvfg.elf"
+      ]
     },
     {
       "id": "ps5-mvfg-fwprobe",
