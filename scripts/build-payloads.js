@@ -23,6 +23,7 @@
  * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
  * Firmware: fw_min / fw_max as major*100+minor (10.40 -> 1040) from json/payload-firmware.json (per catalog id; only ranges the authors state).
+ * updated: top-level, when a catalog's content last changed (stars excluded), see catalog-updated.js.
  * Dependencies: requires / recommends / conflicts and process_names from the repository's ps5-payload.json (fetched by update-db.js) and
  * json/payload-deps.json (per catalog id; a level given there replaces the project's level), see payload-deps.js.
  */
@@ -31,6 +32,7 @@ const fs = require('fs');
 const path = require('path');
 const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
 const { projectItemFor, dependenciesFor, appendDependencies } = require('./payload-deps');
+const { withUpdated } = require('./catalog-updated');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -174,6 +176,15 @@ function writeJson(file, data) {
   const full = path.join(JSON_DIR, file);
   fs.writeFileSync(`${full}.tmp`, JSON.stringify(data, null, 2) + '\n', 'utf8');
   fs.renameSync(`${full}.tmp`, full);
+}
+
+/** A file of json/ as it is now, or null. */
+function readJson(file) {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(JSON_DIR, file), 'utf8'));
+  } catch {
+    return null;
+  }
 }
 
 /** Zip assets of every repository's latest release, classified (zip-packages.js); known ones from the cache. */
@@ -404,10 +415,17 @@ async function main() {
   packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
 
+  // The catalogs as they were, so each keeps its `updated` while its content stays the same.
+  const previousCatalogs = new Map();
+  for (const file of fs.readdirSync(JSON_DIR)) {
+    if (/^(payload|package)_.+\.json$/.test(file) && ![ICONS_FILE, PACKAGE_ICONS_FILE].includes(file)) previousCatalogs.set(file, readJson(file));
+  }
+  const writeCatalog = (file, data) => writeJson(file, withUpdated(data, previousCatalogs.get(file)));
+
   writeJson(ICONS_FILE, { icons: payloadIcons });
   writeJson(PACKAGE_ICONS_FILE, { icons: packageIcons });
-  writeJson('payload_all.json', { name: 'PS5 Payloads', icons_url: ICONS_FILE, payloads });
-  writeJson(PACKAGES_FILE, { name: 'PS5 Packages', icons_url: PACKAGE_ICONS_FILE, packages });
+  writeCatalog('payload_all.json', { name: 'PS5 Payloads', icons_url: ICONS_FILE, payloads });
+  writeCatalog(PACKAGES_FILE, { name: 'PS5 Packages', icons_url: PACKAGE_ICONS_FILE, packages });
 
   const categories = [...new Set(payloads.map((p) => p.category))].sort();
   for (const old of fs.readdirSync(JSON_DIR)) {
@@ -415,7 +433,7 @@ async function main() {
   }
   for (const cat of categories) {
     const list = payloads.filter((p) => p.category === cat);
-    writeJson(`payload_${slug(cat)}.json`, { name: `PS5 Payloads - ${cat}`, icons_url: ICONS_FILE, payloads: list });
+    writeCatalog(`payload_${slug(cat)}.json`, { name: `PS5 Payloads - ${cat}`, icons_url: ICONS_FILE, payloads: list });
     console.log(`  payload_${slug(cat)}.json: ${list.length}`);
   }
 
