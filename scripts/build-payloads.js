@@ -20,7 +20,8 @@
  * Category: mirror category when listed there, otherwise mapped from repos-config category.
  * Group: readable name of the repository's list category in repos-config.json (e.g. "Fan & cooling"), on payloads and packages.
  * Checksum: GitHub asset digest (sha256); else downloaded + hashed, cached via previous payload_all.json.
- * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs).
+ * Port: main port the payload listens on, from json/repo-ports.json (curated from the READMEs); further named
+ *   ports (`more` there) become `ports: [{ port, name }]`, the entry's last key, see payload-ports.js.
  * Stars: GitHub stars of the repository (from repos-database.json), for sorting.
  * Firmware: fw_min / fw_max as major*100+minor (10.40 -> 1040) from json/payload-firmware.json (per catalog id; only ranges the authors state).
  * updated: top-level, when a catalog's content last changed (stars excluded), see catalog-updated.js.
@@ -33,6 +34,7 @@ const path = require('path');
 const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
 const { projectItemFor, dependenciesFor, appendDependencies } = require('./payload-deps');
 const { withUpdated } = require('./catalog-updated');
+const { extraPorts, appendPorts } = require('./payload-ports');
 const crypto = require('crypto');
 
 const JSON_DIR = path.join(__dirname, '../json');
@@ -308,6 +310,7 @@ async function main() {
   const seen = new Set();
   const payloads = [];
   const projectDeps = new Map(); // payload -> matching item of its repository's ps5-payload.json
+  const furtherPorts = new Map(); // payload -> its further ports from repo-ports.json (`more`)
   const ports = fs.existsSync(PORTS_PATH) ? JSON.parse(fs.readFileSync(PORTS_PATH, 'utf8')) : {};
 
   const firmware = fs.existsSync(FIRMWARE_PATH) ? JSON.parse(fs.readFileSync(FIRMWARE_PATH, 'utf8')) : {};
@@ -367,6 +370,8 @@ async function main() {
         icon_key: own && own.icon ? assetIconKey(own.icon) : iconKey
       });
       projectDeps.set(payloads[payloads.length - 1], projectItemFor(repo.ps5Payload, asset.name));
+      // Further ports go to the file that owns the repository's main port, like `port` itself.
+      if (ports[repoKey(repo.htmlUrl)] && !(own && own.port === false)) furtherPorts.set(payloads[payloads.length - 1], extraPorts(ports[repoKey(repo.htmlUrl)], console.warn));
     }
   }
 
@@ -411,6 +416,8 @@ async function main() {
   // after icon_key: requires / recommends / conflicts / process_names must be the entries' last keys
   const curatedDeps = fs.existsSync(DEPS_PATH) ? JSON.parse(fs.readFileSync(DEPS_PATH, 'utf8')) : {};
   for (const p of payloads) appendDependencies(p, dependenciesFor(p.id, projectDeps.get(p), curatedDeps[p.id], payloads));
+  // and `ports` (further ports, the main one is `port`) after them, as the very last key
+  for (const p of payloads) appendPorts(p, furtherPorts.get(p));
   packages.splice(0, packages.length, ...withoutDoubles(packages, payloads));
   packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));

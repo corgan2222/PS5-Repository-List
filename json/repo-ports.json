@@ -103,7 +103,13 @@
     "protocol": "http",
     "purpose": "web page with live values and settings",
     "confidence": "high",
-    "evidence": "`http://<console-ip>:9161` (README)"
+    "evidence": "`http://<console-ip>:9161` (README); 9162 screenshots and videos (README)",
+    "more": [
+      {
+        "port": 9162,
+        "purpose": "screenshots and videos"
+      }
+    ]
   },
   "coru182/ps5-control-hub": {
     "port": 8099,
@@ -234,7 +240,14 @@
       9081,
       8000
     ],
-    "evidence": "Klog server on port 9081 / FTP server on port 1337"
+    "evidence": "Klog server on port 9081 / FTP server on port 1337",
+    "more": [
+      {
+        "port": 9081,
+        "purpose": "klog server",
+        "protocol": "tcp"
+      }
+    ]
   },
   "euphoric-dev/homehider": {
     "port": 8090,
@@ -307,7 +320,14 @@
     "more_ports": [
       2122
     ],
-    "evidence": "built-in FTP share is on port 2122"
+    "evidence": "built-in FTP share is on port 2122",
+    "more": [
+      {
+        "port": 2122,
+        "purpose": "ftp share",
+        "protocol": "ftp"
+      }
+    ]
   },
   "herbrax/chiral-ftp": {
     "port": 2121,
@@ -317,7 +337,14 @@
     "more_ports": [
       2222
     ],
-    "evidence": "SFTP is on port 2222"
+    "evidence": "SFTP is on port 2222",
+    "more": [
+      {
+        "port": 2222,
+        "purpose": "sftp server",
+        "protocol": "sftp"
+      }
+    ]
   },
   "hsgod/ps5-fpsunlocker-gta6": {
     "port": 6160,
@@ -419,7 +446,19 @@
       9113,
       13801
     ],
-    "evidence": "dashboard (default port 17382); Suite TCP/UDP 9113, PKG 13801"
+    "evidence": "dashboard (default port 17382); Suite TCP/UDP 9113, PKG 13801",
+    "more": [
+      {
+        "port": 9113,
+        "purpose": "suite tcp/udp",
+        "protocol": "tcp"
+      },
+      {
+        "port": 13801,
+        "purpose": "pkg",
+        "protocol": "tcp"
+      }
+    ]
   },
   "marice/ps5-exporter": {
     "port": 9100,
@@ -534,7 +573,22 @@
       3232,
       1010
     ],
-    "evidence": "TCP server :744, debug async :755, klog forward :3232, UDP bcast :1010"
+    "evidence": "TCP server :744, debug async :755, klog forward :3232, UDP bcast :1010",
+    "more": [
+      {
+        "port": 755,
+        "purpose": "debug async"
+      },
+      {
+        "port": 3232,
+        "purpose": "klog forward"
+      },
+      {
+        "port": 1010,
+        "purpose": "udp broadcast",
+        "protocol": "udp"
+      }
+    ]
   },
   "owendswang/ps5-aria2": {
     "port": 6800,
@@ -567,7 +621,22 @@
       3232,
       1010
     ],
-    "evidence": "TCP server :744 / debug async :755 / klog forward :3232 / UDP bcast :1010"
+    "evidence": "TCP server :744 / debug async :755 / klog forward :3232 / UDP bcast :1010",
+    "more": [
+      {
+        "port": 755,
+        "purpose": "debug async"
+      },
+      {
+        "port": 3232,
+        "purpose": "klog forward"
+      },
+      {
+        "port": 1010,
+        "purpose": "udp broadcast",
+        "protocol": "udp"
+      }
+    ]
   },
   "pratikhacktr/ps5-phstore": {
     "port": 1903,
@@ -641,7 +710,18 @@
       9077,
       9078
     ],
-    "evidence": "connects on port **9076**; control port, 9077; UDP port 9078"
+    "evidence": "connects on port **9076**; control port, 9077; UDP port 9078",
+    "more": [
+      {
+        "port": 9077,
+        "purpose": "control port"
+      },
+      {
+        "port": 9078,
+        "purpose": "udp port",
+        "protocol": "udp"
+      }
+    ]
   },
   "rodri0x/ps5-acestream": {
     "port": 6880,
@@ -651,7 +731,13 @@
     "more_ports": [
       6878
     ],
-    "evidence": "phone page on :6880 ... serves the usual HTTP API on port 6878"
+    "evidence": "phone page on :6880 ... serves the usual HTTP API on port 6878",
+    "more": [
+      {
+        "port": 6878,
+        "purpose": "acestream http api"
+      }
+    ]
   },
   "s0liton/ps5-romm": {
     "port": 8780,
@@ -690,7 +776,19 @@
       9023,
       9022
     ],
-    "evidence": "connect the frontend to the console IP on TCP port 9020. UDP logs use port 9023; discovery uses UDP port 9022"
+    "evidence": "connect the frontend to the console IP on TCP port 9020. UDP logs use port 9023; discovery uses UDP port 9022",
+    "more": [
+      {
+        "port": 9023,
+        "purpose": "udp logs",
+        "protocol": "udp"
+      },
+      {
+        "port": 9022,
+        "purpose": "discovery",
+        "protocol": "udp"
+      }
+    ]
   },
   "seregonwar/psxterm": {
     "port": 2323,
@@ -825,7 +923,14 @@
     "more_ports": [
       21
     ],
-    "evidence": "Built-in WebUI on port 8080 + anonymous FTP on port 21"
+    "evidence": "Built-in WebUI on port 8080 + anonymous FTP on port 21",
+    "more": [
+      {
+        "port": 21,
+        "purpose": "anonymous ftp",
+        "protocol": "ftp"
+      }
+    ]
   },
   "tsuramatsu1/apr-emu-updater": {
     "port": 6971,
