@@ -920,5 +920,12 @@
     "purpose": "phone/PC file transfer page",
     "confidence": "medium",
     "evidence": "open `http://<ps5-ip>:8080` in any browser"
+  },
+  "lazyboy6791/ps5homescreenmanager": {
+    "port": 9797,
+    "protocol": "http",
+    "purpose": "menu to arrange, hide and rename home screen tiles",
+    "confidence": "high",
+    "evidence": "`http://<PS5-IP>:9797` (README)"
   }
 }
