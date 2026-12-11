@@ -1,7 +1,7 @@
 {
   "gta6-free-radio-fm": {
-    "recommends": [
-      { "id": "ps5-mvfg-custom", "min_version": "0.10", "order": "before", "note": "for the in-game menu and the now-playing card" }
+    "requires": [
+      { "id": "ps5-mvfg-custom", "min_version": "0.10", "order": "before", "note": "needed for the in-game menu and the now-playing card" }
     ]
   },
   "ps5-mvfg-custom": {
