@@ -3,6 +3,13 @@ name: Update repository database
 on:
   schedule:
     - cron: '0 * * * *' # every hour on the hour
+  # A change pushed or merged to main rebuilds the catalogs at once instead of at the next full hour.
+  # The commits this workflow pushes itself use GITHUB_TOKEN, which starts no workflow, so it does not loop.
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
   workflow_dispatch: # manual run from the Actions tab
     inputs:
       force:
