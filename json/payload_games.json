@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T14:10:46Z",
+  "updated": "2026-12-11T16:45:19Z",
   "payloads": [
     {
       "id": "alembic",
@@ -53,7 +53,7 @@
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 377,
+      "stars": 378,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -73,7 +73,7 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 678,
+      "stars": 679,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -282,6 +282,7 @@
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "author": "saawant12",
       "port": 34177,
+      "port_protocol": "tcp",
       "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },

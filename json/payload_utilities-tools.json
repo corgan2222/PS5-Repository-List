@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T15:57:29Z",
+  "updated": "2026-12-11T16:45:19Z",
   "payloads": [
     {
       "id": "ps-export-bridge",
@@ -290,6 +290,7 @@
       "checksum": "cd2c2b3e5b681361a1e195495cefc2f4eed995d961548b9457493daf225dd505",
       "author": "ramalhoboss",
       "port": 9076,
+      "port_protocol": "tcp",
       "stars": 43,
       "fw_min": 1360,
       "fw_max": 1360,
@@ -301,7 +302,8 @@
         },
         {
           "port": 9078,
-          "name": "udp port"
+          "name": "udp port",
+          "protocol": "udp"
         }
       ]
     },
@@ -470,11 +472,13 @@
       "ports": [
         {
           "port": 9113,
-          "name": "suite tcp/udp"
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
         },
         {
           "port": 13801,
-          "name": "pkg"
+          "name": "pkg",
+          "protocol": "tcp"
         }
       ]
     },
@@ -995,7 +999,8 @@
       "ports": [
         {
           "port": 2122,
-          "name": "ftp share"
+          "name": "ftp share",
+          "protocol": "ftp"
         }
       ]
     },
@@ -1021,7 +1026,8 @@
       "ports": [
         {
           "port": 2122,
-          "name": "ftp share"
+          "name": "ftp share",
+          "protocol": "ftp"
         }
       ]
     },
@@ -1352,6 +1358,7 @@
       "checksum": "a550e1494b0f8be3b244f8820ee8d899442d33a936f9ded6203a0318c7afdba8",
       "author": "StonedModder",
       "port": 9877,
+      "port_protocol": "tcp",
       "stars": 8,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },

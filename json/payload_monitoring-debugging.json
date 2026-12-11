@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Monitoring & Debugging",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T15:57:29Z",
+  "updated": "2026-12-11T16:45:19Z",
   "payloads": [
     {
       "id": "ps5-exporter",
@@ -35,7 +35,8 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 244,
+      "port_protocol": "tcp",
+      "stars": 245,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -50,7 +51,8 @@
         },
         {
           "port": 1010,
-          "name": "udp broadcast"
+          "name": "udp broadcast",
+          "protocol": "udp"
         }
       ]
     },
@@ -86,6 +88,7 @@
       "checksum": "4eefe9980649deb3085a8413a8d8b15eccd86c2504ad389467ab83edb9aedf08",
       "author": "seregonwar",
       "port": 2323,
+      "port_protocol": "tcp",
       "stars": 17,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
@@ -104,6 +107,7 @@
       "checksum": "495bdd0f9120e202cf1539a83aff2f7979b0c34afc2ce44eefd1ee6716a2db67",
       "author": "seregonwar",
       "port": 2323,
+      "port_protocol": "tcp",
       "stars": 17,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
@@ -122,16 +126,19 @@
       "checksum": "1bbc659ebc82c309203fbb261666bb3d9802dcd7a20fbee3563f458eedd02b26",
       "author": "seregonwar",
       "port": 9020,
+      "port_protocol": "tcp",
       "stars": 47,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
       "ports": [
         {
           "port": 9023,
-          "name": "udp logs"
+          "name": "udp logs",
+          "protocol": "udp"
         },
         {
           "port": 9022,
-          "name": "discovery"
+          "name": "discovery",
+          "protocol": "udp"
         }
       ]
     },
@@ -150,16 +157,19 @@
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "author": "seregonwar",
       "port": 9020,
+      "port_protocol": "tcp",
       "stars": 47,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
       "ports": [
         {
           "port": 9023,
-          "name": "udp logs"
+          "name": "udp logs",
+          "protocol": "udp"
         },
         {
           "port": 9022,
-          "name": "discovery"
+          "name": "discovery",
+          "protocol": "udp"
         }
       ]
     },
@@ -301,6 +311,7 @@
       "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8",
       "author": "ps5-payload-dev",
       "port": 3232,
+      "port_protocol": "tcp",
       "stars": 34,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
@@ -319,6 +330,7 @@
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "author": "ps5-payload-dev",
       "port": 3232,
+      "port_protocol": "tcp",
       "stars": 34,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-11T15:57:29Z",
+  "updated": "2026-12-11T16:45:19Z",
   "packages": [
     {
       "id": "pc5-ppsa11018-test",
@@ -87,6 +87,7 @@
       "sha256": "4bc91e261a3a41c2b14002da3221eff4bb589406c5c9ea73d6b32e60d194c359",
       "author": "phantomptr",
       "port": 9120,
+      "port_protocol": "tcp",
       "stars": 1749,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
@@ -297,6 +298,7 @@
       "sha256": "6771c08b0c7698235860b17377ef8aa0ba3bdc65801ab4207989fcaa05e37f51",
       "author": "Herbrax",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 18,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
@@ -321,6 +323,7 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
+      "port_protocol": "https",
       "stars": 109,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
@@ -1150,6 +1153,7 @@
       "sha256": "733f075ba5a861b16c5ac1839bc78c106675fa3e01fc744559ce3538962d813c",
       "author": "saawant12",
       "port": 34177,
+      "port_protocol": "tcp",
       "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },

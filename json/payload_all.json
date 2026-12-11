@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T15:57:29Z",
+  "updated": "2026-12-11T16:45:19Z",
   "payloads": [
     {
       "id": "gta6-free-radio-fm",
@@ -75,13 +75,13 @@
     {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.4.11.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.11/bazzite-bootc-loader-v3.4.11.elf",
+      "filename": "bazzite-bootc-loader-v3.4.12.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.12/bazzite-bootc-loader-v3.4.12.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.11/bazzite-bootc-loader-v3.4.11.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.4.12/bazzite-bootc-loader-v3.4.12.elf",
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "last_update": "2026-12-11",
-      "version": "v3.4.11",
+      "version": "v3.4.12",
       "category": "Loaders",
       "group": "Linux",
       "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf",
@@ -155,10 +155,18 @@
       "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
       "author": "phantomptr",
       "port": 9120,
+      "port_protocol": "tcp",
       "stars": 1749,
       "fw_min": 100,
       "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
     },
     {
       "id": "vicetuner",
@@ -242,7 +250,7 @@
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 377,
+      "stars": 378,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -369,7 +377,7 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 678,
+      "stars": 679,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -931,7 +939,8 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "author": "OpenSourcereR-dev",
       "port": 744,
-      "stars": 244,
+      "port_protocol": "tcp",
+      "stars": 245,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -946,7 +955,8 @@
         },
         {
           "port": 1010,
-          "name": "udp broadcast"
+          "name": "udp broadcast",
+          "protocol": "udp"
         }
       ]
     },
@@ -1032,7 +1042,7 @@
       "group": "GTA VI",
       "checksum": "55fd65a72a6e407c873abf25aa959ea0ab1a55b5fee3d2bffec972200339dd94",
       "author": "Kuroosh",
-      "stars": 30,
+      "stars": 31,
       "icon_key": "5302dc89967e1176372a7d1dec7d16354e926cb020822ac216ddda4038e936c3"
     },
     {
@@ -1067,6 +1077,7 @@
       "checksum": "92f379841cf00f1ab813e64a47885c5a3797b0774bec9b631a6577914bcfaa79",
       "author": "seregonwar",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 155,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
@@ -1085,6 +1096,7 @@
       "checksum": "d7eddc1b4ca374d1b4a4ab2aeaad45e13202a1e32fe78722485cc11877388be9",
       "author": "seregonwar",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 155,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
@@ -1103,6 +1115,7 @@
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
       "author": "seregonwar",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 155,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
@@ -1121,6 +1134,7 @@
       "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
       "author": "seregonwar",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 155,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
@@ -1206,6 +1220,7 @@
       "checksum": "4eefe9980649deb3085a8413a8d8b15eccd86c2504ad389467ab83edb9aedf08",
       "author": "seregonwar",
       "port": 2323,
+      "port_protocol": "tcp",
       "stars": 17,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
@@ -1224,6 +1239,7 @@
       "checksum": "495bdd0f9120e202cf1539a83aff2f7979b0c34afc2ce44eefd1ee6716a2db67",
       "author": "seregonwar",
       "port": 2323,
+      "port_protocol": "tcp",
       "stars": 17,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
@@ -1242,6 +1258,7 @@
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "author": "saawant12",
       "port": 34177,
+      "port_protocol": "tcp",
       "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
@@ -1314,6 +1331,7 @@
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "author": "ps5-payload-dev",
       "port": 9021,
+      "port_protocol": "tcp",
       "stars": 214,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
@@ -1351,6 +1369,7 @@
       "checksum": "cd2c2b3e5b681361a1e195495cefc2f4eed995d961548b9457493daf225dd505",
       "author": "ramalhoboss",
       "port": 9076,
+      "port_protocol": "tcp",
       "stars": 43,
       "fw_min": 1360,
       "fw_max": 1360,
@@ -1362,7 +1381,8 @@
         },
         {
           "port": 9078,
-          "name": "udp port"
+          "name": "udp port",
+          "protocol": "udp"
         }
       ]
     },
@@ -1433,16 +1453,19 @@
       "checksum": "1bbc659ebc82c309203fbb261666bb3d9802dcd7a20fbee3563f458eedd02b26",
       "author": "seregonwar",
       "port": 9020,
+      "port_protocol": "tcp",
       "stars": 47,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
       "ports": [
         {
           "port": 9023,
-          "name": "udp logs"
+          "name": "udp logs",
+          "protocol": "udp"
         },
         {
           "port": 9022,
-          "name": "discovery"
+          "name": "discovery",
+          "protocol": "udp"
         }
       ]
     },
@@ -1461,16 +1484,19 @@
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "author": "seregonwar",
       "port": 9020,
+      "port_protocol": "tcp",
       "stars": 47,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
       "ports": [
         {
           "port": 9023,
-          "name": "udp logs"
+          "name": "udp logs",
+          "protocol": "udp"
         },
         {
           "port": 9022,
-          "name": "discovery"
+          "name": "discovery",
+          "protocol": "udp"
         }
       ]
     },
@@ -1674,11 +1700,13 @@
       "ports": [
         {
           "port": 9113,
-          "name": "suite tcp/udp"
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
         },
         {
           "port": 13801,
-          "name": "pkg"
+          "name": "pkg",
+          "protocol": "tcp"
         }
       ]
     },
@@ -1697,6 +1725,7 @@
       "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d",
       "author": "ps5-payload-dev",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 258,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
@@ -1715,6 +1744,7 @@
       "checksum": "50a5d2bb188a825eedce13b4d3ca92f5c6c71852f591f1506860fd30d6f45363",
       "author": "ps5-payload-dev",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 258,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
@@ -1733,6 +1763,7 @@
       "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
       "author": "ps5-payload-dev",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 258,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
@@ -2203,6 +2234,7 @@
       "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
       "author": "Marice",
       "port": 445,
+      "port_protocol": "tcp",
       "stars": 9,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
@@ -2805,6 +2837,7 @@
       "checksum": "3b059dda9333b7f615d7ac9138d74a2563ea617e1f2872a19a6a984aebc458ed",
       "author": "lescanotomas",
       "port": 9070,
+      "port_protocol": "tcp",
       "stars": 4,
       "fw_min": 1360,
       "fw_max": 1360,
@@ -3067,7 +3100,8 @@
       "ports": [
         {
           "port": 2122,
-          "name": "ftp share"
+          "name": "ftp share",
+          "protocol": "ftp"
         }
       ]
     },
@@ -3093,7 +3127,8 @@
       "ports": [
         {
           "port": 2122,
-          "name": "ftp share"
+          "name": "ftp share",
+          "protocol": "ftp"
         }
       ]
     },
@@ -3481,6 +3516,7 @@
       "checksum": "6f13d230916f5278d0a348f767531e1a7ad9a81b410bbb27160d294615bf4b14",
       "author": "drakmor",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 181,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
@@ -3499,6 +3535,7 @@
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
       "author": "drakmor",
       "port": 2121,
+      "port_protocol": "ftp",
       "stars": 181,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
@@ -3792,6 +3829,7 @@
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "author": "drakmor",
       "port": 53,
+      "port_protocol": "dns",
       "stars": 726,
       "fw_min": 100,
       "fw_max": 1360,
@@ -3812,6 +3850,7 @@
       "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
       "author": "drakmor",
       "port": 53,
+      "port_protocol": "dns",
       "stars": 726,
       "fw_min": 100,
       "fw_max": 1360,
@@ -3832,6 +3871,7 @@
       "checksum": "fc91ea233cdbb47acd8087b93d557d9f8a663d0f47cb75908a05a024d07e7efb",
       "author": "ps5-payload-dev",
       "port": 2159,
+      "port_protocol": "tcp",
       "stars": 18,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
@@ -3850,6 +3890,7 @@
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "author": "ps5-payload-dev",
       "port": 2159,
+      "port_protocol": "tcp",
       "stars": 18,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
@@ -3868,6 +3909,7 @@
       "checksum": "7e89c33eb90d44ea4644b80c56c29084d93faf415a9d64f1397a58ac7ca752d8",
       "author": "ps5-payload-dev",
       "port": 3232,
+      "port_protocol": "tcp",
       "stars": 34,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
@@ -3886,6 +3928,7 @@
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "author": "ps5-payload-dev",
       "port": 3232,
+      "port_protocol": "tcp",
       "stars": 34,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
@@ -3904,6 +3947,7 @@
       "checksum": "fa4ccb2587bb61be317df0d001f668b17ebf9b4aafad87acf691b1fb8da0bd2d",
       "author": "ps5-payload-dev",
       "port": 2323,
+      "port_protocol": "telnet",
       "stars": 28,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
@@ -3957,6 +4001,7 @@
       "checksum": "a550e1494b0f8be3b244f8820ee8d899442d33a936f9ded6203a0318c7afdba8",
       "author": "StonedModder",
       "port": 9877,
+      "port_protocol": "tcp",
       "stars": 8,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
@@ -4311,6 +4356,7 @@
       "checksum": "d69081b4a68adcab517c699d8535b17830af41de635d891de4c516b43015610f",
       "author": "Al-Azif",
       "port": 53,
+      "port_protocol": "dns",
       "stars": 46,
       "icon_key": "60a496802315084a77279997b2b138e73dc769aa4cb1404c8c275d2a3b1d1fc1"
     },
@@ -4329,6 +4375,7 @@
       "checksum": "0cf13e1ed87b57ffa4fdcfca5d9afe1572be29b4f632677cedf17657a972d750",
       "author": "Al-Azif",
       "port": 53,
+      "port_protocol": "dns",
       "stars": 46,
       "icon_key": "60a496802315084a77279997b2b138e73dc769aa4cb1404c8c275d2a3b1d1fc1"
     },
