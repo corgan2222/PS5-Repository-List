@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - PPSA38500",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T17:56:19Z",
+  "updated": "2026-12-11T18:08:44Z",
   "payloads": [
     {
       "id": "gta6-free-radio-fm",
@@ -20,12 +20,12 @@
       "port": 9180,
       "stars": 1,
       "icon_key": "3e0c905ec5a169b23b4920c4e22cbbec932d3151e820609c04e46d1e7dfdfeb8",
-      "requires": [
+      "recommends": [
         {
           "id": "ps5-mvfg-custom",
           "min_version": "0.10",
           "order": "before",
-          "note": "needed for the in-game menu and the now-playing card"
+          "note": "for the in-game menu and the now-playing card"
         }
       ]
     },
