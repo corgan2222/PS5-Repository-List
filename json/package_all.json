@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-11T14:10:46Z",
+  "updated": "2026-12-11T15:57:29Z",
   "packages": [
     {
       "id": "pc5-ppsa11018-test",
@@ -74,20 +74,20 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.28.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-Play-FAKE99261-13.1.28.zip",
-      "size": 19909392,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.29.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/PS5Upload-Play-FAKE99261-13.1.29.zip",
+      "size": 19909385,
       "installed_size": 52020927,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-11",
-      "version": "v13.1.28",
+      "version": "v13.1.29",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "e3409124e3a25e57d432f2bd7d4f3d54bcbc38be2c0a7047d4b821bf77d121a7",
+      "sha256": "4bc91e261a3a41c2b14002da3221eff4bb589406c5c9ea73d6b32e60d194c359",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1748,
+      "stars": 1749,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -321,7 +321,7 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
-      "stars": 107,
+      "stars": 109,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -1621,7 +1621,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 340,
+      "stars": 341,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -4275,7 +4275,7 @@
       "group": "Emulators",
       "sha256": "d4e23aa6e511c2d9b7905174b11f0a4a70cf7d0a457ec0a1772b02d5d7e6ea09",
       "author": "StonedModder",
-      "stars": 13,
+      "stars": 14,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {

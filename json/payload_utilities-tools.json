@@ -1,25 +1,31 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T14:10:46Z",
+  "updated": "2026-12-11T15:57:29Z",
   "payloads": [
     {
       "id": "ps-export-bridge",
       "name": "ps-export-bridge",
       "filename": "ps5-export-bridge.elf",
-      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.49.0/ps5-export-bridge.elf",
+      "url": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.0/ps5-export-bridge.elf",
       "source": "https://github.com/corgan2222/ps-export-bridge/releases",
-      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.49.0/ps5-export-bridge.elf",
+      "source_direct": "https://github.com/corgan2222/ps-export-bridge/releases/download/v0.50.0/ps5-export-bridge.elf",
       "description": "PS5 payload that exports live values, games, trophies and captures to Home Assistant (MQTT or integration) and Prometheus",
       "last_update": "2026-12-11",
-      "version": "v0.49.0",
+      "version": "v0.50.0",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "4dda1c41ba66c3dea1b8d44d13d60ca0e91464308fdbdef70ac6e389914ac725",
+      "checksum": "7138948caff58b1fd5b5a7b3e6f61ec7c9c674eab29cccfee85e73269a647d2b",
       "author": "corgan2222",
       "port": 9161,
       "stars": 2,
-      "icon_key": "08cfbabe6aeb0b8d5c5d7644112466c03c5f8970c7d631d6bd1915531eb07334"
+      "icon_key": "08cfbabe6aeb0b8d5c5d7644112466c03c5f8970c7d631d6bd1915531eb07334",
+      "ports": [
+        {
+          "port": 9162,
+          "name": "screenshots and videos"
+        }
+      ]
     },
     {
       "id": "dcord",
@@ -287,7 +293,17 @@
       "stars": 43,
       "fw_min": 1360,
       "fw_max": 1360,
-      "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06"
+      "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06",
+      "ports": [
+        {
+          "port": 9077,
+          "name": "control port"
+        },
+        {
+          "port": 9078,
+          "name": "udp port"
+        }
+      ]
     },
     {
       "id": "ps5-tabshifter",
@@ -450,7 +466,17 @@
       "author": "manos555555",
       "port": 17382,
       "stars": 116,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a"
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg"
+        }
+      ]
     },
     {
       "id": "mirrorpsx",
@@ -965,7 +991,13 @@
       "stars": 21,
       "fw_min": 100,
       "fw_max": 1360,
-      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
+      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790",
+      "ports": [
+        {
+          "port": 2122,
+          "name": "ftp share"
+        }
+      ]
     },
     {
       "id": "tachen-tachen11-00-13-60",
@@ -985,7 +1017,13 @@
       "stars": 21,
       "fw_min": 1100,
       "fw_max": 1360,
-      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
+      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790",
+      "ports": [
+        {
+          "port": 2122,
+          "name": "ftp share"
+        }
+      ]
     },
     {
       "id": "driftcheck5",

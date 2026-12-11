@@ -1,24 +1,24 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T14:10:46Z",
+  "updated": "2026-12-11T15:57:29Z",
   "payloads": [
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.28.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/ps5upload-13.1.28.elf",
+      "filename": "ps5upload-13.1.29.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/ps5upload-13.1.28.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-11",
-      "version": "v13.1.28",
+      "version": "v13.1.29",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "78b0f39a17cc46a8b6b077a7c315cb53d0f8734239c1e910e51391c467794b75",
+      "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1748,
+      "stars": 1749,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
@@ -198,7 +198,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 70,
+      "stars": 71,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {

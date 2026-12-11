@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Monitoring & Debugging",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T14:10:46Z",
+  "updated": "2026-12-11T15:57:29Z",
   "payloads": [
     {
       "id": "ps5-exporter",
@@ -38,7 +38,21 @@
       "stars": 244,
       "fw_min": 300,
       "fw_max": 1360,
-      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
+      "ports": [
+        {
+          "port": 755,
+          "name": "debug async"
+        },
+        {
+          "port": 3232,
+          "name": "klog forward"
+        },
+        {
+          "port": 1010,
+          "name": "udp broadcast"
+        }
+      ]
     },
     {
       "id": "common-fps-for-ps5",
@@ -109,7 +123,17 @@
       "author": "seregonwar",
       "port": 9020,
       "stars": 47,
-      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
+      "ports": [
+        {
+          "port": 9023,
+          "name": "udp logs"
+        },
+        {
+          "port": 9022,
+          "name": "discovery"
+        }
+      ]
     },
     {
       "id": "memdbg-memdbg-ps5",
@@ -127,7 +151,17 @@
       "author": "seregonwar",
       "port": 9020,
       "stars": 47,
-      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
+      "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
+      "ports": [
+        {
+          "port": 9023,
+          "name": "udp logs"
+        },
+        {
+          "port": 9022,
+          "name": "discovery"
+        }
+      ]
     },
     {
       "id": "sprxdump",
