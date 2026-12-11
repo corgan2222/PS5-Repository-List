@@ -1,8 +1,28 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-11T16:45:19Z",
+  "updated": "2026-12-11T18:30:36Z",
   "packages": [
+    {
+      "id": "mega-man-battle-network-cyberworld-endless",
+      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "kind": "app",
+      "title_id": "CWEN00001",
+      "filename": "cyberworld-endless-ps5.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless-ps5.zip",
+      "size": 6446390,
+      "installed_size": 15991720,
+      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "last_update": "2026-12-11",
+      "version": "v0.27.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "edcb1cf77610fd88bbb4a516fc834434d2b3b3417e2ddb7759ab7664e99ecdb8",
+      "author": "saschb2b",
+      "stars": 59,
+      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
     {
       "id": "pc5-ppsa11018-test",
       "name": "PC5",
@@ -88,7 +108,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1749,
+      "stars": 1750,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -418,7 +438,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 624,
+      "stars": 625,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1309,7 +1329,7 @@
       "group": "Emulators",
       "sha256": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
       "author": "darkxex",
-      "stars": 125,
+      "stars": 124,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {

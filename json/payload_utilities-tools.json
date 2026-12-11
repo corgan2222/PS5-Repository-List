@@ -1,8 +1,25 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T17:56:19Z",
+  "updated": "2026-12-11T18:30:36Z",
   "payloads": [
+    {
+      "id": "pldmgr",
+      "name": "Payload Manager NG",
+      "filename": "pldmgr-ng_v0.7.7.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.7/pldmgr-ng_v0.7.7.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.7/pldmgr-ng_v0.7.7.elf",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "last_update": "2026-12-11",
+      "version": "v0.7.7",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "762b13ce8a18f671c2c04f17511df37cbfb6c1ce8716ca2daa2530506f41c15e",
+      "author": "corgan2222",
+      "stars": 2,
+      "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
+    },
     {
       "id": "ps-export-bridge",
       "name": "ps-export-bridge",
@@ -116,23 +133,6 @@
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "pldmgr",
-      "name": "Payload Manager NG",
-      "filename": "pldmgr-ng_v0.7.5.elf",
-      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.5/pldmgr-ng_v0.7.5.elf",
-      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.5/pldmgr-ng_v0.7.5.elf",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "last_update": "2026-12-07",
-      "version": "v0.7.5",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "8fe1cde70d2a15e8d740fbfc7044404531813f9b94949b7a1fac0d8100ea8fbf",
-      "author": "corgan2222",
-      "stars": 2,
-      "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
       "id": "hearbridge-ps5",
