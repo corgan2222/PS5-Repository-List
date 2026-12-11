@@ -1,6 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
+  "updated": "2026-12-11T14:10:46Z",
   "packages": [
     {
       "id": "pc5-ppsa11018-test",
@@ -572,7 +573,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 141,
+      "stars": 142,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1590,7 +1591,7 @@
       "sha256": "7cbc702f18610fc09bd361813a83dd639353c3631b7f796e620539408f395d27",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 80,
+      "stars": 81,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2120,7 +2121,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 916,
+      "stars": 917,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {

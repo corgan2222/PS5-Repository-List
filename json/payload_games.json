@@ -1,6 +1,7 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
+  "updated": "2026-12-11T14:10:46Z",
   "payloads": [
     {
       "id": "alembic",
@@ -351,7 +352,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1730,
+      "stars": 1731,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {

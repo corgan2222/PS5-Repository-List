@@ -1,6 +1,7 @@
 {
   "name": "PS5 Payloads - Monitoring & Debugging",
   "icons_url": "payload_icons.json",
+  "updated": "2026-12-11T14:10:46Z",
   "payloads": [
     {
       "id": "ps5-exporter",
