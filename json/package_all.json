@@ -23,7 +23,7 @@
       "group": "Emulators",
       "sha256": "c5d688bf14a9268ac4a1b93bbcb61860082a415e92bbed0a5f1e11c96254cba6",
       "author": "bornaradusin",
-      "stars": 221,
+      "stars": 222,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -31,17 +31,17 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.27.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-Play-FAKE99261-13.1.27.zip",
-      "size": 19909378,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.28.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-Play-FAKE99261-13.1.28.zip",
+      "size": 19909392,
       "installed_size": 52020927,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-11",
-      "version": "v13.1.27",
+      "version": "v13.1.28",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "ca07c1d58844f426407dd72091aa7a11fe3fd1320ba45489b0f75ab656746cb8",
+      "sha256": "e3409124e3a25e57d432f2bd7d4f3d54bcbc38be2c0a7047d4b821bf77d121a7",
       "author": "phantomptr",
       "port": 9120,
       "stars": 1745,
@@ -226,7 +226,7 @@
       "group": "Emulators",
       "sha256": "7f668ae2ad4d0c0c6fef363d15787d495041497e6fd2ed7cce7b5546aa8530ba",
       "author": "leolobato",
-      "stars": 1147,
+      "stars": 1148,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -1174,7 +1174,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 473,
+      "stars": 474,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {

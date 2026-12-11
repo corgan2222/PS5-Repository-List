@@ -1861,11 +1861,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-13.1.27-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/PS5Upload-Play-FAKE99261-13.1.27.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-13.1.28-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-13.1.28-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-13.1.28-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-13.1.28-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.28/PS5Upload-Play-FAKE99261-13.1.28.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52020927,
