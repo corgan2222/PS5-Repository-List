@@ -1,21 +1,21 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T18:30:36Z",
+  "updated": "2026-12-11T22:05:35Z",
   "payloads": [
     {
       "id": "gta6-free-radio-fm",
       "name": "PS5 GTA VI Free Radio FM",
       "filename": "gta6-free-radio-fm.elf",
-      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/gta6-free-radio-fm.elf",
+      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.83/gta6-free-radio-fm.elf",
       "source": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases",
-      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/gta6-free-radio-fm.elf",
+      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.83/gta6-free-radio-fm.elf",
       "description": "Your own music on the radio of GTA VI on a jailbroken PS5: SoundCloud, internet radio, MP3, NAS, Jellyfin and DLNA, with a web page and an in-game menu",
       "last_update": "2026-12-11",
-      "version": "v0.82",
+      "version": "v0.83",
       "category": "PPSA38500",
       "group": "GTA VI",
-      "checksum": "325a6d3054809978a27d2a466d3a2d691b3a5ae4a346d32eff85462e2b6c8851",
+      "checksum": "ed7b0ae80631862a15e9b3267d3fb34f9b9ec88d5819a846627eaae72ebfd481",
       "author": "corgan2222",
       "port": 9180,
       "stars": 1,
@@ -28,6 +28,24 @@
           "note": "for the in-game menu and the now-playing card"
         }
       ]
+    },
+    {
+      "id": "hearbridge-ps5",
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-1.4.5.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
+      "last_update": "2026-12-11",
+      "version": "v1.4.5",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "b27618d078207db57d6187261184453da0228079158db1081e97ee1404e01fb6",
+      "author": "X-F1REBALL-X",
+      "port": 6767,
+      "stars": 255,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "onionhen",
@@ -51,16 +69,16 @@
     {
       "id": "pldmgr",
       "name": "Payload Manager NG",
-      "filename": "pldmgr-ng_v0.7.7.elf",
-      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.7/pldmgr-ng_v0.7.7.elf",
+      "filename": "pldmgr-ng_v0.7.8.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
       "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.7/pldmgr-ng_v0.7.7.elf",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "last_update": "2026-12-11",
-      "version": "v0.7.7",
+      "version": "v0.7.8",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "762b13ce8a18f671c2c04f17511df37cbfb6c1ce8716ca2daa2530506f41c15e",
+      "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
       "stars": 2,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
@@ -92,13 +110,13 @@
     {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.5.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5/bazzite-bootc-loader-v3.5.elf",
+      "filename": "bazzite-bootc-loader-v3.5.1.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.1/bazzite-bootc-loader-v3.5.1.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5/bazzite-bootc-loader-v3.5.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.1/bazzite-bootc-loader-v3.5.1.elf",
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "last_update": "2026-12-11",
-      "version": "v3.5",
+      "version": "v3.5.1",
       "category": "Loaders",
       "group": "Linux",
       "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf",
@@ -109,16 +127,16 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.11.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/PS5_Cooling_System_Center_v2.11.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.12.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/PS5_Cooling_System_Center_v2.11.0.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-11",
-      "version": "v2.11.0",
+      "version": "v2.12.0",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "checksum": "e73ea130ad1026b4564f1d323e9623fe5498a8216b2b655edb089de253b5fc7e",
+      "checksum": "919c284aa9973578d3fc2e59231af1d94e5417f1c1b67f4a1da96bc6ff51219f",
       "author": "strongt1me",
       "port": 8086,
       "stars": 26,
@@ -130,9 +148,9 @@
       "id": "ps5-mvfg-custom",
       "name": "ps5-mvfg custom (for Free Radio FM)",
       "filename": "auto-mvfg120_custom_0.10.elf",
-      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/auto-mvfg120_custom_0.10.elf",
+      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.83/auto-mvfg120_custom_0.10.elf",
       "source": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases",
-      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.82/auto-mvfg120_custom_0.10.elf",
+      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.83/auto-mvfg120_custom_0.10.elf",
       "description": "ps5-mvfg V0.10 with its auto-launcher, the build the in-game menu of Free Radio FM needs",
       "last_update": "2026-12-11",
       "version": "v0.10",
@@ -160,20 +178,20 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.29.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
+      "filename": "ps5upload-13.1.30.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-11",
-      "version": "v13.1.29",
+      "version": "v13.1.30",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
+      "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1750,
+      "stars": 1752,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -198,7 +216,7 @@
       "category": "PPSA38500",
       "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
       "author": "HSgod",
-      "stars": 809,
+      "stars": 810,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -249,7 +267,7 @@
       "group": "Emulators",
       "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
       "author": "MisterTemaki",
-      "stars": 20,
+      "stars": 21,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -267,7 +285,7 @@
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 378,
+      "stars": 382,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -286,7 +304,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2002,
+      "stars": 2004,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -394,7 +412,7 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 680,
+      "stars": 682,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -466,7 +484,7 @@
       "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 625,
+      "stars": 627,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -560,24 +578,6 @@
       "author": "MisterTemaki",
       "stars": 15,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "hearbridge-ps5",
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.4.4.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
-      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "last_update": "2026-12-06",
-      "version": "v1.4.4",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
-      "author": "X-F1REBALL-X",
-      "port": 6767,
-      "stars": 254,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "vi-patch",
@@ -730,7 +730,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1350,
+      "stars": 1352,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -747,7 +747,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 753,
+      "stars": 755,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1",
       "process_names": [
         "auto-ps5-mvfg.elf",
@@ -768,7 +768,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 753,
+      "stars": 755,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -785,7 +785,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 753,
+      "stars": 755,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1533,7 +1533,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 119,
+      "stars": 118,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -1782,7 +1782,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1730,
+      "stars": 1732,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -4337,7 +4337,7 @@
       "group": "Game dumps",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 306,
+      "stars": 307,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },

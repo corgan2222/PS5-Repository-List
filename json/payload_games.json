@@ -35,7 +35,7 @@
       "group": "Emulators",
       "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
       "author": "MisterTemaki",
-      "stars": 20,
+      "stars": 21,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -53,7 +53,7 @@
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 378,
+      "stars": 382,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -73,7 +73,7 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 680,
+      "stars": 682,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -353,7 +353,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1730,
+      "stars": 1732,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -672,7 +672,7 @@
       "group": "Game dumps",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 306,
+      "stars": 307,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     }
