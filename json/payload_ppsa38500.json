@@ -60,21 +60,19 @@
       ]
     },
     {
-      "id": "ps5-fpsunlocker-gta6",
-      "name": "ps5-fpsunlocker-gta6",
+      "id": "vicetuner",
+      "name": "ViceTuner",
       "filename": "ViceTuner_v2.2.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
-      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "last_update": "2026-12-09",
       "version": "v2.2.0",
       "category": "PPSA38500",
-      "group": "GTA VI",
       "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
       "author": "HSgod",
-      "port": 6160,
-      "stars": 807,
+      "stars": 809,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -109,7 +107,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1323,
+      "stars": 1322,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -126,7 +124,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 747,
+      "stars": 748,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1",
       "process_names": [
         "auto-ps5-mvfg.elf",
@@ -147,7 +145,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 747,
+      "stars": 748,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -164,7 +162,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 747,
+      "stars": 748,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {

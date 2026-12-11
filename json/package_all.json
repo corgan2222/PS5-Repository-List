@@ -23,7 +23,7 @@
       "group": "Emulators",
       "sha256": "c5d688bf14a9268ac4a1b93bbcb61860082a415e92bbed0a5f1e11c96254cba6",
       "author": "bornaradusin",
-      "stars": 222,
+      "stars": 223,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -44,7 +44,7 @@
       "sha256": "e3409124e3a25e57d432f2bd7d4f3d54bcbc38be2c0a7047d4b821bf77d121a7",
       "author": "phantomptr",
       "port": 9120,
-      "stars": 1745,
+      "stars": 1747,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -95,7 +95,7 @@
       "category": "Utilities & Tools",
       "sha256": "fd8e4ca927354433e2b967d0c5841b985e1f1d9c28db69dbde241539b796b6b5",
       "author": "abhi245y",
-      "stars": 45,
+      "stars": 46,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -320,7 +320,7 @@
       "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
       "author": "Darkatek7",
       "port": 47990,
-      "stars": 106,
+      "stars": 107,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -414,7 +414,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 622,
+      "stars": 623,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -527,6 +527,30 @@
       "author": "dragonscales123",
       "stars": 3,
       "icon_key": "f2681e56af5bc8475a2eafe3384347fc4f71f886d51a5fc66178e2ecf1a01834"
+    },
+    {
+      "id": "ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "kind": "app",
+      "title_id": "PPSA97979",
+      "filename": "PPSA97979.zip",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/PPSA97979.zip",
+      "size": 1140226,
+      "installed_size": 3475011,
+      "elfs": [
+        "PPSA97979/assets/HomeScreenManager.elf"
+      ],
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "last_update": "2026-12-04",
+      "version": "v2.3",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "8734fe4923891ef362ba7a58966c8186f3910ad1cf876121517109bcdf1d9420",
+      "author": "lazyboy6791",
+      "port": 9797,
+      "stars": 17,
+      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
       "id": "rommps",
@@ -677,7 +701,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 156,
+      "stars": 157,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1326,7 +1350,7 @@
       "group": "Emulators",
       "sha256": "0e0da671d1d9d41b8e9c2a51ed72ddd9262bac113abaa8eab2585569550e1563",
       "author": "ZiZc3",
-      "stars": 224,
+      "stars": 225,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {

@@ -1620,6 +1620,15 @@
    "PPSA99403/store-worker.elf"
   ]
  },
+ "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/PPSA97979.zip": {
+  "kind": "app",
+  "title_id": "PPSA97979",
+  "installed_size": 3475011,
+  "elfs": [
+   "PPSA97979/assets/HomeScreenManager.elf"
+  ]
+ },
+ "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/font_collection.zip": null,
  "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-kit-0.44.zip": null,
  "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-ps5-0.14.0-beta.2.zip": {
   "kind": "app",

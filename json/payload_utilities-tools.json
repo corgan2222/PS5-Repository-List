@@ -15,7 +15,7 @@
       "category": "Utilities & Tools",
       "checksum": "e7d4007c200a4b1f4aa1ba1c7d645eef00444ee9bf4adc52b997c99a8cc02071",
       "author": "abhi245y",
-      "stars": 45,
+      "stars": 46,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -162,6 +162,24 @@
       "port": 1000,
       "stars": 25,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "filename": "HomeScreenManager.elf",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/HomeScreenManager.elf",
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
+      "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/HomeScreenManager.elf",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "last_update": "2026-12-04",
+      "version": "v2.3",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "3ce423d5b0aed089a7054f34c98781a95b68f3208b0d601723167234e95e339b",
+      "author": "lazyboy6791",
+      "port": 9797,
+      "stars": 17,
+      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
       "id": "octet-octet-2-2-0",
