@@ -288,6 +288,10 @@ async function fetchRepoData(rawUrl, cacheCandidate, nowIso) {
   let readme;
   let recentCommits;
   let readmeFetchedAt;
+  // ps5-payload.json: fetched with the README (pushed_at changed), or once for an entry cached before it existed.
+  const ps5Payload = reuseCache && cacheCandidate.ps5Payload !== undefined
+    ? cacheCandidate.ps5Payload
+    : await fetchProjectFile(repoBase, `${owner}/${repoName}`);
 
   if (reuseCache) {
     readme = cacheCandidate.readme || '';
@@ -317,12 +321,40 @@ async function fetchRepoData(rawUrl, cacheCandidate, nowIso) {
 
   console.log(`[${reuseCache ? 'cache' : 'api  '}] ${repoData.full_name} (${Date.now() - startedAt} ms)`);
 
-  return { owner, repoData, readme, readmeFetchedAt, recentCommits, latestRelease, hasNewCommitsAlert };
+  return { owner, repoData, readme, readmeFetchedAt, recentCommits, latestRelease, hasNewCommitsAlert, ps5Payload };
+}
+
+const PROJECT_FILE_MAX = 64 * 1024;
+
+/**
+ * The repository's ps5-payload.json (dependencies of its payloads, read by build-payloads.js):
+ * `{ payloads: [...] }`, null when there is none, undefined when it could not be read (tried again next run).
+ * Contents API rather than raw.githubusercontent.com: same token, retries and rate-limit handling as the
+ * README request, and it reads the default branch; one request per changed repository is well within the quota.
+ */
+async function fetchProjectFile(repoBase, name) {
+  let text;
+  try {
+    text = await getText(`${repoBase}/contents/ps5-payload.json`, 'application/vnd.github.raw+json');
+  } catch (error) {
+    console.warn(`ps5-payload.json of ${name} not read (tried again next run): ${error.message}`);
+    return undefined;
+  }
+  if (text === null) return null; // 404: the normal case, no file
+  try {
+    if (Buffer.byteLength(text) > PROJECT_FILE_MAX) throw new Error(`larger than ${PROJECT_FILE_MAX} bytes`);
+    const data = JSON.parse(text);
+    if (!data || !Array.isArray(data.payloads)) throw new Error('no "payloads" array');
+    return { payloads: data.payloads };
+  } catch (error) {
+    console.warn(`ps5-payload.json of ${name} ignored: ${error.message}`);
+    return null;
+  }
 }
 
 /** Construit l'entrée de sortie d'UNE ligne de config (catégorie, notes, id propres). */
 function buildRepoEntry(shared, item, previousEntry, nowIso) {
-  const { owner, repoData, readme, readmeFetchedAt, recentCommits, latestRelease, hasNewCommitsAlert } = shared;
+  const { owner, repoData, readme, readmeFetchedAt, recentCommits, latestRelease, hasNewCommitsAlert, ps5Payload } = shared;
 
   return {
     id: (previousEntry && previousEntry.id) || `repo-${Date.now()}-${++syntheticIdCounter}`,
@@ -350,6 +382,7 @@ function buildRepoEntry(shared, item, previousEntry, nowIso) {
     hasNewCommitsAlert,
     recentCommits,
     latestRelease,
+    ps5Payload,
     lastCheckedAt: nowIso
   };
 }
