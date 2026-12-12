@@ -6,6 +6,13 @@
     "confidence": "high",
     "evidence": "`http://<console-ip>:7733`"
   },
+  "4beemaster/archivefetch": {
+    "port": 8890,
+    "protocol": "http",
+    "purpose": "web interface",
+    "confidence": "high",
+    "evidence": "visit `http://YOUR-PS5-IP:8890/` from another device on the same network"
+  },
   "abcde6543/ps5-ntfs-browser": {
     "port": 8085,
     "protocol": "http",
@@ -26,6 +33,13 @@
     "purpose": "DNS server (UDP and TCP), configurable via dns_port",
     "confidence": "high",
     "evidence": "--dns-port <port> Port for the DNS server (default: 53"
+  },
+  "aldysan/ps5-package-receiver-elf": {
+    "port": 12800,
+    "protocol": "http",
+    "purpose": "package receiver web page",
+    "confidence": "high",
+    "evidence": "you open `http://<your-ps5-ip>:12800` in any browser on the same network"
   },
   "anime0t4ku/prospero-hi-fi": {
     "port": 8182,
@@ -270,6 +284,13 @@
     "confidence": "high",
     "evidence": "any browser on your network at `http://<console-ip>:5940`"
   },
+  "gabrielsilla/save-bkp": {
+    "port": 9088,
+    "protocol": "http",
+    "purpose": "backup web panel",
+    "confidence": "high",
+    "evidence": "Abra `http://<IP-do-PS5>:9088` no navegador."
+  },
   "gameboy829/ps5-lz4-game-compressor": {
     "port": 5911,
     "protocol": "http",
@@ -346,6 +367,20 @@
       }
     ]
   },
+  "heydemoura/ps5-perf": {
+    "port": 9077,
+    "protocol": "tcp",
+    "purpose": "profiler command and data server",
+    "confidence": "high",
+    "evidence": "Profiling sessions are driven, and their data returned, over TCP (default port **9077**)."
+  },
+  "heydemoura/ps5-web-stream": {
+    "port": 8080,
+    "protocol": "http",
+    "purpose": "settings dashboard and player",
+    "confidence": "medium",
+    "evidence": "The normal build default is HTTP port `8080`."
+  },
   "hsgod/ps5-fpsunlocker-gta6": {
     "port": 6160,
     "protocol": "http",
@@ -381,6 +416,13 @@
     "confidence": "high",
     "evidence": "Open `http://[PS5_IP]:8844`"
   },
+  "jinxcase000/zsshd": {
+    "port": 22,
+    "protocol": "tcp",
+    "purpose": "SSH server",
+    "confidence": "high",
+    "evidence": "| `port` | SSH listen port | `22` |"
+  },
   "juma-sayeh/ps5-file-explorer": {
     "port": 5905,
     "protocol": "http",
@@ -394,6 +436,13 @@
     "purpose": "web UI",
     "confidence": "high",
     "evidence": "http://<PS5_IP>:5910/"
+  },
+  "junmoxiaoqiu/ps5-heatline": {
+    "port": 8776,
+    "protocol": "http",
+    "purpose": "monitoring dashboard",
+    "confidence": "high",
+    "evidence": "Open `http://<PS5 IP>:8776/` on any device on the same network."
   },
   "knutwurst/ps5-patchdl": {
     "port": 12880,
@@ -731,6 +780,13 @@
       }
     ]
   },
+  "repressoh/yapi": {
+    "port": 54309,
+    "protocol": "tcp",
+    "purpose": "install command server",
+    "confidence": "high",
+    "evidence": "TCP port **54309** accepts one command per connection, terminated by a newline"
+  },
   "rodri0x/ps5-acestream": {
     "port": 6880,
     "protocol": "http",
@@ -1019,6 +1075,13 @@
     "purpose": "health/web endpoint",
     "confidence": "medium",
     "evidence": "http://<PS5-address>:5918/health"
+  },
+  "yahballon/ps5-media-gallery-payload": {
+    "port": 3737,
+    "protocol": "http",
+    "purpose": "media gallery web page",
+    "confidence": "high",
+    "evidence": "Open **`http://YOUR_PS5_IP:3737/`** on a device on the same network."
   },
   "yahballon/ps5gbax": {
     "port": 8844,
