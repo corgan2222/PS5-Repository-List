@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-11T22:05:35Z",
+  "updated": "2026-12-12T00:29:17Z",
   "packages": [
     {
       "id": "mega-man-battle-network-cyberworld-endless",
@@ -24,14 +24,14 @@
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
-      "id": "pc5-ppsa11018-test",
+      "id": "pc5-ppsa11018",
       "name": "PC5",
       "kind": "app",
       "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-test.zip",
-      "size": 321191151,
-      "installed_size": 923318251,
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip",
+      "size": 321191128,
+      "installed_size": 923395233,
       "elfs": [
         "PPSA11018/lapy.elf",
         "PPSA11018/pc5child.elf"
@@ -39,10 +39,10 @@
       "source": "https://github.com/bornaradusin/PC5/releases",
       "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
       "last_update": "2026-12-11",
-      "version": "v2.6.2-test9",
+      "version": "v2.6.2",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "c5d688bf14a9268ac4a1b93bbcb61860082a415e92bbed0a5f1e11c96254cba6",
+      "sha256": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22",
       "author": "bornaradusin",
       "stars": 225,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
@@ -108,7 +108,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1752,
+      "stars": 1754,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -725,7 +725,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 157,
+      "stars": 156,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1223,7 +1223,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 474,
+      "stars": 475,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -3192,6 +3192,50 @@
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
+      "id": "ps5-micropython",
+      "name": "PS5_MicroPython",
+      "kind": "app",
+      "title_id": "PPSA99791",
+      "filename": "PPSA99791.zip",
+      "url": "https://github.com/Yahballon/PS5_MicroPython/releases/download/v0.2.3/PPSA99791.zip",
+      "size": 6182701,
+      "installed_size": 25425359,
+      "source": "https://github.com/Yahballon/PS5_MicroPython/releases",
+      "description": "Write · Edit · Save · Run Python directly on your PlayStation 5",
+      "last_update": "2026-10-21",
+      "version": "v0.2.3",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "cb6466da1e5fb8cf00e35cbcc327795d2db030560efe87d71f18957b016eb8b3",
+      "author": "Yahballon",
+      "stars": 2,
+      "icon_key": "6e993692c0b529906a852adb742ccb74dad3c900315535b0ba0468656a54cfa5"
+    },
+    {
+      "id": "ps5-uninstaller",
+      "name": "PS5_Uninstaller",
+      "kind": "app",
+      "title_id": "PPSA99986",
+      "filename": "PPSA99986.zip",
+      "url": "https://github.com/Yahballon/PS5_Uninstaller/releases/download/v0.1.18/PPSA99986.zip",
+      "size": 6206947,
+      "installed_size": 25592541,
+      "elfs": [
+        "PPSA99986/unremove.elf",
+        "PPSA99986/unscan.elf"
+      ],
+      "source": "https://github.com/Yahballon/PS5_Uninstaller/releases",
+      "description": "This tool helps you ",
+      "last_update": "2026-10-21",
+      "version": "v0.1.18",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "40d093c19450bf6c51da49b2560597cfda4b3fa260cb80307a971cc136882f67",
+      "author": "Yahballon",
+      "stars": 57,
+      "icon_key": "6e993692c0b529906a852adb742ccb74dad3c900315535b0ba0468656a54cfa5"
+    },
+    {
       "id": "ruffle-flash-ps5",
       "name": "Ruffle-Flash-PS5",
       "kind": "app",
@@ -3945,7 +3989,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 838,
+      "stars": 837,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

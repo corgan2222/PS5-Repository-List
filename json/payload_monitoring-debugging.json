@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Monitoring & Debugging",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T16:45:19Z",
+  "updated": "2026-12-12T00:29:17Z",
   "payloads": [
     {
       "id": "ps5-exporter",
@@ -36,7 +36,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 245,
+      "stars": 246,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -112,6 +112,58 @@
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
+      "id": "ps5-heatline",
+      "name": "ps5-heatline",
+      "filename": "heatline.elf",
+      "url": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+      "source": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases",
+      "source_direct": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+      "description": "Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/storage and FPS metrics in a web dashboard on your local network.",
+      "last_update": "2026-11-18",
+      "version": "v0.1.1",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "200c215e28ac98e544d81032fbb31b3717762abc9691cc9f12067412ae461d09",
+      "author": "JunMoXiaoQiu",
+      "port": 8776,
+      "stars": 3,
+      "icon_key": "2921149ffe72e1958d905c8321635cff6febe29149ab557c0be3afc91f94ae8f"
+    },
+    {
+      "id": "ps5-error-analyzer",
+      "name": "ps5-error-analyzer",
+      "filename": "ps5_error_analyzer.elf",
+      "url": "https://github.com/iammurad/ps5-error-analyzer/releases/download/v0.2.0/ps5_error_analyzer.elf",
+      "source": "https://github.com/iammurad/ps5-error-analyzer/releases",
+      "source_direct": "https://github.com/iammurad/ps5-error-analyzer/releases/download/v0.2.0/ps5_error_analyzer.elf",
+      "description": "",
+      "last_update": "2026-11-16",
+      "version": "v0.2.0",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "77a8b23d121a91b043160f79e3f27f6df69b8d9dc7511825cdad3a7bab1c7efd",
+      "author": "iammurad",
+      "stars": 0,
+      "icon_key": "39a04a8d32b1b7c8042771186b26bd5875bcc319f02fe8547575e1654d1067ae"
+    },
+    {
+      "id": "ps5-panicwatch",
+      "name": "ps5-panicwatch",
+      "filename": "panicwatch.elf",
+      "url": "https://github.com/iammurad/ps5-panicwatch/releases/download/v0.1.0/panicwatch.elf",
+      "source": "https://github.com/iammurad/ps5-panicwatch/releases",
+      "source_direct": "https://github.com/iammurad/ps5-panicwatch/releases/download/v0.1.0/panicwatch.elf",
+      "description": "",
+      "last_update": "2026-11-16",
+      "version": "v0.1.0",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "8659adedde4ce494685493fd9d0a542204c7d283fa9a3bb985b60453066b2d46",
+      "author": "iammurad",
+      "stars": 0,
+      "icon_key": "39a04a8d32b1b7c8042771186b26bd5875bcc319f02fe8547575e1654d1067ae"
+    },
+    {
       "id": "memdbg-memdbg-ps4",
       "name": "MemDBG (MemDBG-ps4.elf)",
       "filename": "MemDBG-ps4.elf",
@@ -172,6 +224,25 @@
           "protocol": "udp"
         }
       ]
+    },
+    {
+      "id": "ps5-perf",
+      "name": "ps5-perf",
+      "filename": "ps5-perf.elf",
+      "url": "https://github.com/heydemoura/ps5-perf/releases/download/v1.0.0/ps5-perf.elf",
+      "source": "https://github.com/heydemoura/ps5-perf/releases",
+      "source_direct": "https://github.com/heydemoura/ps5-perf/releases/download/v1.0.0/ps5-perf.elf",
+      "description": "perf(1)-style sampling profiler payload for the PlayStation 5 (ps5-payload-dev SDK) - stat/record/report/top/script over TCP",
+      "last_update": "2026-11-02",
+      "version": "v1.0.0",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "489420825063c72f1b7b6b4f2fd9071d81283a3f2cfdb77e3a5b3c190e90ba07",
+      "author": "heydemoura",
+      "port": 9077,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
       "id": "sprxdump",

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Files & Saves",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T14:10:46Z",
+  "updated": "2026-12-12T00:29:17Z",
   "payloads": [
     {
       "id": "garlic-worker-garlic-worker-ps4",
@@ -107,6 +107,24 @@
       "author": "oso7735",
       "stars": 8,
       "icon_key": "8c7767292524a3ea8ec2d1e10a782c8c34fab9766ca1d7f8ae41135c0043c12e"
+    },
+    {
+      "id": "save-bkp",
+      "name": "Save-BKP",
+      "filename": "save-bkp-v0.65.elf",
+      "url": "https://github.com/GabrielSilla/Save-BKP/releases/download/v0.65/save-bkp-v0.65.elf",
+      "source": "https://github.com/GabrielSilla/Save-BKP/releases",
+      "source_direct": "https://github.com/GabrielSilla/Save-BKP/releases/download/v0.65/save-bkp-v0.65.elf",
+      "description": "A little worker to help you to backup your save games from a Jailbroken PS5",
+      "last_update": "2026-11-06",
+      "version": "v0.65",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "c78236c2af44251bfb3f87d31d00f82548159a367ccebf466fb6e1fc82f4995c",
+      "author": "GabrielSilla",
+      "port": 9088,
+      "stars": 2,
+      "icon_key": "de7f7c884c9d4660f38c226a13fb5d87a5398af9bec175a49cd627f97729244f"
     },
     {
       "id": "ps5-mango",

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T22:05:35Z",
+  "updated": "2026-12-12T00:29:17Z",
   "payloads": [
     {
       "id": "gta6-free-radio-fm",
@@ -32,19 +32,19 @@
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.4.5.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "filename": "HearBridge-1.4.6.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.6/HearBridge-1.4.6.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.6/HearBridge-1.4.6.elf",
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "last_update": "2026-12-11",
-      "version": "v1.4.5",
+      "version": "v1.4.6",
       "category": "Utilities & Tools",
       "group": "Audio",
-      "checksum": "b27618d078207db57d6187261184453da0228079158db1081e97ee1404e01fb6",
+      "checksum": "8b10ac0826037d8f68ec4fca3cb7fdaec63a5c4689bf2897dbc6185b50007e16",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 255,
+      "stars": 256,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -62,7 +62,7 @@
       "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 738,
+      "stars": 737,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -191,7 +191,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1752,
+      "stars": 1754,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -216,7 +216,7 @@
       "category": "PPSA38500",
       "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
       "author": "HSgod",
-      "stars": 810,
+      "stars": 811,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -285,7 +285,7 @@
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 382,
+      "stars": 384,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -377,7 +377,7 @@
       "checksum": "8dc0bf9736135de0b8aa9365bfe82a97f75b34db89276b64cc6cdbc876fa6403",
       "author": "coru182",
       "port": 8099,
-      "stars": 49,
+      "stars": 50,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -394,7 +394,7 @@
       "checksum": "4452070f4452f6fd5b8c7c91bf5132a2c5776515840915e35a0e5ea879ce55e2",
       "author": "coru182",
       "port": 8099,
-      "stars": 49,
+      "stars": 50,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -412,7 +412,7 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 682,
+      "stars": 683,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -593,7 +593,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1324,
+      "stars": 1325,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -730,7 +730,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1352,
+      "stars": 1355,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -747,7 +747,7 @@
       "group": "GTA VI",
       "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "author": "Swordpdf",
-      "stars": 755,
+      "stars": 757,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1",
       "process_names": [
         "auto-ps5-mvfg.elf",
@@ -768,7 +768,7 @@
       "group": "GTA VI",
       "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
       "author": "Swordpdf",
-      "stars": 755,
+      "stars": 757,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -785,7 +785,7 @@
       "group": "GTA VI",
       "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
       "author": "Swordpdf",
-      "stars": 755,
+      "stars": 757,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -940,7 +940,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 245,
+      "stars": 246,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -991,7 +991,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1740,
+      "stars": 1741,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1008,7 +1008,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1740,
+      "stars": 1741,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1025,7 +1025,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1740,
+      "stars": 1741,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1061,6 +1061,23 @@
       "author": "rdiol12",
       "stars": 52,
       "icon_key": "e1b4957b1ddae5684b2ea918501f79c4539477a5d047b05bad6e378ae22866df"
+    },
+    {
+      "id": "nasbridge-ps5",
+      "name": "nasbridge-ps5",
+      "filename": "NASBridge-0.8.0.elf",
+      "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
+      "source": "https://github.com/J7mbo/nasbridge-ps5/releases",
+      "source_direct": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
+      "description": "A native PS5 homebrew app to browse and install games from your NAS.",
+      "last_update": "2026-11-27",
+      "version": "v0.8.0-beta.2",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
+      "author": "J7mbo",
+      "stars": 71,
+      "icon_key": "d3014478152c67236d3038238856e6aee775b4299e975d344cfa75f1f3b83ff8"
     },
     {
       "id": "zftpd-zftpd-ps4-v1-7-1",
@@ -1154,6 +1171,23 @@
       "author": "PlayKaraoke",
       "stars": 6,
       "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
+    },
+    {
+      "id": "app-title",
+      "name": "App-Title",
+      "filename": "App_Title_v0.2.17.elf",
+      "url": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf",
+      "source": "https://github.com/porhe911/App-Title/releases",
+      "source_direct": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf",
+      "description": "Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Media settings shortcut.",
+      "last_update": "2026-11-25",
+      "version": "v0.2.17",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf",
+      "author": "porhe911",
+      "stars": 17,
+      "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
     },
     {
       "id": "common-fps-for-ps5",
@@ -1281,6 +1315,44 @@
       "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
     },
     {
+      "id": "yapi-yapi-debug",
+      "name": "YAPI (yapi-debug.elf)",
+      "filename": "yapi-debug.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-11-22",
+      "version": "v1.0.1",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "a3daf16c1145915429669124860ec18524507df44c0b5a075c8b517a72fe1c30",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
+    {
+      "id": "yapi-yapi-release",
+      "name": "YAPI (yapi-release.elf)",
+      "filename": "yapi-release.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-11-22",
+      "version": "v1.0.1",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "179ba461c94753dc7dd35480d363d4800cdd171f907dc3d87572cc49737a23ef",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
+    {
       "id": "noupdate",
       "name": "NoUpdate",
       "filename": "NoUpdate.elf",
@@ -1317,6 +1389,42 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
+      "id": "ps5-package-receiver-elf-pkg-receiver",
+      "name": "ps5-package-receiver-elf (pkg-receiver.elf)",
+      "filename": "pkg-receiver.elf",
+      "url": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver.elf",
+      "source": "https://github.com/AldySan/ps5-package-receiver-elf/releases",
+      "source_direct": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver.elf",
+      "description": "PS5 payload that installs PKG files and receives file copies over your home network",
+      "last_update": "2026-11-20",
+      "version": "v0.0.11",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "1eeef988215815dc07d10dc5cea2f9c9fd908375163c52056231df31d0fe45fe",
+      "author": "AldySan",
+      "port": 12800,
+      "stars": 1,
+      "icon_key": "463210c3d10cdd0f85f5a5751cf29d49b72bf9bf5cbca4ef815b793633185e7e"
+    },
+    {
+      "id": "ps5-package-receiver-elf-pkg-receiver-testonly",
+      "name": "ps5-package-receiver-elf (pkg-receiver-testonly.elf)",
+      "filename": "pkg-receiver-testonly.elf",
+      "url": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver-testonly.elf",
+      "source": "https://github.com/AldySan/ps5-package-receiver-elf/releases",
+      "source_direct": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver-testonly.elf",
+      "description": "PS5 payload that installs PKG files and receives file copies over your home network",
+      "last_update": "2026-11-20",
+      "version": "v0.0.11",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "1e5ab5ee6a611a4777924f0961ad5bae0e5aa00fa9baa2e41a54c807f2b696c9",
+      "author": "AldySan",
+      "port": 12800,
+      "stars": 1,
+      "icon_key": "463210c3d10cdd0f85f5a5751cf29d49b72bf9bf5cbca4ef815b793633185e7e"
+    },
+    {
       "id": "elfldr",
       "name": "elfldr",
       "filename": "elfldr-ps5.elf",
@@ -1336,6 +1444,24 @@
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
+      "id": "ps5-web-stream",
+      "name": "ps5-web-stream",
+      "filename": "ps5-web-stream.elf",
+      "url": "https://github.com/heydemoura/ps5-web-stream/releases/download/0.2.0/ps5-web-stream.elf",
+      "source": "https://github.com/heydemoura/ps5-web-stream/releases",
+      "source_direct": "https://github.com/heydemoura/ps5-web-stream/releases/download/0.2.0/ps5-web-stream.elf",
+      "description": "PS5 payload: capture the HDMI video+audio via the hardware H.264 encoder and stream it over RTMP, with a live web preview served from the console",
+      "last_update": "2026-11-19",
+      "version": "0.2.0",
+      "category": "Networking & Servers",
+      "group": "Remote control",
+      "checksum": "ead4379718b22f4d1d299338a51b400d4fe23d6bd60e49b9305c5726274e0db8",
+      "author": "heydemoura",
+      "port": 8080,
+      "stars": 2,
+      "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
+    },
+    {
       "id": "ps5-ezremote-client",
       "name": "ps5-ezremote-client",
       "filename": "ezRemote-Loader-1.02.elf",
@@ -1353,6 +1479,24 @@
       "stars": 87,
       "fw_max": 1422,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
+    },
+    {
+      "id": "ps5-heatline",
+      "name": "ps5-heatline",
+      "filename": "heatline.elf",
+      "url": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+      "source": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases",
+      "source_direct": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+      "description": "Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/storage and FPS metrics in a web dashboard on your local network.",
+      "last_update": "2026-11-18",
+      "version": "v0.1.1",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "200c215e28ac98e544d81032fbb31b3717762abc9691cc9f12067412ae461d09",
+      "author": "JunMoXiaoQiu",
+      "port": 8776,
+      "stars": 3,
+      "icon_key": "2921149ffe72e1958d905c8321635cff6febe29149ab557c0be3afc91f94ae8f"
     },
     {
       "id": "playbridge",
@@ -1402,6 +1546,58 @@
       "author": "darkxex",
       "stars": 124,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
+    },
+    {
+      "id": "archivefetch",
+      "name": "ArchiveFetch",
+      "filename": "ArchiveFetch-1.0.1.elf",
+      "url": "https://github.com/4beemaster/ArchiveFetch/releases/download/v1.0.1/ArchiveFetch-1.0.1.elf",
+      "source": "https://github.com/4beemaster/ArchiveFetch/releases",
+      "source_direct": "https://github.com/4beemaster/ArchiveFetch/releases/download/v1.0.1/ArchiveFetch-1.0.1.elf",
+      "description": "Browse Archive.org catalogs, download files with parallel connections and pause/resume, and extract archives on Windows, Android and PS5.",
+      "last_update": "2026-11-16",
+      "version": "v1.0.1",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "3f4c8dd2dc33f16a09403a7e3abe47d02f1bfcdba17799437eb4b7b08f55d1a9",
+      "author": "4beemaster",
+      "port": 8890,
+      "stars": 8,
+      "icon_key": "7b9ad446f06af87265cc3fb27ed0017c6bd76529ef6ec5da3375207a32ecb86a"
+    },
+    {
+      "id": "ps5-error-analyzer",
+      "name": "ps5-error-analyzer",
+      "filename": "ps5_error_analyzer.elf",
+      "url": "https://github.com/iammurad/ps5-error-analyzer/releases/download/v0.2.0/ps5_error_analyzer.elf",
+      "source": "https://github.com/iammurad/ps5-error-analyzer/releases",
+      "source_direct": "https://github.com/iammurad/ps5-error-analyzer/releases/download/v0.2.0/ps5_error_analyzer.elf",
+      "description": "",
+      "last_update": "2026-11-16",
+      "version": "v0.2.0",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "77a8b23d121a91b043160f79e3f27f6df69b8d9dc7511825cdad3a7bab1c7efd",
+      "author": "iammurad",
+      "stars": 0,
+      "icon_key": "39a04a8d32b1b7c8042771186b26bd5875bcc319f02fe8547575e1654d1067ae"
+    },
+    {
+      "id": "ps5-panicwatch",
+      "name": "ps5-panicwatch",
+      "filename": "panicwatch.elf",
+      "url": "https://github.com/iammurad/ps5-panicwatch/releases/download/v0.1.0/panicwatch.elf",
+      "source": "https://github.com/iammurad/ps5-panicwatch/releases",
+      "source_direct": "https://github.com/iammurad/ps5-panicwatch/releases/download/v0.1.0/panicwatch.elf",
+      "description": "",
+      "last_update": "2026-11-16",
+      "version": "v0.1.0",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "8659adedde4ce494685493fd9d0a542204c7d283fa9a3bb985b60453066b2d46",
+      "author": "iammurad",
+      "stars": 0,
+      "icon_key": "39a04a8d32b1b7c8042771186b26bd5875bcc319f02fe8547575e1654d1067ae"
     },
     {
       "id": "prosperomgr",
@@ -1533,7 +1729,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 118,
+      "stars": 117,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -1695,7 +1891,7 @@
       "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
       "author": "manos555555",
       "port": 17382,
-      "stars": 116,
+      "stars": 115,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
       "ports": [
         {
@@ -1820,6 +2016,43 @@
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
     },
     {
+      "id": "zsshd",
+      "name": "zsshd",
+      "filename": "zsshd-ps5-v0.8.1.elf",
+      "url": "https://github.com/jinxcase000/zsshd/releases/download/v0.8.1/zsshd-ps5-v0.8.1.elf",
+      "source": "https://github.com/jinxcase000/zsshd/releases",
+      "source_direct": "https://github.com/jinxcase000/zsshd/releases/download/v0.8.1/zsshd-ps5-v0.8.1.elf",
+      "description": "Minimal PS5 SSH server payload: root shell, built-in commands, scripting/automation, post-quantum KEX",
+      "last_update": "2026-11-07",
+      "version": "v0.8.1",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "0b303c8fd50aebffd41d83368b8c185a1d73c0f6a1d7d5bd49b5ab6aab845643",
+      "author": "jinxcase000",
+      "port": 22,
+      "port_protocol": "tcp",
+      "stars": 3,
+      "icon_key": "d8bfdbb21c8593289fedbd235e7a1f83e1958dc421f3d098ff11c2b7d09feec5"
+    },
+    {
+      "id": "save-bkp",
+      "name": "Save-BKP",
+      "filename": "save-bkp-v0.65.elf",
+      "url": "https://github.com/GabrielSilla/Save-BKP/releases/download/v0.65/save-bkp-v0.65.elf",
+      "source": "https://github.com/GabrielSilla/Save-BKP/releases",
+      "source_direct": "https://github.com/GabrielSilla/Save-BKP/releases/download/v0.65/save-bkp-v0.65.elf",
+      "description": "A little worker to help you to backup your save games from a Jailbroken PS5",
+      "last_update": "2026-11-06",
+      "version": "v0.65",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "c78236c2af44251bfb3f87d31d00f82548159a367ccebf466fb6e1fc82f4995c",
+      "author": "GabrielSilla",
+      "port": 9088,
+      "stars": 2,
+      "icon_key": "de7f7c884c9d4660f38c226a13fb5d87a5398af9bec175a49cd627f97729244f"
+    },
+    {
       "id": "gwen-replay-ps5",
       "name": "GWEN-RePLAY-PS5",
       "filename": "GWEN-RePLAY-PS5.elf",
@@ -1870,7 +2103,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 345,
+      "stars": 344,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -2097,6 +2330,25 @@
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "786e8a51810e9d8f3415e437825ee7b2b070d6c7a648e4cab5289bce02277f6a"
+    },
+    {
+      "id": "ps5-perf",
+      "name": "ps5-perf",
+      "filename": "ps5-perf.elf",
+      "url": "https://github.com/heydemoura/ps5-perf/releases/download/v1.0.0/ps5-perf.elf",
+      "source": "https://github.com/heydemoura/ps5-perf/releases",
+      "source_direct": "https://github.com/heydemoura/ps5-perf/releases/download/v1.0.0/ps5-perf.elf",
+      "description": "perf(1)-style sampling profiler payload for the PlayStation 5 (ps5-payload-dev SDK) - stat/record/report/top/script over TCP",
+      "last_update": "2026-11-02",
+      "version": "v1.0.0",
+      "category": "Monitoring & Debugging",
+      "group": "SDK & debugging",
+      "checksum": "489420825063c72f1b7b6b4f2fd9071d81283a3f2cfdb77e3a5b3c190e90ba07",
+      "author": "heydemoura",
+      "port": 9077,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
       "id": "sprxdump",
@@ -2452,6 +2704,57 @@
       "icon_key": "c41d181d667ce538f8ddfcedb2e95e9b198946a377b8d1e9f5612872094a0a91"
     },
     {
+      "id": "ps5-mcp-avcap",
+      "name": "ps5-mcp (avcap.elf)",
+      "filename": "avcap.elf",
+      "url": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.4.0/avcap.elf",
+      "source": "https://github.com/Darkatek7/ps5-mcp/releases",
+      "source_direct": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.4.0/avcap.elf",
+      "description": "Let Claude (or any MCP client) see a jailbroken PS5's screen and press its buttons: virtual-controller payload + MCP server",
+      "last_update": "2026-10-28",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "group": "AI",
+      "checksum": "4e52424adc6c9468db8a5178d4666031227222b199997e8510642d8acb3368b6",
+      "author": "Darkatek7",
+      "stars": 11,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
+      "id": "ps5-mcp-remoteeye",
+      "name": "ps5-mcp (RemoteEye.elf)",
+      "filename": "RemoteEye.elf",
+      "url": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.4.0/RemoteEye.elf",
+      "source": "https://github.com/Darkatek7/ps5-mcp/releases",
+      "source_direct": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.4.0/RemoteEye.elf",
+      "description": "Let Claude (or any MCP client) see a jailbroken PS5's screen and press its buttons: virtual-controller payload + MCP server",
+      "last_update": "2026-10-28",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "group": "AI",
+      "checksum": "71a68e77f46f10ef8a2906be2235e01e12986f718338b813eaffddead5c71d87",
+      "author": "Darkatek7",
+      "stars": 11,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
+      "id": "ps5-mcp-titlectl",
+      "name": "ps5-mcp (titlectl.elf)",
+      "filename": "titlectl.elf",
+      "url": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.4.0/titlectl.elf",
+      "source": "https://github.com/Darkatek7/ps5-mcp/releases",
+      "source_direct": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.4.0/titlectl.elf",
+      "description": "Let Claude (or any MCP client) see a jailbroken PS5's screen and press its buttons: virtual-controller payload + MCP server",
+      "last_update": "2026-10-28",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "group": "AI",
+      "checksum": "a5dad06350bb95d55651fe6a6283d7caee575c3db147a577637d2cb629a8dd25",
+      "author": "Darkatek7",
+      "stars": 11,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
       "id": "breeze",
       "name": "Breeze",
       "filename": "breeze.elf",
@@ -2640,7 +2943,7 @@
       "group": "Controllers",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
-      "stars": 161,
+      "stars": 162,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2657,7 +2960,7 @@
       "group": "Controllers",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
-      "stars": 161,
+      "stars": 162,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2674,7 +2977,7 @@
       "group": "Controllers",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 161,
+      "stars": 162,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -2946,7 +3249,7 @@
       "group": "Linux",
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
       "author": "pLabs5",
-      "stars": 189,
+      "stars": 190,
       "fw_min": 1320,
       "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
@@ -2965,7 +3268,7 @@
       "group": "Linux",
       "checksum": "585e403b2238c488031d506834770cea6acd283eb7804a84b14d15b1a9df416d",
       "author": "pLabs5",
-      "stars": 189,
+      "stars": 190,
       "fw_min": 1320,
       "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
@@ -3005,6 +3308,24 @@
       "port": 8096,
       "stars": 3,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "ps5-media-gallery-payload",
+      "name": "PS5-Media-Gallery-Payload",
+      "filename": "ps5-media-gallery.elf",
+      "url": "https://github.com/Yahballon/PS5-Media-Gallery-Payload/releases/download/v0.1.3/ps5-media-gallery.elf",
+      "source": "https://github.com/Yahballon/PS5-Media-Gallery-Payload/releases",
+      "source_direct": "https://github.com/Yahballon/PS5-Media-Gallery-Payload/releases/download/v0.1.3/ps5-media-gallery.elf",
+      "description": "Your PS5 Screenshots & Clips Browse your console's captured moments, organized by game. ",
+      "last_update": "2026-10-13",
+      "version": "v0.1.3",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "6caa76171fd8c50bcb6d98f44b4e3b065910700d171afa4e045f991cb5e56686",
+      "author": "Yahballon",
+      "port": 3737,
+      "stars": 3,
+      "icon_key": "6e993692c0b529906a852adb742ccb74dad3c900315535b0ba0468656a54cfa5"
     },
     {
       "id": "any-pad",

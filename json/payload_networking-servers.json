@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T22:05:35Z",
+  "updated": "2026-12-12T00:29:17Z",
   "payloads": [
     {
       "id": "ps5upload",
@@ -19,7 +19,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1752,
+      "stars": 1754,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -82,6 +82,23 @@
       "port": 8780,
       "stars": 140,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
+    },
+    {
+      "id": "nasbridge-ps5",
+      "name": "nasbridge-ps5",
+      "filename": "NASBridge-0.8.0.elf",
+      "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
+      "source": "https://github.com/J7mbo/nasbridge-ps5/releases",
+      "source_direct": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
+      "description": "A native PS5 homebrew app to browse and install games from your NAS.",
+      "last_update": "2026-11-27",
+      "version": "v0.8.0-beta.2",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
+      "author": "J7mbo",
+      "stars": 71,
+      "icon_key": "d3014478152c67236d3038238856e6aee775b4299e975d344cfa75f1f3b83ff8"
     },
     {
       "id": "zftpd-zftpd-ps4-v1-7-1",
@@ -178,6 +195,24 @@
       "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
     },
     {
+      "id": "ps5-web-stream",
+      "name": "ps5-web-stream",
+      "filename": "ps5-web-stream.elf",
+      "url": "https://github.com/heydemoura/ps5-web-stream/releases/download/0.2.0/ps5-web-stream.elf",
+      "source": "https://github.com/heydemoura/ps5-web-stream/releases",
+      "source_direct": "https://github.com/heydemoura/ps5-web-stream/releases/download/0.2.0/ps5-web-stream.elf",
+      "description": "PS5 payload: capture the HDMI video+audio via the hardware H.264 encoder and stream it over RTMP, with a live web preview served from the console",
+      "last_update": "2026-11-19",
+      "version": "0.2.0",
+      "category": "Networking & Servers",
+      "group": "Remote control",
+      "checksum": "ead4379718b22f4d1d299338a51b400d4fe23d6bd60e49b9305c5726274e0db8",
+      "author": "heydemoura",
+      "port": 8080,
+      "stars": 2,
+      "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
+    },
+    {
       "id": "ps5-ezremote-client",
       "name": "ps5-ezremote-client",
       "filename": "ezRemote-Loader-1.02.elf",
@@ -269,6 +304,25 @@
       "port_protocol": "ftp",
       "stars": 259,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
+    },
+    {
+      "id": "zsshd",
+      "name": "zsshd",
+      "filename": "zsshd-ps5-v0.8.1.elf",
+      "url": "https://github.com/jinxcase000/zsshd/releases/download/v0.8.1/zsshd-ps5-v0.8.1.elf",
+      "source": "https://github.com/jinxcase000/zsshd/releases",
+      "source_direct": "https://github.com/jinxcase000/zsshd/releases/download/v0.8.1/zsshd-ps5-v0.8.1.elf",
+      "description": "Minimal PS5 SSH server payload: root shell, built-in commands, scripting/automation, post-quantum KEX",
+      "last_update": "2026-11-07",
+      "version": "v0.8.1",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "0b303c8fd50aebffd41d83368b8c185a1d73c0f6a1d7d5bd49b5ab6aab845643",
+      "author": "jinxcase000",
+      "port": 22,
+      "port_protocol": "tcp",
+      "stars": 3,
+      "icon_key": "d8bfdbb21c8593289fedbd235e7a1f83e1958dc421f3d098ff11c2b7d09feec5"
     },
     {
       "id": "ps5-network-mounting",

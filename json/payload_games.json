@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-11T16:45:19Z",
+  "updated": "2026-12-12T00:29:17Z",
   "payloads": [
     {
       "id": "alembic",
@@ -53,7 +53,7 @@
       "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 382,
+      "stars": 384,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -73,7 +73,7 @@
       "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "author": "quer3q",
       "port": 8095,
-      "stars": 682,
+      "stars": 683,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -213,7 +213,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1740,
+      "stars": 1741,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -230,7 +230,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1740,
+      "stars": 1741,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -247,7 +247,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1740,
+      "stars": 1741,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -287,6 +287,44 @@
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
+      "id": "yapi-yapi-debug",
+      "name": "YAPI (yapi-debug.elf)",
+      "filename": "yapi-debug.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-11-22",
+      "version": "v1.0.1",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "a3daf16c1145915429669124860ec18524507df44c0b5a075c8b517a72fe1c30",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
+    {
+      "id": "yapi-yapi-release",
+      "name": "YAPI (yapi-release.elf)",
+      "filename": "yapi-release.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-11-22",
+      "version": "v1.0.1",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "179ba461c94753dc7dd35480d363d4800cdd171f907dc3d87572cc49737a23ef",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
+    {
       "id": "fceummps5",
       "name": "fceummPS5",
       "filename": "NESFCEUmmPS5-v1.2.elf",
@@ -302,6 +340,42 @@
       "author": "MisterTemaki",
       "stars": 4,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
+      "id": "ps5-package-receiver-elf-pkg-receiver",
+      "name": "ps5-package-receiver-elf (pkg-receiver.elf)",
+      "filename": "pkg-receiver.elf",
+      "url": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver.elf",
+      "source": "https://github.com/AldySan/ps5-package-receiver-elf/releases",
+      "source_direct": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver.elf",
+      "description": "PS5 payload that installs PKG files and receives file copies over your home network",
+      "last_update": "2026-11-20",
+      "version": "v0.0.11",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "1eeef988215815dc07d10dc5cea2f9c9fd908375163c52056231df31d0fe45fe",
+      "author": "AldySan",
+      "port": 12800,
+      "stars": 1,
+      "icon_key": "463210c3d10cdd0f85f5a5751cf29d49b72bf9bf5cbca4ef815b793633185e7e"
+    },
+    {
+      "id": "ps5-package-receiver-elf-pkg-receiver-testonly",
+      "name": "ps5-package-receiver-elf (pkg-receiver-testonly.elf)",
+      "filename": "pkg-receiver-testonly.elf",
+      "url": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver-testonly.elf",
+      "source": "https://github.com/AldySan/ps5-package-receiver-elf/releases",
+      "source_direct": "https://github.com/AldySan/ps5-package-receiver-elf/releases/download/v0.0.11/pkg-receiver-testonly.elf",
+      "description": "PS5 payload that installs PKG files and receives file copies over your home network",
+      "last_update": "2026-11-20",
+      "version": "v0.0.11",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "1e5ab5ee6a611a4777924f0961ad5bae0e5aa00fa9baa2e41a54c807f2b696c9",
+      "author": "AldySan",
+      "port": 12800,
+      "stars": 1,
+      "icon_key": "463210c3d10cdd0f85f5a5751cf29d49b72bf9bf5cbca4ef815b793633185e7e"
     },
     {
       "id": "swanstationps5",
@@ -389,7 +463,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 345,
+      "stars": 344,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {

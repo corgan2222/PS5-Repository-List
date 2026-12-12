@@ -947,11 +947,26 @@
    "PPSA99741/bookscan.elf"
   ]
  },
+ "https://github.com/Yahballon/PS5_MicroPython/releases/download/v0.2.3/PPSA99791.zip": {
+  "kind": "app",
+  "title_id": "PPSA99791",
+  "installed_size": 25425359,
+  "elfs": []
+ },
  "https://github.com/Yahballon/PS5_StandbyClock/releases/download/v0.1.2/PPSA99876.zip": {
   "kind": "app",
   "title_id": "PPSA99876",
   "installed_size": 32898935,
   "elfs": []
+ },
+ "https://github.com/Yahballon/PS5_Uninstaller/releases/download/v0.1.18/PPSA99986.zip": {
+  "kind": "app",
+  "title_id": "PPSA99986",
+  "installed_size": 25592541,
+  "elfs": [
+   "PPSA99986/unremove.elf",
+   "PPSA99986/unscan.elf"
+  ]
  },
  "https://github.com/ZiZc3/Hydroid/releases/download/1.0.1/PPSA26371.-.Geometry.Dash.Lite.zip": {
   "kind": "app",
@@ -1117,20 +1132,20 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923318251,
+  "installed_size": 92092795,
+  "elfs": []
+ },
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip": {
+  "kind": "app",
+  "title_id": "PPSA11018",
+  "installed_size": 923395233,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
- },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-test9/PPSA11018-update.zip": {
-  "kind": "app",
-  "title_id": "PPSA11018",
-  "installed_size": 91437225,
-  "elfs": []
  },
  "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
   "kind": "app",
@@ -1879,6 +1894,14 @@
   "title_id": "FAKE99261",
   "installed_size": 52020927,
   "elfs": []
+ },
+ "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.zip": {
+  "kind": "payloads",
+  "installed_size": 1893408,
+  "elfs": [
+   "App_Title_v0.2.17.elf"
+  ],
+  "v": 2
  },
  "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip": null,
  "https://github.com/ps5-payload-dev/sdk/releases/download/v0.50/ps5-payload-sdk.zip": null,
