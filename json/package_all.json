@@ -1,28 +1,100 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-12T07:02:14Z",
+  "updated": "2026-12-12T23:45:22Z",
   "packages": [
     {
-      "id": "mega-man-battle-network-cyberworld-endless",
-      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "id": "prosperosunshine-ppsa47989",
+      "name": "ProsperoSunshine",
       "kind": "app",
-      "title_id": "CWEN00001",
-      "filename": "cyberworld-endless-ps5.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.27.0/cyberworld-endless-ps5.zip",
-      "size": 6446390,
-      "installed_size": 15991720,
-      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
-      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
-      "last_update": "2026-12-11",
+      "title_id": "PPSA47989",
+      "filename": "PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip",
+      "size": 25848766,
+      "installed_size": 61955083,
+      "elfs": [
+        "PPSA47989/payloads/prospero_sunshine.elf"
+      ],
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
+      "last_update": "2026-12-12",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.27.0",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "edcb1cf77610fd88bbb4a516fc834434d2b3b3417e2ddb7759ab7664e99ecdb8",
-      "author": "saschb2b",
-      "stars": 59,
-      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+      "version": "v0.9.4",
+      "category": "Networking & Servers",
+      "group": "Cloud gaming",
+      "sha256": "6f0fc119b38640778453c37835e5c6aa3ea240c0fe6f62d2120d4486a015d080",
+      "author": "Darkatek7",
+      "port": 47990,
+      "port_protocol": "https",
+      "stars": 113,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86921",
+      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
+      "kind": "app",
+      "title_id": "FAKE86921",
+      "filename": "FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86921.zip",
+      "size": 85034999,
+      "installed_size": 85018697,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-12",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.13.0",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "4cefe4a5d7553095e0f2975629210a99c4299308765df7a80780f9da4f5315c6",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 27,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86922",
+      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
+      "kind": "app",
+      "title_id": "FAKE86922",
+      "filename": "FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86922.zip",
+      "size": 45982815,
+      "installed_size": 45981771,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-12",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.13.0",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "94b05eb9fdda8f02146c9ec8c8af362cd520441ce66192067a857dd8da331d88",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 27,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.33.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.33/PS5Upload-Play-FAKE99261-13.1.33.zip",
+      "size": 19909398,
+      "installed_size": 52020927,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-12",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.33",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "4a171bad5a699e289b62f5af93b9e7572326a3091cae6d43d2b0d5d23ab295a2",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1765,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "pc5-ppsa11018",
@@ -46,75 +118,8 @@
       "group": "Emulators",
       "sha256": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22",
       "author": "bornaradusin",
-      "stars": 227,
+      "stars": 233,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86921",
-      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
-      "kind": "app",
-      "title_id": "FAKE86921",
-      "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/FAKE86921.zip",
-      "size": 85012199,
-      "installed_size": 84995897,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-11",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.12.0",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "17c13b76d226d05be2868a331765eb85c56c5180d14e176c771a2f1dbf64d7e7",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 26,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86922",
-      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
-      "kind": "app",
-      "title_id": "FAKE86922",
-      "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/FAKE86922.zip",
-      "size": 45966383,
-      "installed_size": 45965339,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-11",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.12.0",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "1b38811fd11a339f07592336b962a066d5b74ab8cca98a76c9873e509c398a26",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 26,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.30.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/PS5Upload-Play-FAKE99261-13.1.30.zip",
-      "size": 19909395,
-      "installed_size": 52020927,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-11",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.30",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "c6f123c2334ddbe7b1d26c1a2ebf334fd219d8511b57c2459dfdfd65acd0c7e5",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1756,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "alembic",
@@ -138,7 +143,7 @@
       "sha256": "db04fe01aaacba5fafe93d62af01a668039c973fbde25d81e34822da14bf5765",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 94,
+      "stars": 95,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -233,7 +238,7 @@
       "category": "Networking & Servers",
       "sha256": "0cb83bf0da3df8a10df1f4c7ed95c17db13e6c534eda65c4dfb64eb76ddb85cc",
       "author": "LedyBacer",
-      "stars": 179,
+      "stars": 180,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -259,7 +264,7 @@
       "group": "Emulators",
       "sha256": "7f668ae2ad4d0c0c6fef363d15787d495041497e6fd2ed7cce7b5546aa8530ba",
       "author": "leolobato",
-      "stars": 1149,
+      "stars": 1150,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -284,7 +289,7 @@
       "sha256": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 184,
+      "stars": 188,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -337,32 +342,6 @@
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
-      "id": "prosperosunshine-ppsa47989",
-      "name": "ProsperoSunshine",
-      "kind": "app",
-      "title_id": "PPSA47989",
-      "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.8.2/PPSA47989.zip",
-      "size": 25782520,
-      "installed_size": 61775179,
-      "elfs": [
-        "PPSA47989/payloads/prospero_sunshine.elf"
-      ],
-      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
-      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
-      "last_update": "2026-12-07",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.2",
-      "category": "Networking & Servers",
-      "group": "Cloud gaming",
-      "sha256": "f3bfe788cbe50135a1feb762b6a199e1ba4bbbf909624a84a27892c3ef5052c2",
-      "author": "Darkatek7",
-      "port": 47990,
-      "port_protocol": "https",
-      "stars": 109,
-      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
-    },
-    {
       "id": "genplusgxps5",
       "name": "genplusgxPS5",
       "kind": "app",
@@ -410,7 +389,7 @@
       "sha256": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 51,
+      "stars": 50,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -457,7 +436,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 626,
+      "stars": 629,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -510,7 +489,7 @@
       "sha256": "6d0a16219ed98f29f3fadef63ef19b0265ca60ccb3b8ac1483c255dcbc3a48e3",
       "author": "Darkatek7",
       "port": 7860,
-      "stars": 19,
+      "stars": 20,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -672,7 +651,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 45,
+      "stars": 46,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -701,7 +680,7 @@
       "group": "Free shops",
       "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
       "author": "D3ATHLY",
-      "stars": 947,
+      "stars": 949,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -731,7 +710,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 26,
+      "stars": 29,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -756,7 +735,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 156,
+      "stars": 157,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1128,7 +1107,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 480,
+      "stars": 481,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1177,7 +1156,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 57,
+      "stars": 58,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1225,7 +1204,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1514,
+      "stars": 1515,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1276,7 +1255,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 475,
+      "stars": 476,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1481,26 +1460,6 @@
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
-      "id": "phazonprime",
-      "name": "PhazonPrime",
-      "kind": "app",
-      "title_id": "PPSA99731",
-      "filename": "PhazonPrime-v00.001.040-PS5.zip",
-      "url": "https://github.com/BaZZtian/PhazonPrime/releases/download/v00.001.040/PhazonPrime-v00.001.040-PS5.zip",
-      "size": 27750141,
-      "installed_size": 73719729,
-      "source": "https://github.com/BaZZtian/PhazonPrime/releases",
-      "description": "Native PS5 Metaforce-classic port. Requires your own supported game ISO.",
-      "last_update": "2026-11-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v00.001.040",
-      "category": "Games",
-      "sha256": "c3d080b5a92d40beb91edf0e0449a91b4d0126ca9a46bb58ced414adedcc34a7",
-      "author": "BaZZtian",
-      "stars": 1,
-      "icon_key": "1621e125dc850bd5d1c5ac5cd68b3f64ce30a06f8fdeea6680b78d99921b9dcb"
-    },
-    {
       "id": "prosperoai",
       "name": "ProsperoAI",
       "kind": "app",
@@ -1523,50 +1482,8 @@
       "sha256": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
       "author": "quatrixone",
       "port": 11434,
-      "stars": 72,
+      "stars": 73,
       "icon_key": "b69218227a3d0f05848da90339e8133d98ddb226161d74049507b96e32253361"
-    },
-    {
-      "id": "ps5-apricotgs",
-      "name": "PS5-ApricotGS",
-      "kind": "app",
-      "title_id": "PPSA99429",
-      "filename": "ApricotGS-v00.040.007-PS5.zip",
-      "url": "https://github.com/BaZZtian/PS5-ApricotGS/releases/download/v00.040.007/ApricotGS-v00.040.007-PS5.zip",
-      "size": 55426578,
-      "installed_size": 110867366,
-      "source": "https://github.com/BaZZtian/PS5-ApricotGS/releases",
-      "description": "Native PS5 player for HeartGold & SoulSilver, with an animated dual-edition launcher and local static compilation from your own NDS dump. No game data included.",
-      "last_update": "2026-11-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v00.040.007",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "a993f2b35ba991aa6e3dfc8a435eae87cfe1df6c631c239ae00bd215d2dca122",
-      "author": "BaZZtian",
-      "stars": 1,
-      "icon_key": "1621e125dc850bd5d1c5ac5cd68b3f64ce30a06f8fdeea6680b78d99921b9dcb"
-    },
-    {
-      "id": "ps5-foxhollow",
-      "name": "PS5-FoxHollow",
-      "kind": "app",
-      "title_id": "PPSA99573",
-      "filename": "FoxHollow-v00.001.005-PPSA99573.zip",
-      "url": "https://github.com/BaZZtian/PS5-FoxHollow/releases/download/v00.001.005/FoxHollow-v00.001.005-PPSA99573.zip",
-      "size": 33372800,
-      "installed_size": 76701946,
-      "source": "https://github.com/BaZZtian/PS5-FoxHollow/releases",
-      "description": "Early PS5 port research for Star Fox Adventures (GameCube). Own ISO required; NTSC/PAL test tooling. No playable build yet.",
-      "last_update": "2026-11-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v00.001.005",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "dd5c47cc694e7415eee451c40acd13dfd2a48caa5c930bd44d6c57d162731ce3",
-      "author": "BaZZtian",
-      "stars": 0,
-      "icon_key": "1621e125dc850bd5d1c5ac5cd68b3f64ce30a06f8fdeea6680b78d99921b9dcb"
     },
     {
       "id": "lineup",
@@ -1643,7 +1560,7 @@
       "group": "Emulators",
       "sha256": "807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
       "author": "viejunerd",
-      "stars": 180,
+      "stars": 179,
       "icon_key": "250ba2f9486ae1663425b9087daad81cd3d30be95037a2d4b821946c08a9a65a"
     },
     {
@@ -1918,7 +1835,7 @@
       "group": "Emulators",
       "sha256": "c09d43d0c84d9fc1bc976a1691ef22f0ebdcda7539f45af34fe1abdcb4ff4fdb",
       "author": "bizkut",
-      "stars": 22,
+      "stars": 23,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2240,7 +2157,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 920,
+      "stars": 923,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -3680,7 +3597,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 533,
+      "stars": 534,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -4410,7 +4327,7 @@
       "group": "Utilities",
       "sha256": "a9a07cdeac7b6ab6d6ce5faebb1e128d232ce9c173b976170a77abecdb8be807",
       "author": "StonedModder",
-      "stars": 35,
+      "stars": 36,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -4859,27 +4776,6 @@
       "icon_key": "b9b43c6c015910c4b1a2971517f047bf49db290d303ff0321955ecdc9326d9e2"
     },
     {
-      "id": "prospero-multi-tools",
-      "name": "Prospero-Multi-Tools",
-      "kind": "app",
-      "title_id": "PPSA99110",
-      "filename": "ProsperoMultiTools.zip",
-      "url": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases/download/v1/ProsperoMultiTools.zip",
-      "size": 3057587,
-      "installed_size": 13278706,
-      "source": "https://github.com/SvenGDK/Prospero-Multi-Tools/releases",
-      "description": "PS5 Homebrew Backup Manager & Toolkit for PS1, PS2, PS3, PS4, PS5, PSP and PS Vita backups.",
-      "last_update": "2026-09-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "0e7c60d0e860cd0cafb939f668ccae57f53503f2c2371b4193a81ab306346d6b",
-      "author": "SvenGDK",
-      "stars": 20,
-      "icon_key": "2294ea6978ccd31c10b7d3429a59175ec7d2930477652e513158da2206fb11cc"
-    },
-    {
       "id": "castation",
       "name": "castation",
       "kind": "payloads",
@@ -4998,7 +4894,7 @@
       "group": "Game dumps",
       "sha256": "0ffc4af70b23f7a3c6e943732fab76a7b353f03048958df7699b40e2ec539b1d",
       "author": "EchoStretch",
-      "stars": 120,
+      "stars": 119,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     }
   ]
