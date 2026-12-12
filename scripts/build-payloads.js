@@ -34,7 +34,8 @@ const fs = require('fs');
 const path = require('path');
 const { classify, listZip, CLASSIFY_VERSION } = require('./zip-packages');
 const { projectItemFor, dependenciesFor, appendDependencies } = require('./payload-deps');
-const { withUpdated } = require('./catalog-updated');
+const { withUpdated, isoSecond } = require('./catalog-updated');
+const { stampAdded } = require('./catalog-added');
 const { extraPorts, appendPorts, portProtocolField } = require('./payload-ports');
 const crypto = require('crypto');
 
@@ -423,6 +424,16 @@ async function main() {
   packages.splice(0, packages.length, ...withoutDoubles(packages, payloads));
   packages.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
   payloads.sort((a, b) => b.last_update.localeCompare(a.last_update) || a.id.localeCompare(b.id));
+
+  // `added`: when an entry first appeared, kept in json/catalog-added.json (written only when a key is new).
+  const addedBefore = readJson('catalog-added.json') || {};
+  const added = { ...addedBefore };
+  const nowIso = isoSecond(new Date());
+  payloads.splice(0, payloads.length, ...stampAdded('payload', payloads, added, nowIso));
+  packages.splice(0, packages.length, ...stampAdded('package', packages, added, nowIso));
+  if (Object.keys(added).length !== Object.keys(addedBefore).length) {
+    writeJson('catalog-added.json', Object.fromEntries(Object.entries(added).sort(([a], [b]) => (a < b ? -1 : 1))));
+  }
 
   // The catalogs as they were, so each keeps its `updated` while its content stays the same.
   const previousCatalogs = new Map();
