@@ -18,7 +18,7 @@
       "group": "Linux",
       "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf",
       "author": "VivaLaVent",
-      "stars": 674,
+      "stars": 675,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -36,7 +36,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2004,
+      "stars": 2006,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -345,7 +345,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 669,
+      "stars": 671,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
