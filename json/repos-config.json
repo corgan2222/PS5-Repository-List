@@ -2095,6 +2095,70 @@
     {
       "url": "https://github.com/ps5-payload-dev/shsrv",
       "categoryId": "cat-ps5_sdk_debug"
+    },
+    {
+      "url": "https://github.com/Repressoh/YAPI",
+      "categoryId": "cat-ps5_pkg_tool"
+    },
+    {
+      "url": "https://github.com/AldySan/ps5-package-receiver-elf",
+      "categoryId": "cat-ps5_pkg_tool"
+    },
+    {
+      "url": "https://github.com/heydemoura/ps5-web-stream",
+      "categoryId": "cat-PS5_Remote"
+    },
+    {
+      "url": "https://github.com/4beemaster/ArchiveFetch",
+      "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/porhe911/App-Title",
+      "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/Yahballon/PS5-Media-Gallery-Payload",
+      "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/Yahballon/PS5_Uninstaller",
+      "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/Yahballon/PS5_MicroPython",
+      "categoryId": "cat-ps5_utility"
+    },
+    {
+      "url": "https://github.com/iammurad/ps5-panicwatch",
+      "categoryId": "cat-ps5_sdk_debug"
+    },
+    {
+      "url": "https://github.com/iammurad/ps5-error-analyzer",
+      "categoryId": "cat-ps5_sdk_debug"
+    },
+    {
+      "url": "https://github.com/heydemoura/ps5-perf",
+      "categoryId": "cat-ps5_sdk_debug"
+    },
+    {
+      "url": "https://github.com/JunMoXiaoQiu/ps5-heatline",
+      "categoryId": "cat-ps5_sdk_debug"
+    },
+    {
+      "url": "https://github.com/jinxcase000/zsshd",
+      "categoryId": "cat-ps5_server"
+    },
+    {
+      "url": "https://github.com/J7mbo/nasbridge-ps5",
+      "categoryId": "cat-ps5_server"
+    },
+    {
+      "url": "https://github.com/GabrielSilla/Save-BKP",
+      "categoryId": "cat-ps5_saves"
+    },
+    {
+      "url": "https://github.com/Darkatek7/ps5-mcp",
+      "categoryId": "cat-ps5_ia"
     }
   ]
 }
