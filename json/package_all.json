@@ -1,8 +1,105 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-12T23:45:22Z",
+  "updated": "2026-12-13T12:03:24Z",
   "packages": [
+    {
+      "id": "crux2",
+      "name": "Crux2",
+      "kind": "app",
+      "title_id": "PPSA99249",
+      "filename": "Crux2-v1.0.27.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.27/Crux2-v1.0.27.zip",
+      "size": 49289959,
+      "installed_size": 125409939,
+      "elfs": [
+        "PPSA99249/notify-relay.elf",
+        "PPSA99249/sandbox-elevator.elf",
+        "PPSA99249/write-broker.elf"
+      ],
+      "source": "https://github.com/Press5elect/Crux2/releases",
+      "description": "Port of PCSX2 for PS5",
+      "last_update": "2026-12-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.27",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "33abb073435a345446156821fb75320b699ef2f083316935c6fb1c998a2d9150",
+      "author": "Press5elect",
+      "stars": 31,
+      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
+    },
+    {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test1/PPSA11018-test.zip",
+      "size": 321191324,
+      "installed_size": 923320759,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-13",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v2.6.3-test1",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "28cab67d258c03f59e6c6cc0b25a905f97046eb6abd9a16b060656c2eebc6141",
+      "author": "bornaradusin",
+      "stars": 238,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "ps5droid",
+      "name": "PS5Droid",
+      "kind": "payloads",
+      "filename": "ps5droid-elf-payload.zip",
+      "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.8/ps5droid-elf-payload.zip",
+      "size": 871402,
+      "installed_size": 2544528,
+      "elfs": [
+        "ps5droid.elf"
+      ],
+      "source": "https://github.com/aarvsn/PS5Droid/releases",
+      "description": "Android games on your PS5",
+      "last_update": "2026-12-13",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v1.0.8",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "6e0a1bd5344e860f9445a6f1b6c259db4da673ea0bcc216f072c1b5630c12b95",
+      "author": "aarvsn",
+      "stars": 89,
+      "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.35.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/PS5Upload-Play-FAKE99261-13.1.35.zip",
+      "size": 19909395,
+      "installed_size": 52020927,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.35",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "d1d16f053237ca13ee93f2fd4eb3684be4ae2f2e4b1f4e1ca2c7ff943ae2dd29",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1770,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
     {
       "id": "prosperosunshine-ppsa47989",
       "name": "ProsperoSunshine",
@@ -72,54 +169,6 @@
       "port": 8086,
       "stars": 27,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.33.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.33/PS5Upload-Play-FAKE99261-13.1.33.zip",
-      "size": 19909398,
-      "installed_size": 52020927,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.33",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "4a171bad5a699e289b62f5af93b9e7572326a3091cae6d43d2b0d5d23ab295a2",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1765,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "pc5-ppsa11018",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip",
-      "size": 321191128,
-      "installed_size": 923395233,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-11",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.2",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22",
-      "author": "bornaradusin",
-      "stars": 233,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "alembic",
@@ -264,7 +313,7 @@
       "group": "Emulators",
       "sha256": "7f668ae2ad4d0c0c6fef363d15787d495041497e6fd2ed7cce7b5546aa8530ba",
       "author": "leolobato",
-      "stars": 1150,
+      "stars": 1149,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -289,7 +338,7 @@
       "sha256": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 188,
+      "stars": 190,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -389,7 +438,7 @@
       "sha256": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 50,
+      "stars": 51,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -410,7 +459,7 @@
       "group": "Recomp ports",
       "sha256": "1668a93840396185790f339970733cc15eed889023c3f60f820ef596879e178f",
       "author": "mateo-cogeanu",
-      "stars": 65,
+      "stars": 66,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -710,7 +759,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 29,
+      "stars": 30,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -735,34 +784,8 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 157,
+      "stars": 158,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
-    },
-    {
-      "id": "crux2",
-      "name": "Crux2",
-      "kind": "app",
-      "title_id": "PPSA99249",
-      "filename": "Crux2-v1.0.26.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip",
-      "size": 39988206,
-      "installed_size": 112282675,
-      "elfs": [
-        "PPSA99249/notify-relay.elf",
-        "PPSA99249/sandbox-elevator.elf",
-        "PPSA99249/write-broker.elf"
-      ],
-      "source": "https://github.com/Press5elect/Crux2/releases",
-      "description": "Port of PCSX2 for PS5",
-      "last_update": "2026-12-01",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.26",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "c7257da4a0743487ade019a51e1d25fcc2950db06e9425689d891f38ef048c5d",
-      "author": "Press5elect",
-      "stars": 31,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
       "id": "nuvio-maxd-releases",
@@ -811,7 +834,7 @@
       "group": "Emulators",
       "sha256": "e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
       "author": "elripalda",
-      "stars": 266,
+      "stars": 265,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -931,7 +954,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 423,
+      "stars": 424,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1178,7 +1201,7 @@
       "sha256": "2ae7c27112dd3740db192a8ef6d565a13674b2e5f804cacad31466f325a6106d",
       "author": "tertiumndatur",
       "port": 9055,
-      "stars": 3,
+      "stars": 4,
       "icon_key": "2f5317996efeab9558418338c6a06270315ad9abb59f45e2f7833ee3909f0932"
     },
     {
@@ -1255,7 +1278,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 476,
+      "stars": 475,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1276,7 +1299,7 @@
       "group": "Emulators",
       "sha256": "9727145bea5a253527999e9d4888db86007aceed8d63e8ed252f24c50d3f46e4",
       "author": "MisterTemaki",
-      "stars": 4,
+      "stars": 5,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -1603,7 +1626,7 @@
       "sha256": "7cbc702f18610fc09bd361813a83dd639353c3631b7f796e620539408f395d27",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 81,
+      "stars": 82,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1885,7 +1908,7 @@
       "group": "Video players",
       "sha256": "3f7a8833e724f0a9d6bd2ad95f94f38c18e57c9e6e6deb3f356a470f4abb5f0f",
       "author": "HandshakeHackin",
-      "stars": 5,
+      "stars": 6,
       "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
@@ -2060,7 +2083,7 @@
       "sha256": "9925a19f57a0666a3ecf681a4d339950dbdf16c09c2a2663a5a47f28d1958dc7",
       "author": "Anime0t4ku",
       "port": 8182,
-      "stars": 5,
+      "stars": 6,
       "icon_key": "f00762130073dbb7d644faad4215956d98ea98b143350e97687fe909bd02da23"
     },
     {
@@ -2554,7 +2577,7 @@
       "group": "Emulators",
       "sha256": "7e3383932f19730efbfca1ffe6e1b11be98de7a65571177c3f2808973e8e4ebf",
       "author": "kasobos67",
-      "stars": 58,
+      "stars": 57,
       "icon_key": "742fa5b137ad426e8000ff2776abf3a1b9efb94913c5c126d614c6fc1bea8142"
     },
     {
@@ -2579,7 +2602,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 77,
+      "stars": 78,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2669,7 +2692,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 41,
+      "stars": 42,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3572,7 +3595,7 @@
       "group": "Emulators",
       "sha256": "4c6d2fab14c696304527bdf3123647fd543b5b91edbec80607833ee9bf25eaaa",
       "author": "TheRealRetro",
-      "stars": 39,
+      "stars": 38,
       "icon_key": "6905cda65f4e545a42f07770f6a8058aaa7c4ade91aaa6c09ce8df74e2f4ddf2"
     },
     {
@@ -4085,7 +4108,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 838,
+      "stars": 836,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

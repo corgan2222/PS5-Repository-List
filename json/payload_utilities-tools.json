@@ -1,8 +1,44 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-12T07:02:14Z",
+  "updated": "2026-12-13T12:03:24Z",
   "payloads": [
+    {
+      "id": "ps5-control-hub-ps5-control-hub-diag-v026",
+      "name": "PS5-Control-Hub (ps5-control-hub-diag-v026.elf)",
+      "filename": "ps5-control-hub-diag-v026.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-13",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v0.26",
+      "category": "Utilities & Tools",
+      "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 50,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-v026",
+      "name": "PS5-Control-Hub (ps5-control-hub-v026.elf)",
+      "filename": "ps5-control-hub-v026.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-13",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v0.26",
+      "category": "Utilities & Tools",
+      "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 50,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
@@ -19,7 +55,7 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 261,
+      "stars": 262,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -98,46 +134,10 @@
       "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 188,
+      "stars": 190,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
-      "id": "ps5-control-hub-ps5-control-hub-diag-v021",
-      "name": "PS5-Control-Hub (ps5-control-hub-diag-v021.elf)",
-      "filename": "ps5-control-hub-diag-v021.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-diag-v021.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-diag-v021.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.21",
-      "category": "Utilities & Tools",
-      "checksum": "8dc0bf9736135de0b8aa9365bfe82a97f75b34db89276b64cc6cdbc876fa6403",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 50,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
-    },
-    {
-      "id": "ps5-control-hub-ps5-control-hub-v021",
-      "name": "PS5-Control-Hub (ps5-control-hub-v021.elf)",
-      "filename": "ps5-control-hub-v021.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.21",
-      "category": "Utilities & Tools",
-      "checksum": "4452070f4452f6fd5b8c7c91bf5132a2c5776515840915e35a0e5ea879ce55e2",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 50,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
       "id": "ps5-usb-formatierer",
@@ -376,7 +376,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 118,
+      "stars": 117,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -491,7 +491,7 @@
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 81,
+      "stars": 82,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -510,7 +510,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 63,
+      "stars": 65,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -748,7 +748,7 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
       "port": 8090,
-      "stars": 30,
+      "stars": 32,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -1119,7 +1119,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 31,
+      "stars": 32,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -1248,7 +1248,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 97,
+      "stars": 98,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
@@ -1377,7 +1377,7 @@
       "group": "Controllers",
       "checksum": "55195ccb02fbdbfa002e9188b0eff72d7d2e6de6c7a1c91666f88c6c9ff0d6c0",
       "author": "FGGstore",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
