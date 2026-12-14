@@ -1,8 +1,29 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-13T12:03:24Z",
+  "updated": "2026-12-14T04:09:56Z",
   "payloads": [
+    {
+      "id": "ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "filename": "ps5cleanup_v1.8.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.8",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 192,
+      "fw_min": 403,
+      "fw_max": 1360,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
     {
       "id": "ps5-control-hub-ps5-control-hub-diag-v026",
       "name": "PS5-Control-Hub (ps5-control-hub-diag-v026.elf)",
@@ -55,7 +76,7 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 262,
+      "stars": 271,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -119,27 +140,6 @@
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
-      "id": "ps5-cleanup",
-      "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.7.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 190,
-      "fw_min": 403,
-      "fw_max": 1360,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
       "id": "ps5-usb-formatierer",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format.elf",
@@ -186,7 +186,7 @@
       "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/HomeScreenManager.elf",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
       "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/HomeScreenManager.elf",
-      "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Themes, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
       "last_update": "2026-12-04",
       "added": "2026-12-01T00:00:00Z",
       "version": "v2.3",
@@ -287,26 +287,6 @@
       "author": "MisterTemaki",
       "stars": 14,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "noupdate",
-      "name": "NoUpdate",
-      "filename": "NoUpdate.elf",
-      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
-      "source": "https://github.com/zerodayofficial/NoUpdate/releases",
-      "source_direct": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
-      "description": "",
-      "last_update": "2026-11-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
-      "author": "zerodayofficial",
-      "stars": 158,
-      "fw_min": 600,
-      "fw_max": 1360,
-      "icon_key": "dfde01f3d9e5bcdd4588db68fe304252a73693b8839e95fb856580288e24ee46"
     },
     {
       "id": "playbridge",
@@ -708,7 +688,7 @@
       "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 48,
+      "stars": 49,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -728,7 +708,7 @@
       "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 48,
+      "stars": 49,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -748,7 +728,7 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
       "port": 8090,
-      "stars": 32,
+      "stars": 34,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -1025,7 +1005,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 157,
+      "stars": 158,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -1081,7 +1061,7 @@
       "checksum": "bf03efc7048cc8c7b7121fca4c185e0bbf4f3e8c760cfe701116368d63062473",
       "author": "X-F1REBALL-X",
       "port": 8096,
-      "stars": 3,
+      "stars": 4,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -1119,7 +1099,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 32,
+      "stars": 33,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {

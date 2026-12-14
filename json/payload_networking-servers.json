@@ -1,26 +1,26 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-13T12:03:24Z",
+  "updated": "2026-12-14T04:09:56Z",
   "payloads": [
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.35.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+      "filename": "ps5upload-13.1.37.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.37/ps5upload-13.1.37.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.37/ps5upload-13.1.37.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-13",
+      "last_update": "2026-12-14",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.35",
+      "version": "v13.1.37",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
+      "checksum": "358022cb97961d7f7495d977dd3a8994a654bd344db14d1e4970c70c60303edc",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1770,
+      "stars": 1776,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -49,7 +49,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 113,
+      "stars": 117,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -86,7 +86,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 140,
+      "stars": 141,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -104,7 +104,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 140,
+      "stars": 141,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -568,7 +568,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 181,
+      "stars": 182,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -588,7 +588,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 181,
+      "stars": 182,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -608,7 +608,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 730,
+      "stars": 734,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -630,7 +630,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 730,
+      "stars": 734,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

@@ -1,24 +1,24 @@
 {
   "name": "PS5 Payloads - Loaders",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-12T00:40:53Z",
+  "updated": "2026-12-14T04:09:56Z",
   "payloads": [
     {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.5.1.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.1/bazzite-bootc-loader-v3.5.1.elf",
+      "filename": "bazzite-bootc-loader-v3.5.4.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.4/bazzite-bootc-loader-v3.5.4.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.1/bazzite-bootc-loader-v3.5.1.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.4/bazzite-bootc-loader-v3.5.4.elf",
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
-      "last_update": "2026-12-11",
+      "last_update": "2026-12-13",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v3.5.1",
+      "version": "v3.5.4",
       "category": "Loaders",
       "group": "Linux",
       "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf",
       "author": "VivaLaVent",
-      "stars": 676,
+      "stars": 677,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -36,7 +36,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2023,
+      "stars": 2032,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -74,23 +74,6 @@
       "author": "X-F1REBALL-X",
       "stars": 51,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "ps5-cachyos",
-      "name": "PS5-CachyOS",
-      "filename": "ps5-linux-loader-badfe48.elf",
-      "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-11-26/ps5-linux-loader-badfe48.elf",
-      "source": "https://github.com/abrocoma/PS5-CachyOS/releases",
-      "source_direct": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-11-26/ps5-linux-loader-badfe48.elf",
-      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
-      "last_update": "2026-11-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "image-2026-11-26",
-      "category": "Loaders",
-      "checksum": "779b341d3697526db6efb2ddc78212daa04d86694096eb86b9855f9b732c4ee3",
-      "author": "abrocoma",
-      "stars": 112,
-      "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
     },
     {
       "id": "elfldr",

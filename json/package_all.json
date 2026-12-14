@@ -1,8 +1,60 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-13T12:03:24Z",
+  "updated": "2026-12-14T04:09:56Z",
   "packages": [
+    {
+      "id": "blackbox",
+      "name": "blackbox",
+      "kind": "app",
+      "title_id": "PPSA11453",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.5/PPSA11453.zip",
+      "size": 61804422,
+      "installed_size": 136592421,
+      "elfs": [
+        "PPSA11453/browser-capture.elf",
+        "PPSA11453/lapy.elf",
+        "PPSA11453/link-receiver.elf",
+        "PPSA11453/pkg-installer.elf",
+        "PPSA11453/rar-extract.elf",
+        "PPSA11453/relauncher.elf"
+      ],
+      "source": "https://github.com/D3ATHLY/blackbox/releases",
+      "description": "Package installer for PS5",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.1.5",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "15c67d2985c691b73b8fc0b24853087e829a305677cbb19cba990c29c58e83ca",
+      "author": "D3ATHLY",
+      "stars": 952,
+      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.37.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.37/PS5Upload-Play-FAKE99261-13.1.37.zip",
+      "size": 19909390,
+      "installed_size": 52020927,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.37",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "bf782f5cdf8f12e68511c1063448178c27aaaf261913ac1d096b1a64f1d3131b",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1776,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
     {
       "id": "crux2",
       "name": "Crux2",
@@ -51,8 +103,80 @@
       "group": "Emulators",
       "sha256": "28cab67d258c03f59e6c6cc0b25a905f97046eb6abd9a16b060656c2eebc6141",
       "author": "bornaradusin",
-      "stars": 238,
+      "stars": 242,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0-beta.3.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-ps5-0.14.0-beta.3.zip",
+      "size": 61292081,
+      "installed_size": 141089600,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0-beta.3",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "585969b692aa8bd838f2f83cac6b2b0f579a14e68e3c740dda5cfd0bce3ab0c6",
+      "author": "leolobato",
+      "stars": 1153,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "prosperocraft",
+      "name": "ProsperoCraft",
+      "kind": "app",
+      "title_id": "PPSA99874",
+      "filename": "PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip",
+      "size": 128757448,
+      "installed_size": 252508570,
+      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
+      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
+      "last_update": "2026-12-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.316",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
+      "author": "mateo-cogeanu",
+      "stars": 66,
+      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
+    },
+    {
+      "id": "ps5-cleanup-ps5cleanup-app-1-8",
+      "name": "PS5-Cleanup",
+      "kind": "app",
+      "title_id": "PSCL00001",
+      "filename": "PS5Cleanup_App_1.8.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip",
+      "size": 23782598,
+      "installed_size": 51658339,
+      "elfs": [
+        "PSCL00001/ps5cleanup.elf"
+      ],
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-13",
+      "added": "2026-12-14T04:09:56Z",
+      "version": "v1.8",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 192,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "ps5droid",
@@ -74,31 +198,33 @@
       "group": "Emulators",
       "sha256": "6e0a1bd5344e860f9445a6f1b6c259db4da673ea0bcc216f072c1b5630c12b95",
       "author": "aarvsn",
-      "stars": 89,
+      "stars": 95,
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
+      "id": "psswanstation",
+      "name": "PSSwanStation",
       "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.35.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/PS5Upload-Play-FAKE99261-13.1.35.zip",
-      "size": 19909395,
-      "installed_size": 52020927,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "title_id": "PPSA99248",
+      "filename": "PSSwanStation-PS5-PPSA99248-build30.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build30/PSSwanStation-PS5-PPSA99248-build30.zip",
+      "size": 38250758,
+      "installed_size": 88312711,
+      "elfs": [
+        "PPSA99248/notify-relay.elf",
+        "PPSA99248/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSSwanStation/releases",
+      "description": "Port of Swanstation for PS5",
       "last_update": "2026-12-13",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.35",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "d1d16f053237ca13ee93f2fd4eb3684be4ae2f2e4b1f4e1ca2c7ff943ae2dd29",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1770,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+      "version": "build30",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "ac7fc4213fc127a338992a2455be17269e43bd612a3aab3a0498aad972ad370c",
+      "author": "Press5elect",
+      "stars": 42,
+      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
       "id": "prosperosunshine-ppsa47989",
@@ -123,7 +249,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 113,
+      "stars": 117,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -192,7 +318,7 @@
       "sha256": "db04fe01aaacba5fafe93d62af01a668039c973fbde25d81e34822da14bf5765",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 95,
+      "stars": 94,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -287,59 +413,8 @@
       "category": "Networking & Servers",
       "sha256": "0cb83bf0da3df8a10df1f4c7ed95c17db13e6c534eda65c4dfb64eb76ddb85cc",
       "author": "LedyBacer",
-      "stars": 180,
+      "stars": 181,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.2.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.2/playden-ps5-0.14.0-beta.2.zip",
-      "size": 61034618,
-      "installed_size": 140499518,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.2",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "7f668ae2ad4d0c0c6fef363d15787d495041497e6fd2ed7cce7b5546aa8530ba",
-      "author": "leolobato",
-      "stars": 1149,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "ps5-cleanup-ps5cleanup-app-1-7",
-      "name": "PS5-Cleanup",
-      "kind": "app",
-      "title_id": "PSCL00001",
-      "filename": "PS5Cleanup_App_1.7.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/PS5Cleanup_App_1.7.zip",
-      "size": 28793031,
-      "installed_size": 60513859,
-      "elfs": [
-        "PSCL00001/ps5cleanup.elf"
-      ],
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "03fb296e9e10227457a319f5ded94b693297b5efc41c330052b1f831d84e36e5",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 190,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "ps5-usb-formatierer",
@@ -387,7 +462,7 @@
       "author": "Herbrax",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
@@ -440,27 +515,6 @@
       "port": 9062,
       "stars": 51,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
-    },
-    {
-      "id": "prosperocraft",
-      "name": "ProsperoCraft",
-      "kind": "app",
-      "title_id": "PPSA99874",
-      "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.313/PPSA99874.zip",
-      "size": 128718660,
-      "installed_size": 252449907,
-      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
-      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
-      "last_update": "2026-12-06",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.313",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "1668a93840396185790f339970733cc15eed889023c3f60f820ef596879e178f",
-      "author": "mateo-cogeanu",
-      "stars": 66,
-      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
       "id": "prosperostore",
@@ -617,7 +671,7 @@
         "PPSA97979/assets/HomeScreenManager.elf"
       ],
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
-      "description": "It only does everything on your PS5 home screen. Create Folders; Custom System Fonts, Themes, Music, Avatars, Tile Icons & Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
       "last_update": "2026-12-04",
       "added": "2026-12-01T00:00:00Z",
       "version": "v2.3",
@@ -650,7 +704,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 140,
+      "stars": 141,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -702,35 +756,6 @@
       "author": "SecondCoat",
       "stars": 46,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
-    },
-    {
-      "id": "blackbox",
-      "name": "blackbox",
-      "kind": "app",
-      "title_id": "PPSA11453",
-      "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.3/PPSA11453.zip",
-      "size": 54400225,
-      "installed_size": 143892164,
-      "elfs": [
-        "PPSA11453/browser-capture.elf",
-        "PPSA11453/lapy.elf",
-        "PPSA11453/link-receiver.elf",
-        "PPSA11453/pkg-installer.elf",
-        "PPSA11453/rar-extract.elf",
-        "PPSA11453/relauncher.elf"
-      ],
-      "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "Package installer for PS5",
-      "last_update": "2026-12-02",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.1.3",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "46094ac0813394f2328dbf0065e4638b915308a8da34b67365262d18bc78b533",
-      "author": "D3ATHLY",
-      "stars": 949,
-      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
       "id": "onix-hub",
@@ -883,30 +908,6 @@
       "author": "thelinkin3000",
       "stars": 103,
       "icon_key": "027200bd38ff3257014d4c74a84782902617d1bc7d0c85eb2a5f67195a7c575f"
-    },
-    {
-      "id": "psswanstation",
-      "name": "PSSwanStation",
-      "kind": "app",
-      "title_id": "PPSA99248",
-      "filename": "PSSwanStation-PS5-PPSA99248-build29.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build29/PSSwanStation-PS5-PPSA99248-build29.zip",
-      "size": 38179237,
-      "installed_size": 93114777,
-      "elfs": [
-        "PPSA99248/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSSwanStation/releases",
-      "description": "Port of Swanstation for PS5",
-      "last_update": "2026-11-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "build29",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "14428f28443647ab74f7e784f11170a77565258148bee6ea8f935fcfad959f49",
-      "author": "Press5elect",
-      "stars": 42,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
       "id": "steam-link-ps5",
@@ -2205,7 +2206,7 @@
       "group": "Video players",
       "sha256": "dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
       "author": "LoZazaMastro",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "0567ce775be3586cd39cee3310197e6e4e135318a56b131c9379d7ff871d7bd6"
     },
     {
@@ -2692,7 +2693,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 42,
+      "stars": 43,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3224,7 +3225,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 430,
+      "stars": 431,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -4108,7 +4109,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 836,
+      "stars": 837,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
