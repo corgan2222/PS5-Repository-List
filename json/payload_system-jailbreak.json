@@ -1,22 +1,22 @@
 {
   "name": "PS5 Payloads - System & Jailbreak",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-14T04:09:56Z",
+  "updated": "2026-12-14T22:01:00Z",
   "payloads": [
     {
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
       "description": "Yet another toolbox for jailbroken PS5",
-      "last_update": "2026-12-13",
+      "last_update": "2026-12-14",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0-beta7",
+      "version": "v1.0.0-beta8",
       "category": "System & Jailbreak",
       "group": "HEN loaders",
-      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
+      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
       "author": "aydencharles",
       "port": 12800,
       "stars": 744,
@@ -26,17 +26,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.13.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.14.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-12",
+      "last_update": "2026-12-14",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.13.0",
+      "version": "v2.14.0",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "checksum": "1911b07223f2e2c2366b566165b82b5563e2c4966ef490dd041cae088b7183c1",
+      "checksum": "8c87ef8eaade2df5c5e3f8304fc672d846715c9e0d1fdf24c101465a20133a78",
       "author": "strongt1me",
       "port": 8086,
       "stars": 27,
@@ -77,7 +77,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1026,
+      "stars": 1031,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -95,7 +95,7 @@
       "group": "kstuff",
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
       "author": "EchoStretch",
-      "stars": 1390,
+      "stars": 1407,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -132,7 +132,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 419,
+      "stars": 420,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -169,7 +169,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 260,
+      "stars": 259,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -303,7 +303,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1074,
+      "stars": 1072,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -359,7 +359,7 @@
       "group": "kstuff",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 251,
+      "stars": 250,
       "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
@@ -378,7 +378,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 414,
+      "stars": 413,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"

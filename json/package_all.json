@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-14T04:09:56Z",
+  "updated": "2026-12-14T22:01:00Z",
   "packages": [
     {
       "id": "blackbox",
@@ -9,9 +9,9 @@
       "kind": "app",
       "title_id": "PPSA11453",
       "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.5/PPSA11453.zip",
-      "size": 61804422,
-      "installed_size": 136592421,
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/PPSA11453.zip",
+      "size": 62044717,
+      "installed_size": 137643939,
       "elfs": [
         "PPSA11453/browser-capture.elf",
         "PPSA11453/lapy.elf",
@@ -24,36 +24,176 @@
       "description": "Package installer for PS5",
       "last_update": "2026-12-14",
       "added": "2026-12-01T00:00:00Z",
-      "version": "2.1.5",
+      "version": "2.1.6",
       "category": "Games",
       "group": "Free shops",
-      "sha256": "15c67d2985c691b73b8fc0b24853087e829a305677cbb19cba990c29c58e83ca",
+      "sha256": "20f914009e39557b5d2dbba0d7fd64fc3472ad1e22c736f1d30dadc5dc80fcaf",
       "author": "D3ATHLY",
-      "stars": 952,
+      "stars": 956,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
+    {
+      "id": "mega-man-battle-network-cyberworld-endless",
+      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "kind": "app",
+      "title_id": "CWEN00001",
+      "filename": "cyberworld-endless-ps5.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.0/cyberworld-endless-ps5.zip",
+      "size": 6476137,
+      "installed_size": 16042840,
+      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.28.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "f7be16c92ae59baed7a1a7501508e8a481a02ed7a0921921b8210d972dae3009",
+      "author": "saschb2b",
+      "stars": 60,
+      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test5/PPSA11018-test.zip",
+      "size": 321202876,
+      "installed_size": 923355911,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-14",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v2.6.3-test5",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "a27269aa8ca5c971f4b229ef81ba86249658cecf4dc7783f175ec1ffafee8117",
+      "author": "bornaradusin",
+      "stars": 246,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86921",
+      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
+      "kind": "app",
+      "title_id": "FAKE86921",
+      "filename": "FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/FAKE86921.zip",
+      "size": 85206067,
+      "installed_size": 85189765,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.14.0",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "ef318c0748bc653f9c8ba95319dcbe77f9ed132be95c92877f871983a75e199e",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 27,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86922",
+      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
+      "kind": "app",
+      "title_id": "FAKE86922",
+      "filename": "FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/FAKE86922.zip",
+      "size": 46138735,
+      "installed_size": 46137691,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.14.0",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "09dc29c25e469bfff190dd8266b3b6015ec558dfb2cfdb25bc9b455b0c7046cb",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 27,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "kind": "app",
+      "title_id": "PPSA97979",
+      "filename": "PPSA97979.zip",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/PPSA97979.zip",
+      "size": 1175233,
+      "installed_size": 3557091,
+      "elfs": [
+        "PPSA97979/assets/HomeScreenManager.elf"
+      ],
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.4",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "e8080148536346ecd6ec3d015fae77efc183a29b92becf5e4de76fcf05fffadd",
+      "author": "lazyboy6791",
+      "port": 9797,
+      "stars": 17,
+      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.37.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.37/PS5Upload-Play-FAKE99261-13.1.37.zip",
-      "size": 19909390,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.38.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/PS5Upload-Play-FAKE99261-13.1.38.zip",
+      "size": 19909376,
       "installed_size": 52020927,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-14",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.37",
+      "version": "v13.1.38",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "bf782f5cdf8f12e68511c1063448178c27aaaf261913ac1d096b1a64f1d3131b",
+      "sha256": "79f2a576f8ac01564db506383f823d2a4395c63b90f4dfb615c57b3bde15b9a3",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
       "stars": 1776,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "psflycast",
+      "name": "PSFlycast",
+      "kind": "app",
+      "title_id": "PPSA99247",
+      "filename": "PSFlyCast-v1.4.4.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.4/PSFlyCast-v1.4.4.zip",
+      "size": 22633216,
+      "installed_size": 74804471,
+      "elfs": [
+        "PPSA99247/notify-relay.elf",
+        "PPSA99247/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSFlycast/releases",
+      "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
+      "last_update": "2026-12-14",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.4.4",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "d137a610ab2cb7d7918563e4949ec1593febf0e5f829ee06bf5355427452fd10",
+      "author": "Press5elect",
+      "stars": 43,
+      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
       "id": "crux2",
@@ -82,31 +222,6 @@
       "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
-      "id": "pc5-ppsa11018-test",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test1/PPSA11018-test.zip",
-      "size": 321191324,
-      "installed_size": 923320759,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-13",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v2.6.3-test1",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "28cab67d258c03f59e6c6cc0b25a905f97046eb6abd9a16b060656c2eebc6141",
-      "author": "bornaradusin",
-      "stars": 242,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
       "id": "playden-ps5",
       "name": "playden-ps5",
       "kind": "app",
@@ -129,7 +244,7 @@
       "group": "Emulators",
       "sha256": "585969b692aa8bd838f2f83cac6b2b0f579a14e68e3c740dda5cfd0bce3ab0c6",
       "author": "leolobato",
-      "stars": 1153,
+      "stars": 1154,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -175,7 +290,7 @@
       "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 192,
+      "stars": 193,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -198,7 +313,7 @@
       "group": "Emulators",
       "sha256": "6e0a1bd5344e860f9445a6f1b6c259db4da673ea0bcc216f072c1b5630c12b95",
       "author": "aarvsn",
-      "stars": 95,
+      "stars": 96,
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
@@ -249,52 +364,8 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 117,
+      "stars": 118,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86921",
-      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
-      "kind": "app",
-      "title_id": "FAKE86921",
-      "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86921.zip",
-      "size": 85034999,
-      "installed_size": 85018697,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.13.0",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "4cefe4a5d7553095e0f2975629210a99c4299308765df7a80780f9da4f5315c6",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 27,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86922",
-      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
-      "kind": "app",
-      "title_id": "FAKE86922",
-      "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/FAKE86922.zip",
-      "size": 45982815,
-      "installed_size": 45981771,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.13.0",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "94b05eb9fdda8f02146c9ec8c8af362cd520441ce66192067a857dd8da331d88",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 27,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "alembic",
@@ -318,7 +389,7 @@
       "sha256": "db04fe01aaacba5fafe93d62af01a668039c973fbde25d81e34822da14bf5765",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 94,
+      "stars": 95,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -413,7 +484,7 @@
       "category": "Networking & Servers",
       "sha256": "0cb83bf0da3df8a10df1f4c7ed95c17db13e6c534eda65c4dfb64eb76ddb85cc",
       "author": "LedyBacer",
-      "stars": 181,
+      "stars": 182,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -513,7 +584,7 @@
       "sha256": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 51,
+      "stars": 52,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -539,7 +610,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 629,
+      "stars": 631,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -659,31 +730,6 @@
       "icon_key": "f2681e56af5bc8475a2eafe3384347fc4f71f886d51a5fc66178e2ecf1a01834"
     },
     {
-      "id": "ps5homescreenmanager",
-      "name": "PS5HomeScreenManager",
-      "kind": "app",
-      "title_id": "PPSA97979",
-      "filename": "PPSA97979.zip",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.3/PPSA97979.zip",
-      "size": 1140226,
-      "installed_size": 3475011,
-      "elfs": [
-        "PPSA97979/assets/HomeScreenManager.elf"
-      ],
-      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
-      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.3",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "8734fe4923891ef362ba7a58966c8186f3910ad1cf876121517109bcdf1d9420",
-      "author": "lazyboy6791",
-      "port": 9797,
-      "stars": 17,
-      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
-    },
-    {
       "id": "rommps",
       "name": "RommPS",
       "kind": "app",
@@ -704,7 +750,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 141,
+      "stars": 142,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -784,7 +830,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 30,
+      "stars": 32,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -809,7 +855,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 158,
+      "stars": 160,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -861,30 +907,6 @@
       "author": "elripalda",
       "stars": 265,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
-    },
-    {
-      "id": "psflycast",
-      "name": "PSFlycast",
-      "kind": "app",
-      "title_id": "PPSA99247",
-      "filename": "PSFlyCast-v1.4.3.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.3/PSFlyCast-v1.4.3.zip",
-      "size": 22278842,
-      "installed_size": 79011156,
-      "elfs": [
-        "PPSA99247/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSFlycast/releases",
-      "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
-      "last_update": "2026-11-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.4.3",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "6c276ff9210a251748960302d37cd42313dace21ec9e64607f1b3f7e858ea772",
-      "author": "Press5elect",
-      "stars": 42,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
       "id": "slipstreamce-halo-ps5-release",
@@ -1131,7 +1153,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 481,
+      "stars": 482,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1228,7 +1250,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1515,
+      "stars": 1516,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1279,7 +1301,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 475,
+      "stars": 476,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1390,7 +1412,7 @@
       "group": "Emulators",
       "sha256": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
       "author": "darkxex",
-      "stars": 124,
+      "stars": 125,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1414,7 +1436,7 @@
       "group": "Themes & avatars",
       "sha256": "72411848fec3bc22fce4e0958b4083a447fd21da0af7ee1842129967966945fe",
       "author": "Darkatek7",
-      "stars": 22,
+      "stars": 23,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -1627,7 +1649,7 @@
       "sha256": "7cbc702f18610fc09bd361813a83dd639353c3631b7f796e620539408f395d27",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 82,
+      "stars": 83,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2181,7 +2203,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 923,
+      "stars": 926,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -3201,7 +3223,7 @@
       "sha256": "07ee5cd5d17edf12b084296662341ed32a4a9186b1f7246197ab027d443cd6ae",
       "author": "Yahballon",
       "port": 8844,
-      "stars": 5,
+      "stars": 6,
       "icon_key": "6e993692c0b529906a852adb742ccb74dad3c900315535b0ba0468656a54cfa5"
     },
     {
@@ -4109,7 +4131,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 837,
+      "stars": 838,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4242,7 +4264,7 @@
       "group": "Emulators",
       "sha256": "7944efe11211fe0299d4c68234fe3739e0f43f5ef076ee02c55c314828762c97",
       "author": "tsuramatsu1",
-      "stars": 57,
+      "stars": 58,
       "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {
@@ -4438,7 +4460,7 @@
       "group": "Video players",
       "sha256": "a62af4451c0877b967acceb74889f8d0c8d268e5764ba4f299fe723f41df7ef0",
       "author": "VivaLaVent",
-      "stars": 19,
+      "stars": 20,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -4459,7 +4481,7 @@
       "group": "Video players",
       "sha256": "5a9eeff4a0024a341a4924b8d283fe65b4ff94d7f5dbea446c8a677c4db157b6",
       "author": "VivaLaVent",
-      "stars": 19,
+      "stars": 20,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -4730,7 +4752,7 @@
       "group": "Recomp ports",
       "sha256": "ec67bdd356f57fbf8766771ef410243feb41072a07f04822a67f2b2aa603e119",
       "author": "mshivam019",
-      "stars": 37,
+      "stars": 38,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
