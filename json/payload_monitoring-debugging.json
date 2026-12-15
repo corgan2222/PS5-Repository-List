@@ -59,7 +59,7 @@
       "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
       "author": "Marice",
       "port": 9100,
-      "stars": 15,
+      "stars": 16,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -78,7 +78,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 249,
+      "stars": 250,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",

@@ -159,10 +159,10 @@
   "v": 2
  },
  "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-macOS.zip": null,
- "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/PPSA11453.zip": {
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip": {
   "kind": "app",
   "title_id": "PPSA11453",
-  "installed_size": 137643939,
+  "installed_size": 137687209,
   "elfs": [
    "PPSA11453/browser-capture.elf",
    "PPSA11453/lapy.elf",
@@ -172,7 +172,7 @@
    "PPSA11453/relauncher.elf"
   ]
  },
- "https://github.com/D3ATHLY/blackbox/releases/download/2.1.6/update.zip": null,
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/update.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-Linux.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-macOS.zip": null,
  "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip": {
@@ -185,18 +185,18 @@
    "PPSA99576/payloads/ps5sd-fan.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989-debug.zip": {
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/PPSA47989-debug.zip": {
   "kind": "app",
   "title_id": "PPSA47989",
-  "installed_size": 61861851,
+  "installed_size": 61881483,
   "elfs": [
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip": {
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.2/PPSA47989.zip": {
   "kind": "app",
   "title_id": "PPSA47989",
-  "installed_size": 61955083,
+  "installed_size": 61975067,
   "elfs": [
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
@@ -419,10 +419,10 @@
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-Portable-1.20.5.zip": null,
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-arm64-v1.20.5.zip": null,
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-x86_64-v1.20.5.zip": null,
- "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.110/Mediathek-PPSA66120-01.000.110.zip": {
+ "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip": {
   "kind": "app",
   "title_id": "PPSA66120",
-  "installed_size": 85796443,
+  "installed_size": 86122779,
   "elfs": [
    "PPSA66120/assets/helper/mt-scan.elf"
   ]
@@ -1114,19 +1114,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test5/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test8/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923355911,
+  "installed_size": 923355543,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test5/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test8/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 29405490,
+  "installed_size": 28037853,
   "elfs": []
  },
  "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
@@ -1328,11 +1328,11 @@
   "installed_size": 596459438,
   "elfs": []
  },
- "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5-ShaderCacheBuilder.zip": null,
- "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.064/LostOdyssey-PS5.zip": {
+ "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.067/LostOdyssey-PS5-ShaderCacheBuilder.zip": null,
+ "https://github.com/dragonscales123/LostOdysseyRecompPS5/releases/download/v1.002.067/LostOdyssey-PS5.zip": {
   "kind": "app",
   "title_id": "PPSA99212",
-  "installed_size": 129510069,
+  "installed_size": 129514197,
   "elfs": []
  },
  "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip": {
@@ -1563,9 +1563,9 @@
   "elfs": []
  },
  "https://github.com/kerrdec97/Game-Catalogue/releases/download/v0.0.4/Game-Catalogue-v0.0.4-Windows-x64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.5-test11/PS5BackportGUI-0.3.5-test11-macos-arm64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.5-test11/PS5BackportGUI-0.3.5-test11-macos-x86_64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.5-test11/licenses.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test1/PS5BackportGUI-0.3.6-test1-macos-arm64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test1/PS5BackportGUI-0.3.6-test1-macos-x86_64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test1/licenses.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-5.3.2-win64-folder.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-arm64.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-x86_64.zip": null,
