@@ -1,8 +1,28 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-15T16:27:16Z",
+  "updated": "2026-12-16T07:53:26Z",
   "payloads": [
+    {
+      "id": "ps5-ezremote-client",
+      "name": "ps5-ezremote-client",
+      "filename": "ezRemote-Loader-1.03.elf",
+      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/ezRemote-Loader-1.03.elf",
+      "source": "https://github.com/cy33hc/ps5-ezremote-client/releases",
+      "source_direct": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.23/ezRemote-Loader-1.03.elf",
+      "description": "",
+      "last_update": "2026-12-16",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.23",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0",
+      "author": "cy33hc",
+      "port": 6701,
+      "stars": 88,
+      "fw_max": 1422,
+      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
+    },
     {
       "id": "ps5upload",
       "name": "ps5upload",
@@ -20,7 +40,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1784,
+      "stars": 1787,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -66,7 +86,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 142,
+      "stars": 143,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -84,7 +104,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 142,
+      "stars": 143,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -222,26 +242,6 @@
       "port": 8080,
       "stars": 2,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
-    },
-    {
-      "id": "ps5-ezremote-client",
-      "name": "ps5-ezremote-client",
-      "filename": "ezRemote-Loader-1.02.elf",
-      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/ezRemote-Loader-1.02.elf",
-      "source": "https://github.com/cy33hc/ps5-ezremote-client/releases",
-      "source_direct": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.22/ezRemote-Loader-1.02.elf",
-      "description": "",
-      "last_update": "2026-11-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.22",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "ae5b9593ef9f94b9b8a9eeed794119009d716cb4c32039ec750c5167ad7943da",
-      "author": "cy33hc",
-      "port": 6701,
-      "stars": 88,
-      "fw_max": 1422,
-      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
       "id": "orbit-play-ps5",
@@ -588,7 +588,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 739,
+      "stars": 740,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -610,7 +610,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 739,
+      "stars": 740,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

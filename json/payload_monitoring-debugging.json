@@ -78,7 +78,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 250,
+      "stars": 252,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -188,7 +188,7 @@
       "author": "seregonwar",
       "port": 9020,
       "port_protocol": "tcp",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
       "ports": [
         {
@@ -220,7 +220,7 @@
       "author": "seregonwar",
       "port": 9020,
       "port_protocol": "tcp",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254",
       "ports": [
         {
@@ -342,7 +342,7 @@
       "group": "Utilities",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -361,7 +361,7 @@
       "checksum": "d663a8eb3756994a3f409a9a8624f838c4755f2924b8c936f62101920acfd285",
       "author": "smoxa",
       "port": 8585,
-      "stars": 66,
+      "stars": 67,
       "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
@@ -381,7 +381,7 @@
       "checksum": "fbb798d01fa413ca0d04b81ff9c719e1da0535e4145858459d9982e163b975d1",
       "author": "smoxa",
       "port": 8585,
-      "stars": 66,
+      "stars": 67,
       "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
@@ -440,7 +440,7 @@
       "group": "SDK & debugging",
       "checksum": "fb498d4112611619150281e0c44afbd09f144c09eaca3ab3f5b306b39450d13a",
       "author": "idlesauce",
-      "stars": 54,
+      "stars": 55,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -460,7 +460,7 @@
       "group": "SDK & debugging",
       "checksum": "73d94fea5de9086cac26385c117a0b3098890c447d67536877fb7b51c9145aac",
       "author": "idlesauce",
-      "stars": 54,
+      "stars": 55,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -480,7 +480,7 @@
       "group": "SDK & debugging",
       "checksum": "2b500bc356b5bcfca5c3e5187bcec0a37c80ed05e39348b8f06bd2e5a6f3342b",
       "author": "idlesauce",
-      "stars": 54,
+      "stars": 55,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -500,7 +500,7 @@
       "group": "SDK & debugging",
       "checksum": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701",
       "author": "idlesauce",
-      "stars": 54,
+      "stars": 55,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -574,7 +574,7 @@
       "group": "SDK & debugging",
       "checksum": "46340d3048a977f5603b3def0a0ba1c85b5c182891388442e51b39e281257b6a",
       "author": "idlesauce",
-      "stars": 58,
+      "stars": 59,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -594,7 +594,7 @@
       "group": "SDK & debugging",
       "checksum": "190b350759b4f9d50949325e84d131e0953f37a9df271c329ba43c80c0ac7a57",
       "author": "idlesauce",
-      "stars": 58,
+      "stars": 59,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -614,7 +614,7 @@
       "group": "SDK & debugging",
       "checksum": "15050c691c21c790ae970a1ee99ad3918dd1065fe5512c762fccee6d521c8066",
       "author": "idlesauce",
-      "stars": 58,
+      "stars": 59,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -634,7 +634,7 @@
       "group": "SDK & debugging",
       "checksum": "6a16c6457c604db4846632510da0975f49faba08e6cab9cfd7f84d78b4557d97",
       "author": "idlesauce",
-      "stars": 58,
+      "stars": 59,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
