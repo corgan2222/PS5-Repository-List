@@ -655,10 +655,10 @@
    "PPSA99249/write-broker.elf"
   ]
  },
- "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.4/PSFlyCast-v1.4.4.zip": {
+ "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip": {
   "kind": "app",
   "title_id": "PPSA99247",
-  "installed_size": 74804471,
+  "installed_size": 74988047,
   "elfs": [
    "PPSA99247/notify-relay.elf",
    "PPSA99247/sandbox-elevator.elf"
@@ -1625,7 +1625,6 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/font_collection.zip": null,
  "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-kit-0.45.zip": null,
  "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-ps5-0.14.0-beta.3.zip": {
   "kind": "app",

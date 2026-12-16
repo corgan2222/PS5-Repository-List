@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-16T07:53:26Z",
+  "updated": "2026-12-16T18:42:20Z",
   "packages": [
     {
       "id": "pc5-ppsa11018-test",
@@ -29,6 +29,31 @@
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
+      "id": "psflycast",
+      "name": "PSFlycast",
+      "kind": "app",
+      "title_id": "PPSA99247",
+      "filename": "PSFlyCast-v1.4.5.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip",
+      "size": 22727543,
+      "installed_size": 74988047,
+      "elfs": [
+        "PPSA99247/notify-relay.elf",
+        "PPSA99247/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSFlycast/releases",
+      "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
+      "last_update": "2026-12-16",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.4.5",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
+      "author": "Press5elect",
+      "stars": 44,
+      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
+    },
+    {
       "id": "blackbox",
       "name": "blackbox",
       "kind": "app",
@@ -54,7 +79,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 962,
+      "stars": 963,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -154,7 +179,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 124,
+      "stars": 125,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -269,7 +294,7 @@
       "sha256": "e8080148536346ecd6ec3d015fae77efc183a29b92becf5e4de76fcf05fffadd",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 19,
+      "stars": 21,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -292,33 +317,8 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1787,
+      "stars": 1791,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "psflycast",
-      "name": "PSFlycast",
-      "kind": "app",
-      "title_id": "PPSA99247",
-      "filename": "PSFlyCast-v1.4.4.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.4/PSFlyCast-v1.4.4.zip",
-      "size": 22633216,
-      "installed_size": 74804471,
-      "elfs": [
-        "PPSA99247/notify-relay.elf",
-        "PPSA99247/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSFlycast/releases",
-      "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
-      "last_update": "2026-12-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.4.4",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "d137a610ab2cb7d7918563e4949ec1593febf0e5f829ee06bf5355427452fd10",
-      "author": "Press5elect",
-      "stars": 43,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
     },
     {
       "id": "playden-ps5",
@@ -343,7 +343,7 @@
       "group": "Emulators",
       "sha256": "585969b692aa8bd838f2f83cac6b2b0f579a14e68e3c740dda5cfd0bce3ab0c6",
       "author": "leolobato",
-      "stars": 1159,
+      "stars": 1160,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -389,7 +389,7 @@
       "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 195,
+      "stars": 196,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -634,7 +634,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 636,
+      "stars": 637,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -753,7 +753,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 143,
+      "stars": 144,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1253,7 +1253,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1517,
+      "stars": 1516,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1836,7 +1836,7 @@
       "sha256": "53e5966f70d2c3173c3c566850695985408c5921f064675817d33158b46f6d19",
       "author": "LoZazaMastro",
       "stars": 15,
-      "icon_key": "0567ce775be3586cd39cee3310197e6e4e135318a56b131c9379d7ff871d7bd6"
+      "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
       "id": "ps5-forever",
@@ -2208,7 +2208,7 @@
       "sha256": "dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
       "author": "LoZazaMastro",
       "stars": 13,
-      "icon_key": "0567ce775be3586cd39cee3310197e6e4e135318a56b131c9379d7ff871d7bd6"
+      "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
       "id": "xerenge-ps5",
@@ -2921,7 +2921,7 @@
       "sha256": "f394c3a84ce61a95b67a7c0987edea596abdffe5f3b170f9e05983dc2286837d",
       "author": "LoZazaMastro",
       "stars": 13,
-      "icon_key": "0567ce775be3586cd39cee3310197e6e4e135318a56b131c9379d7ff871d7bd6"
+      "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
       "id": "devilutionxps5-devilutionx-ps5-1-0-0",
@@ -3177,7 +3177,7 @@
       "group": "Recomp ports",
       "sha256": "56f337f5066e9c830788504ebce97b992df4a37444a7306a82d011dde5de8d8c",
       "author": "griches",
-      "stars": 5,
+      "stars": 6,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -4544,7 +4544,7 @@
       "group": "Emulators",
       "sha256": "f83275f924c42a1fd0f18c3aa09dc3af04e6c703916fcd1fe9321e8e9d88d705",
       "author": "dmzebro",
-      "stars": 91,
+      "stars": 92,
       "icon_key": "eaaf13d7d15f79f7c580cd8e1e544e8de2f0538bd73b20ed9bb1a7ae053846c2"
     },
     {
