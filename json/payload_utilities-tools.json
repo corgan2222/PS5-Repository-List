@@ -98,7 +98,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 52,
+      "stars": 53,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -116,7 +116,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 52,
+      "stars": 53,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -135,7 +135,7 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 310,
+      "stars": 314,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -396,7 +396,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 120,
+      "stars": 121,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -635,7 +635,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 42,
+      "stars": 44,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -1228,7 +1228,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 100,
+      "stars": 101,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"

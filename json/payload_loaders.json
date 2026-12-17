@@ -1,24 +1,24 @@
 {
   "name": "PS5 Payloads - Loaders",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-16T18:42:20Z",
+  "updated": "2026-12-17T14:00:41Z",
   "payloads": [
     {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.5.10.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.10/bazzite-bootc-loader-v3.5.10.elf",
+      "filename": "bazzite-bootc-loader-v3.5.11.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.11/bazzite-bootc-loader-v3.5.11.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.10/bazzite-bootc-loader-v3.5.10.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.11/bazzite-bootc-loader-v3.5.11.elf",
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v3.5.10",
+      "version": "v3.5.11",
       "category": "Loaders",
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 682,
+      "stars": 683,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -345,7 +345,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 680,
+      "stars": 682,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
