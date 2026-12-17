@@ -1,8 +1,97 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-17T00:46:18Z",
+  "updated": "2026-12-17T06:55:39Z",
   "payloads": [
+    {
+      "id": "onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "description": "Yet another toolbox for jailbroken PS5",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.0-beta9",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
+      "author": "aydencharles",
+      "port": 12800,
+      "stars": 756,
+      "fw_max": 1360,
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
+      "id": "ps5-theme-ps5-theme",
+      "name": "ps5-theme (ps5-theme.elf)",
+      "filename": "ps5-theme.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.05",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 49,
+      "fw_max": 1360,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
+    {
+      "id": "ps5-theme-ps5-theme-stop",
+      "name": "ps5-theme (ps5-theme-stop.elf)",
+      "filename": "ps5-theme-stop.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.05",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "checksum": "0906ffa677cc9a0e634b9d79d7dd517e46c3a56a56e06b5bbc8f4b0f48fc5689",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 49,
+      "fw_max": 1360,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-13.1.39.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.39",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1797,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "bfpilot",
       "name": "BFpilot",
@@ -19,7 +108,7 @@
       "checksum": "929d10fc67bd6d4aaa56723e83a2af6f48a1936e51e96ca5f3fa04a298d85f67",
       "author": "ItsBlurf",
       "port": 5905,
-      "stars": 72,
+      "stars": 73,
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
@@ -57,7 +146,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1476,
+      "stars": 1486,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -76,7 +165,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 651,
+      "stars": 652,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -94,7 +183,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1160,
+      "stars": 1159,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -112,7 +201,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 681,
+      "stars": 682,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -208,7 +297,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 463,
+      "stars": 464,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -227,7 +316,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 463,
+      "stars": 464,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -244,7 +333,7 @@
       "category": "PPSA38500",
       "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
       "author": "HSgod",
-      "stars": 836,
+      "stars": 839,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -263,30 +352,10 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 432,
+      "stars": 434,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
-    },
-    {
-      "id": "onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
-      "description": "Yet another toolbox for jailbroken PS5",
-      "last_update": "2026-12-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0-beta8",
-      "category": "System & Jailbreak",
-      "group": "HEN loaders",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
-      "author": "aydencharles",
-      "port": 12800,
-      "stars": 755,
-      "fw_max": 1360,
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "id": "ps5-cooling-system-center-pro",
@@ -329,35 +398,6 @@
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-13.1.38.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.38",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1791,
-      "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
-        }
-      ]
-    },
-    {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
       "filename": "ps5cleanup_v1.8.elf",
@@ -393,7 +433,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 51,
+      "stars": 52,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -411,7 +451,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 51,
+      "stars": 52,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -470,7 +510,7 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 307,
+      "stars": 310,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -489,7 +529,7 @@
       "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
       "author": "quer3q",
       "port": 8095,
-      "stars": 698,
+      "stars": 699,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -663,7 +703,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2057,
+      "stars": 2060,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -683,7 +723,7 @@
       "group": "Saves",
       "checksum": "bad50787131d01997aadec3c242c3412f6a1fc9f55fc10f1cdd57fc61bab41c3",
       "author": "earthonion",
-      "stars": 30,
+      "stars": 31,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -701,7 +741,7 @@
       "group": "Saves",
       "checksum": "d538deae83e8c56e388446a90273e460b0125042cdab46d2e778a97ffae9ed83",
       "author": "earthonion",
-      "stars": 30,
+      "stars": 31,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -799,7 +839,7 @@
       "group": "HEN loaders",
       "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1",
       "author": "itsPLK",
-      "stars": 51,
+      "stars": 52,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -835,7 +875,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1376,
+      "stars": 1377,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -891,7 +931,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1041,
+      "stars": 1043,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1254,7 +1294,7 @@
       "group": "GTA VI",
       "checksum": "55fd65a72a6e407c873abf25aa959ea0ab1a55b5fee3d2bffec972200339dd94",
       "author": "Kuroosh",
-      "stars": 31,
+      "stars": 32,
       "icon_key": "5302dc89967e1176372a7d1dec7d16354e926cb020822ac216ddda4038e936c3"
     },
     {
@@ -1310,7 +1350,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -1330,7 +1370,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -1350,7 +1390,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -1370,7 +1410,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -1597,7 +1637,7 @@
       "author": "ps5-payload-dev",
       "port": 9021,
       "port_protocol": "tcp",
-      "stars": 217,
+      "stars": 218,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -2032,7 +2072,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 67,
+      "stars": 68,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -2082,7 +2122,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1752,
+      "stars": 1755,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -2214,7 +2254,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 348,
+      "stars": 349,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -2270,7 +2310,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 39,
+      "stars": 42,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -2695,46 +2735,6 @@
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
-      "id": "ps5-theme-ps5-theme",
-      "name": "ps5-theme (ps5-theme.elf)",
-      "filename": "ps5-theme.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v1.80/ps5-theme.elf",
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v1.80/ps5-theme.elf",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-10-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.80",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "checksum": "e27473f0f5d3a9c544ed075f3f0a0e831377e0ab5e6316dce81ad732a99c04eb",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 49,
-      "fw_max": 1360,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
-      "id": "ps5-theme-ps5-theme-stop",
-      "name": "ps5-theme (ps5-theme-stop.elf)",
-      "filename": "ps5-theme-stop.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v1.80/ps5-theme-stop.elf",
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v1.80/ps5-theme-stop.elf",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-10-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.80",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "checksum": "90a1ee926eba4277e1ed2827191151872e4d113de0c566614db51d1b4506230c",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 49,
-      "fw_max": 1360,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
       "id": "stellaps5",
       "name": "stellaPS5",
       "filename": "StellaPS5-v1.0.2.elf",
@@ -2806,7 +2806,7 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
       "port": 8090,
-      "stars": 34,
+      "stars": 35,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -3708,7 +3708,7 @@
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
       "port": 8080,
-      "stars": 232,
+      "stars": 233,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
@@ -3763,7 +3763,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 99,
+      "stars": 100,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
@@ -3822,7 +3822,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 222,
+      "stars": 223,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4004,7 +4004,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1070,
+      "stars": 1071,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4026,7 +4026,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 182,
+      "stars": 183,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -4046,7 +4046,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 182,
+      "stars": 183,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -4100,7 +4100,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 679,
+      "stars": 680,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -4319,7 +4319,7 @@
       "group": "Video players",
       "checksum": "40b9955273982cd563e1b16bd428ea6a9c399e7d4bc55b220fe223948572cdad",
       "author": "KINGDKAK",
-      "stars": 23,
+      "stars": 24,
       "icon_key": "b88ac90a62b3933120b5b02b02879bc695cd8f2b750c478754dac80ddd483e6a"
     },
     {
@@ -4337,7 +4337,7 @@
       "group": "Fan & cooling",
       "checksum": "b10b6b9b9c00efed8bf9202a83b6cb762345d1f84130a419eff7139250026b36",
       "author": "owendswang",
-      "stars": 19,
+      "stars": 20,
       "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
@@ -4357,7 +4357,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 740,
+      "stars": 741,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4379,7 +4379,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 740,
+      "stars": 741,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4401,7 +4401,7 @@
       "author": "ps5-payload-dev",
       "port": 2159,
       "port_protocol": "tcp",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -4421,7 +4421,7 @@
       "author": "ps5-payload-dev",
       "port": 2159,
       "port_protocol": "tcp",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -4441,7 +4441,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -4461,7 +4461,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -4481,7 +4481,7 @@
       "author": "ps5-payload-dev",
       "port": 2323,
       "port_protocol": "telnet",
-      "stars": 28,
+      "stars": 29,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -4629,7 +4629,7 @@
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
       "author": "juma-sayeh",
       "port": 5905,
-      "stars": 26,
+      "stars": 27,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -4648,7 +4648,7 @@
       "checksum": "6d4b905b42727dddeaedddb2a657ed0d4e7110ddd068a6daab0aafb2ba32604b",
       "author": "juma-sayeh",
       "port": 5905,
-      "stars": 26,
+      "stars": 27,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -4666,7 +4666,7 @@
       "group": "Utilities",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "author": "bizkut",
-      "stars": 32,
+      "stars": 33,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -4684,7 +4684,7 @@
       "group": "kstuff",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 250,
+      "stars": 251,
       "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
@@ -4820,7 +4820,7 @@
       "checksum": "297824ceaf6ea53fde57550adf9b5c2fc44c63ef60e8196ab92d351d1615d9cb",
       "author": "NikoBellikJR31",
       "port": 8089,
-      "stars": 3,
+      "stars": 4,
       "icon_key": "eb0f4170fab7ba662a9737de980407d5f208497d5b77209a9032cfead5de1ed5"
     },
     {
@@ -4892,7 +4892,7 @@
       "group": "Game dumps",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 308,
+      "stars": 309,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
@@ -4969,7 +4969,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 413,
+      "stars": 414,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"

@@ -1,8 +1,37 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-17T00:46:18Z",
+  "updated": "2026-12-17T06:55:39Z",
   "payloads": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-13.1.39.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/ps5upload-13.1.39.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.39",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1797,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "ftpsrv-ftpsrv-ps5-install",
       "name": "ftpsrv (ftpsrv-ps5-install.elf)",
@@ -82,35 +111,6 @@
       "port_protocol": "ftp",
       "stars": 265,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-13.1.38.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.38",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1791,
-      "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "visor-ps5",
@@ -202,7 +202,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -222,7 +222,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -242,7 +242,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -262,7 +262,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 155,
+      "stars": 156,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -492,7 +492,7 @@
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
       "port": 8080,
-      "stars": 232,
+      "stars": 233,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
@@ -548,7 +548,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 182,
+      "stars": 183,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -568,7 +568,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 182,
+      "stars": 183,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -588,7 +588,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 740,
+      "stars": 741,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -610,7 +610,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 740,
+      "stars": 741,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -632,7 +632,7 @@
       "author": "ps5-payload-dev",
       "port": 2159,
       "port_protocol": "tcp",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -652,7 +652,7 @@
       "author": "ps5-payload-dev",
       "port": 2159,
       "port_protocol": "tcp",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {
@@ -672,7 +672,7 @@
       "author": "ps5-payload-dev",
       "port": 2323,
       "port_protocol": "telnet",
-      "stars": 28,
+      "stars": 29,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {

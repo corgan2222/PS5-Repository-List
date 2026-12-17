@@ -1,8 +1,77 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-17T00:46:18Z",
+  "updated": "2026-12-17T06:55:39Z",
   "packages": [
+    {
+      "id": "parasite-eve-ps5",
+      "name": "parasite-eve-ps5",
+      "kind": "app",
+      "title_id": "PPSA77022",
+      "filename": "Parasite-Eve-PS5-v1.3.1.zip",
+      "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.1/Parasite-Eve-PS5-v1.3.1.zip",
+      "size": 23846328,
+      "installed_size": 45237579,
+      "source": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases",
+      "description": "Native PS5 port of Parasite Eve (PS1), built on the matching decomplication and PsyZ",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.3.1",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "7e3a812e500f161bf8274391bb041b63d689ca0fba6b0b4c4b2019d33d8b9e16",
+      "author": "GUMMIBRI",
+      "stars": 4,
+      "icon_key": "1ec84655d12b5c3aa1358e4a3977b36617043f31747f5e2ec94af539744ac5c0"
+    },
+    {
+      "id": "ps5-theme",
+      "name": "ps5-theme",
+      "kind": "app",
+      "title_id": "PPSA97103",
+      "filename": "Themes-App-1.10-install.zip",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/Themes-App-1.10-install.zip",
+      "size": 19168065,
+      "installed_size": 55812809,
+      "elfs": [
+        "PPSA97103/assets/payload/ps5-theme.elf"
+      ],
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-17",
+      "added": "2026-12-17T06:55:39Z",
+      "version": "v2.05",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "sha256": "a0434d4f46ee270d9669e1ee75150cd62f509c22b7662778e96e103ec8414d22",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 49,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.39.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.39/PS5Upload-Play-FAKE99261-13.1.39.zip",
+      "size": 19923078,
+      "installed_size": 52054050,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.39",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "3f4bdd61df7c88c063626a519a5b041fdacf9484f3e2ae704fe90b50540d66e6",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1797,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
     {
       "id": "pc5-ppsa11018-test",
       "name": "PC5",
@@ -51,7 +120,7 @@
       "group": "Emulators",
       "sha256": "52118cbcd9d92bbcf10b965a213fc79b6fd4b60127f2e278015de88d8c3e518a",
       "author": "leolobato",
-      "stars": 1160,
+      "stars": 1159,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -105,7 +174,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 965,
+      "stars": 967,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -324,29 +393,6 @@
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.38.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/PS5Upload-Play-FAKE99261-13.1.38.zip",
-      "size": 19909376,
-      "installed_size": 52020927,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.38",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "79f2a576f8ac01564db506383f823d2a4395c63b90f4dfb615c57b3bde15b9a3",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1791,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
       "id": "prosperocraft",
       "name": "ProsperoCraft",
       "kind": "app",
@@ -364,7 +410,7 @@
       "group": "Recomp ports",
       "sha256": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
       "author": "mateo-cogeanu",
-      "stars": 67,
+      "stars": 68,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -858,7 +904,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 160,
+      "stars": 161,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1005,27 +1051,6 @@
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
-      "id": "parasite-eve-ps5",
-      "name": "parasite-eve-ps5",
-      "kind": "app",
-      "title_id": "PPSA77022",
-      "filename": "Parasite-Eve-PS5-v1.3.0b.zip",
-      "url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.0b/Parasite-Eve-PS5-v1.3.0b.zip",
-      "size": 22545317,
-      "installed_size": 43288894,
-      "source": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases",
-      "description": "Native PS5 port of Parasite Eve (PS1), built on the matching decomplication and PsyZ",
-      "last_update": "2026-11-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.3.0b",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "c09047b750f25f87ac09a7c9d581641883e146f2e8136245319cf36dd80872c0",
-      "author": "GUMMIBRI",
-      "stars": 4,
-      "icon_key": "1ec84655d12b5c3aa1358e4a3977b36617043f31747f5e2ec94af539744ac5c0"
-    },
-    {
       "id": "ps5-playkaraoke-player",
       "name": "PS5-PlayKaraoke-Player",
       "kind": "app",
@@ -1156,7 +1181,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 484,
+      "stars": 485,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2182,7 +2207,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 927,
+      "stars": 929,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -4895,7 +4920,7 @@
       "group": "kstuff",
       "sha256": "ec6b227b233810e2e9cea2895820b74b5185732d2c2153f3508a03bc68a7f14d",
       "author": "EchoStretch",
-      "stars": 56,
+      "stars": 57,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     },
     {
