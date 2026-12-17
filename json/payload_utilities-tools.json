@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-17T06:55:39Z",
+  "updated": "2026-12-17T22:43:04Z",
   "payloads": [
     {
       "id": "ps5-theme-ps5-theme",
@@ -44,6 +44,27 @@
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "filename": "usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.82/usb_format.elf",
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.82/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-17",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.82",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "6d8e573cc348ae94926904368bb375804e058e94be7fc7573648c07db9478889",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
       "id": "ps5homescreenmanager",
       "name": "PS5HomeScreenManager",
       "filename": "HomeScreenManager.elf",
@@ -59,7 +80,7 @@
       "checksum": "a0b08e71d3cd019303319a06fb335126ab0968179edf47e80fc75c5051527e76",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 22,
+      "stars": 23,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -197,27 +218,6 @@
       "author": "abhi245y",
       "stars": 46,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
-    },
-    {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/usb_format.elf",
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.81/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-08",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.81",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "4a0b01c5aff0f04602c4cbf8777e4e9be809f79127a6cfdf61eee41d8e751fe9",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "elf-launcher",
