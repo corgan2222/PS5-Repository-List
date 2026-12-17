@@ -312,7 +312,6 @@
   "elfs": []
  },
  "https://github.com/Iswebro/console-shelf-ps5/releases/download/v0.1.1/isShelf-v0.1.1-Source-and-Relink.zip": null,
- "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.9/BFpilot-0.5.0-source.zip": null,
  "https://github.com/ItsBlurf/BFplayer/releases/download/v0.1.0-alpha.44/BFplayer-standalone.zip": {
   "kind": "payloads",
   "installed_size": 17984632,
@@ -1625,11 +1624,12 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-kit-0.45.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-ps5-0.14.0-beta.3.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/Playden-USB-Studio-win-x64.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-kit-0.46.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141089600,
+  "installed_size": 141131718,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",

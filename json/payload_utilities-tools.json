@@ -174,7 +174,7 @@
       "checksum": "4a0b01c5aff0f04602c4cbf8777e4e9be809f79127a6cfdf61eee41d8e751fe9",
       "author": "strongt1me",
       "port": 8090,
-      "stars": 16,
+      "stars": 17,
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
@@ -356,7 +356,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 119,
+      "stars": 120,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -595,7 +595,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 37,
+      "stars": 39,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {

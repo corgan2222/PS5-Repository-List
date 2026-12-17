@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-16T18:42:20Z",
+  "updated": "2026-12-17T00:46:18Z",
   "packages": [
     {
       "id": "pc5-ppsa11018-test",
@@ -29,6 +29,32 @@
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0-beta.4.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip",
+      "size": 61308395,
+      "installed_size": 141131718,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-16",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0-beta.4",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "52118cbcd9d92bbcf10b965a213fc79b6fd4b60127f2e278015de88d8c3e518a",
+      "author": "leolobato",
+      "stars": 1160,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "psflycast",
       "name": "PSFlycast",
       "kind": "app",
@@ -42,7 +68,7 @@
         "PPSA99247/sandbox-elevator.elf"
       ],
       "source": "https://github.com/Press5elect/PSFlycast/releases",
-      "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
+      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
       "last_update": "2026-12-16",
       "added": "2026-12-01T00:00:00Z",
       "version": "v1.4.5",
@@ -50,8 +76,8 @@
       "group": "Emulators",
       "sha256": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
       "author": "Press5elect",
-      "stars": 44,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
+      "stars": 45,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "blackbox",
@@ -79,7 +105,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 963,
+      "stars": 965,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -105,8 +131,8 @@
       "group": "Emulators",
       "sha256": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
       "author": "Press5elect",
-      "stars": 31,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
+      "stars": 32,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "mediathek-ps5",
@@ -205,7 +231,7 @@
       "sha256": "210798fbb6a496ba7b713e6c450581ff2e72d9acd43affe044333be8be4bcdb2",
       "author": "Press5elect",
       "stars": 42,
-      "icon_key": "164b883becef2979f05ae95d4d26ecd2cf3c6525b0a6418a5cb9b2233fd2db9e"
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "lostodysseyrecompps5",
@@ -319,32 +345,6 @@
       "port_protocol": "tcp",
       "stars": 1791,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.3.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.3/playden-ps5-0.14.0-beta.3.zip",
-      "size": 61292081,
-      "installed_size": 141089600,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-13",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.3",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "585969b692aa8bd838f2f83cac6b2b0f579a14e68e3c740dda5cfd0bce3ab0c6",
-      "author": "leolobato",
-      "stars": 1160,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "prosperocraft",
@@ -530,7 +530,7 @@
       "sha256": "8d5f11da7fe02edbec54022b5a562d0219c7aa8b4b8d4922d799df3125ccb2f7",
       "author": "strongt1me",
       "port": 8090,
-      "stars": 16,
+      "stars": 17,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -753,7 +753,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 144,
+      "stars": 145,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1107,7 +1107,7 @@
       "sha256": "86f7391e54cf2d7f67f1d7c3f7de55af20a419d75eba5bf9bd398dffc4c79782",
       "author": "Shabbypenguin",
       "port": 8080,
-      "stars": 7,
+      "stars": 8,
       "icon_key": "cdd636a2c156baab2e24d3ce355ed9b1c21832c93c877a4ef4f73602ea0cc598"
     },
     {
@@ -1156,7 +1156,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 483,
+      "stars": 484,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1253,7 +1253,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1516,
+      "stars": 1517,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1701,7 +1701,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 52,
+      "stars": 53,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2182,7 +2182,7 @@
       "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 926,
+      "stars": 927,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
