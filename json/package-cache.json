@@ -588,8 +588,8 @@
   "elfs": []
  },
  "https://github.com/MisterTemaki/stellaPS5/releases/download/v1.0.2/stella-ps5-v1.0.2-src.zip": null,
- "https://github.com/MostimaJK/ControllerHub/releases/download/v1.0.0/ControllerHub-v1.0.0-source.zip": null,
- "https://github.com/MostimaJK/ControllerHub/releases/download/v1.0.0/ControllerHub-v1.0.0-win-x64.zip": null,
+ "https://github.com/MostimaJK/ControllerHub/releases/download/v1.1.0/ControllerHub-v1.1.0-source.zip": null,
+ "https://github.com/MostimaJK/ControllerHub/releases/download/v1.1.0/ControllerHub-v1.1.0-win-x64.zip": null,
  "https://github.com/Oliv3rmoon/Datura/releases/download/01.001.002/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
@@ -1122,19 +1122,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test9/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-g29-test2/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923440759,
+  "installed_size": 923952021,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test9/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.2-g29-test2/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 62228499,
+  "installed_size": 76157195,
   "elfs": []
  },
  "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
@@ -1571,9 +1571,9 @@
   "elfs": []
  },
  "https://github.com/kerrdec97/Game-Catalogue/releases/download/v0.0.4/Game-Catalogue-v0.0.4-Windows-x64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test1/PS5BackportGUI-0.3.6-test1-macos-arm64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test1/PS5BackportGUI-0.3.6-test1-macos-x86_64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test1/licenses.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test2/PS5BackportGUI-0.3.6-test2-macos-arm64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test2/PS5BackportGUI-0.3.6-test2-macos-x86_64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test2/licenses.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-5.3.2-win64-folder.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-arm64.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-x86_64.zip": null,

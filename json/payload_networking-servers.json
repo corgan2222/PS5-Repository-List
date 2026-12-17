@@ -20,7 +20,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1799,
+      "stars": 1800,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -49,7 +49,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 266,
+      "stars": 267,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -89,7 +89,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 266,
+      "stars": 267,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -109,7 +109,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 266,
+      "stars": 267,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -146,7 +146,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 145,
+      "stars": 146,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -164,7 +164,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 145,
+      "stars": 146,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -318,7 +318,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 75,
+      "stars": 76,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
