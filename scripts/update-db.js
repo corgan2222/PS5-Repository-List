@@ -233,9 +233,14 @@ function toRecentCommits(commitsData) {
   }));
 }
 
+/* The newest release that is neither a draft nor a pre-release: a pre-release is a test version for those who fetch
+   it themselves, and the catalog must not offer it to everyone. A repository that has only pre-releases among the
+   last ten publishes everything that way: its newest pre-release stands. GitHub lists releases newest first. */
 function toLatestRelease(releasesData) {
-  if (!Array.isArray(releasesData) || releasesData.length === 0) return null;
-  const rel = releasesData[0];
+  if (!Array.isArray(releasesData)) return null;
+  const published = releasesData.filter((r) => r && !r.draft);
+  const rel = published.find((r) => !r.prerelease) || published[0];
+  if (!rel) return null;
   return {
     id: rel.id,
     tagName: rel.tag_name,
@@ -307,7 +312,7 @@ async function fetchRepoData(rawUrl, cacheCandidate, nowIso) {
 
   let latestRelease = null;
   try {
-    latestRelease = toLatestRelease(await getJSON(`${repoBase}/releases?per_page=1`));
+    latestRelease = toLatestRelease(await getJSON(`${repoBase}/releases?per_page=10`));
   } catch (error) {
     console.warn(`-> Attention : Impossible de récupérer la release pour ${owner}/${repoName} (${error.message})`);
   }
@@ -478,7 +483,11 @@ async function main() {
   );
 }
 
-main().catch((error) => {
-  console.error(`Échec de la génération : ${error.stack || error.message}`);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((error) => {
+    console.error(`Échec de la génération : ${error.stack || error.message}`);
+    process.exit(1);
+  });
+}
+
+module.exports = { toLatestRelease };
