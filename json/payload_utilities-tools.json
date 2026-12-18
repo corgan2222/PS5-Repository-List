@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T06:47:55Z",
+  "updated": "2026-12-18T06:54:54Z",
   "payloads": [
     {
       "id": "ps5-theme-ps5-theme",
@@ -203,6 +203,23 @@
       ]
     },
     {
+      "id": "dcord",
+      "name": "dcord",
+      "filename": "dcord-installer.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf",
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "last_update": "2026-12-10",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.8.3-alpha",
+      "category": "Utilities & Tools",
+      "checksum": "e7d4007c200a4b1f4aa1ba1c7d645eef00444ee9bf4adc52b997c99a8cc02071",
+      "author": "abhi245y",
+      "stars": 46,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
       "id": "elf-launcher",
       "name": "elf-launcher",
       "filename": "elf-launcher.elf",
@@ -383,6 +400,24 @@
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
+    },
+    {
+      "id": "home5",
+      "name": "Home5",
+      "filename": "PPSA11019-reader.elf",
+      "url": "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/PPSA11019-reader.elf",
+      "source": "https://github.com/bornaradusin/Home5/releases",
+      "source_direct": "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/PPSA11019-reader.elf",
+      "description": "Home Assistant on a jailbroken PS5: rooms, lights, blinds, thermostats and scenes with the DualSense. L2/R2 dim lights, the light bar follows them. Rooms rearranged on the PS5 only.",
+      "last_update": "2026-11-10",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.1.0-shortcuts-test4",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "e7f3fe65a93496353a5af59bc985a9429adc55ee049c47a8868605a8b9928f4b",
+      "author": "bornaradusin",
+      "stars": 2,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "liveshell-liveshell",
@@ -806,6 +841,24 @@
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
+      "id": "ps5-solobridge",
+      "name": "ps5-solobridge",
+      "filename": "solobridge.elf",
+      "url": "https://github.com/hebiii994/ps5-solobridge/releases/download/v0.1.2-test1/solobridge.elf",
+      "source": "https://github.com/hebiii994/ps5-solobridge/releases",
+      "source_direct": "https://github.com/hebiii994/ps5-solobridge/releases/download/v0.1.2-test1/solobridge.elf",
+      "description": "PS5 game + system audio on a Focusrite Scarlett Solo (UAC2) over USB - resident payload for jailbroken PS5",
+      "last_update": "2026-10-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.1.2-test1",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "a703c8cf315f5e522fccca94de46ebfb95b79e4f08ad8f6a1792e97648682369",
+      "author": "hebiii994",
+      "stars": 1,
+      "icon_key": "c903e6b7c34911a034f352a053cff48d28144f9d023881e02d169d8f631273dc"
+    },
+    {
       "id": "poords4-poords4",
       "name": "PoorDS4 (PoorDS4.elf)",
       "filename": "PoorDS4.elf",
@@ -937,42 +990,6 @@
       "icon_key": "0c6b71dfe8d77d3a15e87abce46b0c365f48ce91aaec0655026a15ff6a2e09a9"
     },
     {
-      "id": "ps5-solobridge-installer",
-      "name": "ps5-solobridge (installer.elf)",
-      "filename": "installer.elf",
-      "url": "https://github.com/hebiii994/ps5-solobridge/releases/download/v0.1.1/installer.elf",
-      "source": "https://github.com/hebiii994/ps5-solobridge/releases",
-      "source_direct": "https://github.com/hebiii994/ps5-solobridge/releases/download/v0.1.1/installer.elf",
-      "description": "PS5 game + system audio on a Focusrite Scarlett Solo (UAC2) over USB - resident payload for jailbroken PS5",
-      "last_update": "2026-10-17",
-      "added": "2026-12-18T06:47:55Z",
-      "version": "v0.1.1",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "da194b450178f0d7c8651d9e31f18819085730c5b943e89a0e075c77d1228663",
-      "author": "hebiii994",
-      "stars": 1,
-      "icon_key": "c903e6b7c34911a034f352a053cff48d28144f9d023881e02d169d8f631273dc"
-    },
-    {
-      "id": "ps5-solobridge-solobridge",
-      "name": "ps5-solobridge (solobridge.elf)",
-      "filename": "solobridge.elf",
-      "url": "https://github.com/hebiii994/ps5-solobridge/releases/download/v0.1.1/solobridge.elf",
-      "source": "https://github.com/hebiii994/ps5-solobridge/releases",
-      "source_direct": "https://github.com/hebiii994/ps5-solobridge/releases/download/v0.1.1/solobridge.elf",
-      "description": "PS5 game + system audio on a Focusrite Scarlett Solo (UAC2) over USB - resident payload for jailbroken PS5",
-      "last_update": "2026-10-17",
-      "added": "2026-12-18T06:47:55Z",
-      "version": "v0.1.1",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "9ddf826b4b332809678d024bb7c008ba6c2a44981367730f341e4571a0e28d67",
-      "author": "hebiii994",
-      "stars": 1,
-      "icon_key": "c903e6b7c34911a034f352a053cff48d28144f9d023881e02d169d8f631273dc"
-    },
-    {
       "id": "ps5-60fps",
       "name": "ps5-60FPS",
       "filename": "fps60.elf",
@@ -1029,6 +1046,25 @@
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
+      "id": "hearbridge-browser",
+      "name": "HearBridge-Browser",
+      "filename": "hearbridge-browser-1.0.1.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases/download/v1.0.1-beta/hearbridge-browser-1.0.1.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases/download/v1.0.1-beta/hearbridge-browser-1.0.1.elf",
+      "description": "Stream PS5 console audio to any browser on your local network",
+      "last_update": "2026-10-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.1-beta",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "bf03efc7048cc8c7b7121fca4c185e0bbf4f3e8c760cfe701116368d63062473",
+      "author": "X-F1REBALL-X",
+      "port": 8096,
+      "stars": 4,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
       "id": "ps5-media-gallery-payload",
       "name": "PS5-Media-Gallery-Payload",
       "filename": "ps5-media-gallery.elf",
@@ -1083,25 +1119,6 @@
       "author": "pedro9261",
       "stars": 2,
       "icon_key": "c117f8524293d3109171b583deaabbc13416636b0461f276c1258d978175a90e"
-    },
-    {
-      "id": "hearbridge-browser",
-      "name": "HearBridge-Browser",
-      "filename": "hearbridge-browser-1.0.0.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases/download/v1.0.0/hearbridge-browser-1.0.0.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases/download/v1.0.0/hearbridge-browser-1.0.0.elf",
-      "description": "Stream PS5 console audio to any browser on your local network",
-      "last_update": "2026-10-11",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "4cd1c146c5d85a3273fe7175e00f17d9603dc6b89d4c0717d545e677b435ed6f",
-      "author": "X-F1REBALL-X",
-      "port": 8096,
-      "stars": 4,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "tachen-tachen-compatibilityuntested",
@@ -1362,6 +1379,24 @@
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {
+      "id": "svtplay",
+      "name": "svtplay",
+      "filename": "svtplay-install.elf",
+      "url": "https://github.com/ps5-payload-dev/svtplay/releases/download/v0.4/svtplay-install.elf",
+      "source": "https://github.com/ps5-payload-dev/svtplay/releases",
+      "source_direct": "https://github.com/ps5-payload-dev/svtplay/releases/download/v0.4/svtplay-install.elf",
+      "description": "An unofficial 10-foot webapp UI for svtplay.se",
+      "last_update": "2026-09-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.4",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "checksum": "b6fdfe6d714298dc49a936ac731493ffc80dabd467da5e0ce595db7ea75f39a1",
+      "author": "ps5-payload-dev",
+      "stars": 7,
+      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+    },
+    {
       "id": "launchpad",
       "name": "launchpad",
       "filename": "launchpad-install.elf",
@@ -1377,24 +1412,6 @@
       "checksum": "5f53da68491229b52e18f84017975be3753487fee6e0f22c55d8e7a11fafed02",
       "author": "ps5-payload-dev",
       "stars": 2,
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
-    },
-    {
-      "id": "svtplay",
-      "name": "svtplay",
-      "filename": "svtplay-install.elf",
-      "url": "https://github.com/ps5-payload-dev/svtplay/releases/download/v0.3/svtplay-install.elf",
-      "source": "https://github.com/ps5-payload-dev/svtplay/releases",
-      "source_direct": "https://github.com/ps5-payload-dev/svtplay/releases/download/v0.3/svtplay-install.elf",
-      "description": "An unofficial 10-foot webapp UI for svtplay.se",
-      "last_update": "2026-08-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "checksum": "31f2caac7d53b8754bb37cb0364e615bfc38fc5f02c886d286a4f9e603b56832",
-      "author": "ps5-payload-dev",
-      "stars": 7,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
     },
     {

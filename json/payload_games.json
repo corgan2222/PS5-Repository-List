@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T06:47:55Z",
+  "updated": "2026-12-18T06:54:54Z",
   "payloads": [
     {
       "id": "alembic",
@@ -23,6 +23,24 @@
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-16",
+      "added": "2026-12-15T16:27:16Z",
+      "version": "v0.14.0-beta.4",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "stars": 1161,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
       "filename": "patchdl_0.3.17.elf",
@@ -38,7 +56,7 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 441,
+      "stars": 442,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -102,6 +120,25 @@
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
+      "id": "hldrive",
+      "name": "HLDRIVE",
+      "filename": "HLDRIVE.2.0.0.elf",
+      "url": "https://github.com/louro2023/HLDRIVE/releases/download/v2.0.0/HLDRIVE.2.0.0.elf",
+      "source": "https://github.com/louro2023/HLDRIVE/releases",
+      "source_direct": "https://github.com/louro2023/HLDRIVE/releases/download/v2.0.0/HLDRIVE.2.0.0.elf",
+      "description": "Gerenciador homebrew de arquivos para PS5 com Google Drive publico, downloads para o console e interface web. Versao experimental.",
+      "last_update": "2026-12-07",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.0.0",
+      "category": "Games",
+      "group": "Free shops",
+      "checksum": "ce2acddc5b63c7904bd87801a79623a5ca72206186dc808a91b27350a66cd4e7",
+      "author": "louro2023",
+      "port": 8081,
+      "stars": 5,
+      "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
+    },
+    {
       "id": "genplusgxps5",
       "name": "genplusgxPS5",
       "filename": "GenesisPlusGXPS5-v2.4.0.elf",
@@ -118,24 +155,6 @@
       "author": "MisterTemaki",
       "stars": 15,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-06",
-      "added": "2026-12-15T16:27:16Z",
-      "version": "v0.13.0",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1161,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "snes9xps5",
@@ -474,6 +493,24 @@
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
+      "id": "mandrake",
+      "name": "Mandrake",
+      "filename": "SwanStationPS5-DiscDaemon.elf",
+      "url": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/SwanStationPS5-DiscDaemon.elf",
+      "source": "https://github.com/Oliv3rmoon/Mandrake/releases",
+      "source_direct": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/SwanStationPS5-DiscDaemon.elf",
+      "description": "N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
+      "last_update": "2026-10-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.8.1",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "ce59bc04e405bac3418ac0d199e83d00f144fdfddc5996dde6372019a46e6407",
+      "author": "Oliv3rmoon",
+      "stars": 1,
+      "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
+    },
+    {
       "id": "playshell",
       "name": "PlayShell",
       "filename": "playshell.elf",
@@ -510,24 +547,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "mandrake",
-      "name": "Mandrake",
-      "filename": "SwanStationPS5-DiscDaemon.elf",
-      "url": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.6.1/SwanStationPS5-DiscDaemon.elf",
-      "source": "https://github.com/Oliv3rmoon/Mandrake/releases",
-      "source_direct": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.6.1/SwanStationPS5-DiscDaemon.elf",
-      "description": "N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
-      "last_update": "2026-10-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.6.1",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "ce59bc04e405bac3418ac0d199e83d00f144fdfddc5996dde6372019a46e6407",
-      "author": "Oliv3rmoon",
-      "stars": 1,
-      "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
-    },
-    {
       "id": "beetlepceps5",
       "name": "beetlepcePS5",
       "filename": "BeetlePCEPS5-v1.1.1.elf",
@@ -562,25 +581,6 @@
       "author": "BrinooTk",
       "stars": 429,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
-    },
-    {
-      "id": "hldrive",
-      "name": "HLDRIVE",
-      "filename": "HLDRIVE.elf",
-      "url": "https://github.com/louro2023/HLDRIVE/releases/download/v1.0.2/HLDRIVE.elf",
-      "source": "https://github.com/louro2023/HLDRIVE/releases",
-      "source_direct": "https://github.com/louro2023/HLDRIVE/releases/download/v1.0.2/HLDRIVE.elf",
-      "description": "Gerenciador homebrew de arquivos para PS5 com Google Drive publico, downloads para o console e interface web. Versao experimental.",
-      "last_update": "2026-10-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.2",
-      "category": "Games",
-      "group": "Free shops",
-      "checksum": "9cb2fec2567f80207e2225fa140aa742a9f0039f1b7f4bcf66fe3a421de9809f",
-      "author": "louro2023",
-      "port": 8081,
-      "stars": 5,
-      "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
     },
     {
       "id": "exfat2ampr",
