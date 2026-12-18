@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-18T14:54:41Z",
+  "updated": "2026-12-18T23:24:48Z",
   "packages": [
     {
       "id": "mediathek-ps5",
@@ -80,6 +80,27 @@
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
+      "id": "ps5-eternaldarkness",
+      "name": "PS5_EternalDarkness",
+      "kind": "app",
+      "title_id": "PPSA99314",
+      "filename": "EternalDarkness-PS5-0.10.0.zip",
+      "url": "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.10.0/EternalDarkness-PS5-0.10.0.zip",
+      "size": 146274979,
+      "installed_size": 353532958,
+      "source": "https://github.com/griches/PS5_EternalDarkness/releases",
+      "description": "Eternal Darkness: Sanity's Requiem on the PS5 (homebrew), built from Eternal Darkness Recomp and your own disc",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.10.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "cd8d1884fd415d61567dafe3c37bf590fdff72d154ab4acceceac926c46f5b4d",
+      "author": "griches",
+      "stars": 8,
+      "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
+    },
+    {
       "id": "ps5droid",
       "name": "PS5Droid",
       "kind": "payloads",
@@ -133,22 +154,22 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.42.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-Play-FAKE99261-13.1.42.zip",
-      "size": 19923083,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.43.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-Play-FAKE99261-13.1.43.zip",
+      "size": 19923077,
       "installed_size": 52054050,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-18",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.42",
+      "version": "v13.1.43",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "231564ca346589038824d6d7a3952d54bd0de00c1d2620c3e11cb48a209db0cc",
+      "sha256": "3ff0d4586b8e2a9cf06c65721574d573a2bd73c1f907c4f5d78169d8a14897f6",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1807,
+      "stars": 1808,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -367,7 +388,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 972,
+      "stars": 974,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -898,7 +919,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -1327,7 +1348,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1515,
+      "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -3490,27 +3511,6 @@
       "icon_key": "d543d8765ee0b970f68720ba657535c71549026472d34977d79303ff8cc05f3d"
     },
     {
-      "id": "ps5-eternaldarkness",
-      "name": "PS5_EternalDarkness",
-      "kind": "app",
-      "title_id": "PPSA99314",
-      "filename": "EternalDarkness-PS5-0.9.5.zip",
-      "url": "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.9.5/EternalDarkness-PS5-0.9.5.zip",
-      "size": 56127239,
-      "installed_size": 116998386,
-      "source": "https://github.com/griches/PS5_EternalDarkness/releases",
-      "description": "Eternal Darkness: Sanity's Requiem on the PS5 (homebrew), built from Eternal Darkness Recomp and your own disc",
-      "last_update": "2026-10-19",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9.5",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "b467dbd86b2a53223f5c4e209d4025371aa911bfaf37985a9a783310aafcb465",
-      "author": "griches",
-      "stars": 8,
-      "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
-    },
-    {
       "id": "ps5gbcx",
       "name": "PS5GBCX",
       "kind": "app",
@@ -4158,7 +4158,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 839,
+      "stars": 838,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

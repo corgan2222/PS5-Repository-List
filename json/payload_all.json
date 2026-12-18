@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T19:33:13Z",
+  "updated": "2026-12-18T23:24:48Z",
   "payloads": [
     {
       "id": "bfpilot",
@@ -21,6 +21,42 @@
       "port": 5905,
       "stars": 74,
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps4",
+      "name": "garlic-worker (garlic-worker-ps4.elf)",
+      "filename": "garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps4.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps4.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.10",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "392d74ea6e8186b2b18b41160bc60eca508b4da998bbea112ad33f209b6eaee0",
+      "author": "earthonion",
+      "stars": 32,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps5",
+      "name": "garlic-worker (garlic-worker-ps5.elf)",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps5.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps5.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.10",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "53fcd1aa5ae7bb259ef6966fed5a33a9ededed0545471451c772d61ecb387b19",
+      "author": "earthonion",
+      "stars": 32,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "playden-ps5",
@@ -61,21 +97,21 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.42.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf",
+      "filename": "ps5upload-13.1.43.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-18",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.42",
+      "version": "v13.1.43",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "c093d6782ae4cb35e8c03343389bd10a83bddae0cf727ced110a6478ffa21b31",
+      "checksum": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1807,
+      "stars": 1808,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -241,7 +277,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1528,
+      "stars": 1529,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -260,7 +296,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 657,
+      "stars": 659,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -356,7 +392,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 468,
+      "stars": 469,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -375,7 +411,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 468,
+      "stars": 469,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -392,7 +428,7 @@
       "category": "PPSA38500",
       "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
       "author": "HSgod",
-      "stars": 849,
+      "stars": 850,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -411,7 +447,7 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 446,
+      "stars": 447,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -569,7 +605,7 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 318,
+      "stars": 319,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -747,42 +783,6 @@
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps4",
-      "name": "garlic-worker (garlic-worker-ps4.elf)",
-      "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps4.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps4.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.9",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "bad50787131d01997aadec3c242c3412f6a1fc9f55fc10f1cdd57fc61bab41c3",
-      "author": "earthonion",
-      "stars": 32,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps5",
-      "name": "garlic-worker (garlic-worker-ps5.elf)",
-      "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.9",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "d538deae83e8c56e388446a90273e460b0125042cdab46d2e778a97ffae9ed83",
-      "author": "earthonion",
-      "stars": 32,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "ps5-exporter",
@@ -1502,7 +1502,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1515,
+      "stars": 1514,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2122,7 +2122,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1762,
+      "stars": 1763,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -3082,7 +3082,7 @@
       "group": "Controllers",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
-      "stars": 173,
+      "stars": 174,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -3100,7 +3100,7 @@
       "group": "Controllers",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
-      "stars": 173,
+      "stars": 174,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -3118,7 +3118,7 @@
       "group": "Controllers",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 173,
+      "stars": 174,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -4118,7 +4118,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 685,
+      "stars": 686,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -4375,7 +4375,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 747,
+      "stars": 748,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4397,7 +4397,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 747,
+      "stars": 748,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

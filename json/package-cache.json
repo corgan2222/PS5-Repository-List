@@ -1469,10 +1469,10 @@
   "installed_size": 87572915,
   "elfs": []
  },
- "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.9.5/EternalDarkness-PS5-0.9.5.zip": {
+ "https://github.com/griches/PS5_EternalDarkness/releases/download/v0.10.0/EternalDarkness-PS5-0.10.0.zip": {
   "kind": "app",
   "title_id": "PPSA99314",
-  "installed_size": 116998386,
+  "installed_size": 353532958,
   "elfs": []
  },
  "https://github.com/griches/PS5_GeometryWars2/releases/download/v1.0.0/GeometryWars2-PS5-1.0.0.zip": {
@@ -1876,11 +1876,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-Play-FAKE99261-13.1.42.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-13.1.43-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-13.1.43-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-13.1.43-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-13.1.43-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-Play-FAKE99261-13.1.43.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054050,
