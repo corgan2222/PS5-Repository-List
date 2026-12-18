@@ -1,8 +1,33 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-18T01:58:31Z",
+  "updated": "2026-12-18T06:47:55Z",
   "packages": [
+    {
+      "id": "prosperolight",
+      "name": "ProsperoLight",
+      "kind": "app",
+      "title_id": "PPSA99002",
+      "filename": "PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.350/PPSA99002.zip",
+      "size": 41668973,
+      "installed_size": 119505437,
+      "elfs": [
+        "PPSA99002/lapy.elf",
+        "PPSA99002/ps5-hid-service.elf",
+        "PPSA99002/self-updater.elf"
+      ],
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
+      "description": "An unofficial Moonlight port (game streaming) for PS5",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.000.350",
+      "category": "Networking & Servers",
+      "sha256": "80d559e12847fd3f22eb6b85aeee46c8d6b1f2972d94f6c78b1326e7138b02d7",
+      "author": "LedyBacer",
+      "stars": 181,
+      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
+    },
     {
       "id": "alembic",
       "name": "Alembic",
@@ -92,34 +117,8 @@
       "group": "Emulators",
       "sha256": "3da34031b06cbeb0ee5ecd8cbd5139b6679a8f31bf12452e112d0a8e7e2ed904",
       "author": "bornaradusin",
-      "stars": 252,
+      "stars": 253,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
-      "id": "prosperosunshine-ppsa47989",
-      "name": "ProsperoSunshine",
-      "kind": "app",
-      "title_id": "PPSA47989",
-      "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989.zip",
-      "size": 25923464,
-      "installed_size": 62107082,
-      "elfs": [
-        "PPSA47989/payloads/prospero_sunshine.elf"
-      ],
-      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
-      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0-rc.3",
-      "category": "Networking & Servers",
-      "group": "Cloud gaming",
-      "sha256": "2763adf90040fbb3b519d9e8f84d78d3c6e896cffb796ba041d8f3a400e7168b",
-      "author": "Darkatek7",
-      "port": 47990,
-      "port_protocol": "https",
-      "stars": 125,
-      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
       "id": "ps5-theme",
@@ -188,34 +187,8 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1800,
+      "stars": 1801,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.4.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip",
-      "size": 61308395,
-      "installed_size": 141131718,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.4",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "52118cbcd9d92bbcf10b965a213fc79b6fd4b60127f2e278015de88d8c3e518a",
-      "author": "leolobato",
-      "stars": 1161,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "psflycast",
@@ -268,7 +241,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 970,
+      "stars": 971,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -320,30 +293,6 @@
       "author": "M0S4YSH3LL0",
       "stars": 2,
       "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
-    },
-    {
-      "id": "prosperolight",
-      "name": "ProsperoLight",
-      "kind": "app",
-      "title_id": "PPSA99002",
-      "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.320/PPSA99002.zip",
-      "size": 41048464,
-      "installed_size": 117722763,
-      "elfs": [
-        "PPSA99002/lapy.elf",
-        "PPSA99002/self-updater.elf"
-      ],
-      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
-      "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "last_update": "2026-12-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.000.320",
-      "category": "Networking & Servers",
-      "sha256": "28aea45b7b241c322bce47a50fffe16901ef3c28bf1f076cee9f9fca6f9fc4d5",
-      "author": "LedyBacer",
-      "stars": 181,
-      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
       "id": "psswanstation",
@@ -530,32 +479,30 @@
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
-      "id": "dcord",
-      "name": "dcord",
+      "id": "prosperosunshine-ppsa47989",
+      "name": "ProsperoSunshine",
       "kind": "app",
-      "title_id": "PPSA99072",
-      "filename": "dcord-0.8.3-alpha.zip",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip",
-      "size": 39712095,
-      "installed_size": 90027346,
+      "title_id": "PPSA47989",
+      "filename": "PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip",
+      "size": 25848766,
+      "installed_size": 61955083,
       "elfs": [
-        "PPSA99072/assets/controller-audio.elf",
-        "PPSA99072/assets/dcord-capture.elf",
-        "PPSA99072/assets/dcord-overlay-restart.elf",
-        "PPSA99072/assets/dcord-overlay.elf",
-        "PPSA99072/assets/dcord.elf",
-        "PPSA99072/assets/ps5-discord.elf"
+        "PPSA47989/payloads/prospero_sunshine.elf"
       ],
-      "source": "https://github.com/abhi245y/dcord/releases",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
-      "last_update": "2026-12-10",
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
+      "last_update": "2026-12-12",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.3-alpha",
-      "category": "Utilities & Tools",
-      "sha256": "fd8e4ca927354433e2b967d0c5841b985e1f1d9c28db69dbde241539b796b6b5",
-      "author": "abhi245y",
-      "stars": 46,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+      "version": "v0.9.4",
+      "category": "Networking & Servers",
+      "group": "Cloud gaming",
+      "sha256": "6f0fc119b38640778453c37835e5c6aa3ea240c0fe6f62d2120d4486a015d080",
+      "author": "Darkatek7",
+      "port": 47990,
+      "port_protocol": "https",
+      "stars": 126,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
       "id": "evo-player-ps5",
@@ -679,6 +626,32 @@
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.13.0.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip",
+      "size": 60831043,
+      "installed_size": 140015680,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-06",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.13.0",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "c540010826d020f73d2a7815a2cf1428b565a6cee570e0480790f0b2c5889f75",
+      "author": "leolobato",
+      "stars": 1161,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "prosperostore",
       "name": "ProsperoStore",
       "kind": "app",
@@ -701,7 +674,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 637,
+      "stars": 638,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -800,30 +773,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "rommps",
-      "name": "RommPS",
-      "kind": "app",
-      "title_id": "PPSA76677",
-      "filename": "PPSA76677-dev.zip",
-      "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip",
-      "size": 47284643,
-      "installed_size": 88835315,
-      "elfs": [
-        "PPSA76677/assets/rommps/romm-sync.elf"
-      ],
-      "source": "https://github.com/s0liton/RommPS/releases",
-      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "dev-build",
-      "category": "Networking & Servers",
-      "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
-      "author": "s0liton",
-      "port": 8780,
-      "stars": 146,
-      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
-    },
-    {
       "id": "solanum-ppsa76526",
       "name": "Solanum",
       "kind": "app",
@@ -848,6 +797,30 @@
       "author": "Oliv3rmoon",
       "stars": 16,
       "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
+    },
+    {
+      "id": "rommps",
+      "name": "RommPS",
+      "kind": "app",
+      "title_id": "PPSA76677",
+      "filename": "PPSA76677.zip",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.5/PPSA76677.zip",
+      "size": 47281343,
+      "installed_size": 88800467,
+      "elfs": [
+        "PPSA76677/assets/rommps/romm-sync.elf"
+      ],
+      "source": "https://github.com/s0liton/RommPS/releases",
+      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
+      "last_update": "2026-12-03",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.4.5",
+      "category": "Networking & Servers",
+      "sha256": "73e6209b7f115506c890d28a669cd046d1657720beeda4503cf0d0a4959e8578",
+      "author": "s0liton",
+      "port": 8780,
+      "stars": 146,
+      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "second-coat-london",
@@ -900,59 +873,8 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
-    },
-    {
-      "id": "prosperoeden-encore",
-      "name": "ProsperoEden-Encore",
-      "kind": "app",
-      "title_id": "PPSA99008",
-      "filename": "Eden-Encore-PS5-FTP-PPSA99008.zip",
-      "url": "https://github.com/niakw/ProsperoEden-Encore/releases/download/test-ns1-fix-0.1/Eden-Encore-PS5-FTP-PPSA99008.zip",
-      "size": 90003657,
-      "installed_size": 240741126,
-      "elfs": [
-        "PPSA99008/sandbox-elevator.elf",
-        "PPSA99008/self-updater.elf"
-      ],
-      "source": "https://github.com/niakw/ProsperoEden-Encore/releases",
-      "description": "ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, hardened releases NSP/XCI/NSZ/XCZ/ExeFS/NRO/NSO/NCA/NAX/KIP/NUP/NX/DNSP/DXCI/NCZ LZ4/ZBIC/Zstd/BLZ https://github.com/niakw/ProsperoEden-Encore#encore",
-      "last_update": "2026-12-02",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "test-ns1-fix-0.1",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
-      "author": "niakw",
-      "stars": 163,
-      "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
-    },
-    {
-      "id": "nuvio-maxd-releases",
-      "name": "Nuvio-maxd-releases",
-      "kind": "app",
-      "title_id": "PPSA99288",
-      "filename": "PPSA99288.zip",
-      "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip",
-      "size": 47890001,
-      "installed_size": 117331577,
-      "elfs": [
-        "PPSA99288/nuvio-updater.elf",
-        "PPSA99288/nuvio-usb-cache.elf",
-        "PPSA99288/nuvio-usb-reader.elf"
-      ],
-      "source": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases",
-      "description": "Nuvio Max'd brings Nuvio to PS5 with synced watch progress, addon streams, episode skipping and experimental HDR10 playback. An unofficial native app, with public downloads and matching source.",
-      "last_update": "2026-11-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.1.4-native-experimental",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "322e0396a149889e95d65132599af04e48c2faa8068ebcb6848937f0eebc8cd0",
-      "author": "HandshakeHackin",
-      "stars": 16,
-      "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
       "id": "porpoise-dolphin-emulator-for-ps5",
@@ -1047,7 +969,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 426,
+      "stars": 427,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1068,7 +990,7 @@
       "group": "Video players",
       "sha256": "8533c184883656aab5b29584161b79c958218512ea07dc1769eee5a790fdc3ae",
       "author": "bornaradusin",
-      "stars": 14,
+      "stars": 15,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -1202,32 +1124,8 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 486,
+      "stars": 488,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
-    },
-    {
-      "id": "movian-ps5",
-      "name": "movian_ps5",
-      "kind": "app",
-      "title_id": "PPSA99456",
-      "filename": "PPSA99456-v64.zip",
-      "url": "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v64/PPSA99456-v64.zip",
-      "size": 7713845,
-      "installed_size": 15248381,
-      "elfs": [
-        "PPSA99456/lapy.elf"
-      ],
-      "source": "https://github.com/brinza666/movian_ps5/releases",
-      "description": "Native Movian for PS5: v64 experimental preview with SMB2/FTP playback, STPP control and plugin management. Host/WSL tested; current PS5 remote-control verification pending.",
-      "last_update": "2026-11-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "playback-test-v64",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "422c96f03f906c9686f7e475770fc5c169848dd7cfd04887948c9ab3d82f6bae",
-      "author": "brinza666",
-      "stars": 3,
-      "icon_key": "c4ba6fefae566aa6f3edec06abb8b201fe79ea6d8abf2eb457f5ca4f842b6493"
     },
     {
       "id": "prosperoweb-prwb00001",
@@ -1275,6 +1173,31 @@
       "port": 9055,
       "stars": 4,
       "icon_key": "2f5317996efeab9558418338c6a06270315ad9abb59f45e2f7833ee3909f0932"
+    },
+    {
+      "id": "nuvio-maxd-releases",
+      "name": "Nuvio-maxd-releases",
+      "kind": "app",
+      "title_id": "PPSA99288",
+      "filename": "PPSA99288.zip",
+      "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.0-native/PPSA99288.zip",
+      "size": 47443356,
+      "installed_size": 115913258,
+      "elfs": [
+        "PPSA99288/nuvio-updater.elf",
+        "PPSA99288/nuvio-usb-reader.elf"
+      ],
+      "source": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases",
+      "description": "Nuvio Max'd brings Nuvio to PS5 with synced watch progress, addon streams, episode skipping and experimental HDR10 playback. An unofficial native app, with public downloads and matching source.",
+      "last_update": "2026-11-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.1.0-native",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "d13de557ac2e2a6da05ef4826bdf22171661705f545806a6283604210658356d",
+      "author": "HandshakeHackin",
+      "stars": 16,
+      "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
       "id": "orbit-store-ps5",
@@ -1586,6 +1509,27 @@
       "icon_key": "dcfe05bc971012c590a7c25da574a9254500e9c4965707c103de0d69fda36bd7"
     },
     {
+      "id": "movian-ps5",
+      "name": "movian_ps5",
+      "kind": "app",
+      "title_id": "PPSA99455",
+      "filename": "MovianPS5-v0.7.0.zip",
+      "url": "https://github.com/brinza666/movian_ps5/releases/download/v0.7.0/MovianPS5-v0.7.0.zip",
+      "size": 2479704,
+      "installed_size": 6900318,
+      "source": "https://github.com/brinza666/movian_ps5/releases",
+      "description": "Native Movian for PS5: v64 experimental preview with SMB2/FTP playback, STPP control and plugin management. Host/WSL tested; current PS5 remote-control verification pending.",
+      "last_update": "2026-11-11",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.7.0",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "8a8e595aafcd52749ab7d8c5806376a07d3af0fc4ad97ced574996bd9c2331b7",
+      "author": "brinza666",
+      "stars": 3,
+      "icon_key": "c4ba6fefae566aa6f3edec06abb8b201fe79ea6d8abf2eb457f5ca4f842b6493"
+    },
+    {
       "id": "xbox-cloud-gaming-ps5",
       "name": "xbox-cloud-gaming-ps5",
       "kind": "app",
@@ -1631,29 +1575,8 @@
       "group": "Emulators",
       "sha256": "807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
       "author": "viejunerd",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "250ba2f9486ae1663425b9087daad81cd3d30be95037a2d4b821946c08a9a65a"
-    },
-    {
-      "id": "home5",
-      "name": "Home5",
-      "kind": "app",
-      "title_id": "PPSA11019",
-      "filename": "PPSA11019-test.zip",
-      "url": "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/PPSA11019-test.zip",
-      "size": 8329098,
-      "installed_size": 21243631,
-      "source": "https://github.com/bornaradusin/Home5/releases",
-      "description": "Home Assistant on a jailbroken PS5: rooms, lights, blinds, thermostats and scenes with the DualSense. L2/R2 dim lights, the light bar follows them. Rooms rearranged on the PS5 only.",
-      "last_update": "2026-11-10",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.1.0-shortcuts-test4",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "e1312d5af4c7da96cdef32c77ee2be704de38a564ccee9f17f8e9c91cec1654c",
-      "author": "bornaradusin",
-      "stars": 2,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "vlc",
@@ -2560,28 +2483,72 @@
       "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
     },
     {
-      "id": "mandrake",
-      "name": "Mandrake",
+      "id": "dcord",
+      "name": "dcord",
       "kind": "app",
-      "title_id": "PPSA98510",
-      "filename": "PPSA98510.zip",
-      "url": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/PPSA98510.zip",
-      "size": 26267711,
-      "installed_size": 83379157,
+      "title_id": "PPSA99072",
+      "filename": "ps5-discord-app-v0.6.0-alpha.2.zip",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.6.0-alpha.2/ps5-discord-app-v0.6.0-alpha.2.zip",
+      "size": 33528022,
+      "installed_size": 72970741,
       "elfs": [
-        "PPSA98510/lapy.elf"
+        "PPSA99072/assets/ps5-discord.elf"
       ],
-      "source": "https://github.com/Oliv3rmoon/Mandrake/releases",
-      "description": "N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
       "last_update": "2026-10-31",
       "added": "2026-12-01T00:00:00Z",
-      "version": "1.8.1",
+      "version": "v0.6.0-alpha.2",
+      "category": "Utilities & Tools",
+      "sha256": "577df9a20845e71c4d377726d620cee431df1aa0bd4d6ff821299b664482278e",
+      "author": "abhi245y",
+      "stars": 46,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
+      "id": "home5",
+      "name": "Home5",
+      "kind": "app",
+      "title_id": "PPSA11019",
+      "filename": "PPSA11019.zip",
+      "url": "https://github.com/bornaradusin/Home5/releases/download/1.0.3/PPSA11019.zip",
+      "size": 8315903,
+      "installed_size": 21218319,
+      "source": "https://github.com/bornaradusin/Home5/releases",
+      "description": "Home Assistant on a jailbroken PS5: rooms, lights, blinds, thermostats and scenes with the DualSense. L2/R2 dim lights, the light bar follows them. Rooms rearranged on the PS5 only.",
+      "last_update": "2026-10-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.0.3",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "ac97390d6fb853334f4ed85226842dd24d40ff68edbc605b53047c2158f33a1d",
+      "author": "bornaradusin",
+      "stars": 2,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "prosperoeden-encore",
+      "name": "ProsperoEden-Encore",
+      "kind": "app",
+      "title_id": "PPSA99008",
+      "filename": "Eden-Encore-56293953-FTP-PPSA99008.zip",
+      "url": "https://github.com/niakw/ProsperoEden-Encore/releases/download/encore-R1-56293953/Eden-Encore-56293953-FTP-PPSA99008.zip",
+      "size": 37349346,
+      "installed_size": 106766371,
+      "elfs": [
+        "PPSA99008/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/niakw/ProsperoEden-Encore/releases",
+      "description": "ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, hardened releases NSP/XCI/NSZ/XCZ/ExeFS/NRO/NSO/NCA/NAX/KIP/NUP/NX/DNSP/DXCI/NCZ LZ4/ZBIC/Zstd/BLZ https://github.com/niakw/ProsperoEden-Encore#encore",
+      "last_update": "2026-10-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "encore-R1-56293953",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "f79eae0486dda7e2e46504db14c8305b4f175f2e6d264fe935f009cfa8a770c7",
-      "author": "Oliv3rmoon",
-      "stars": 1,
-      "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
+      "sha256": "4db5894476da516619aaccb761fa2365e351c9e1b333dbbcf5abb149663573f7",
+      "author": "niakw",
+      "stars": 163,
+      "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
       "id": "stellaps5",
@@ -2627,6 +2594,30 @@
       "author": "kasobos67",
       "stars": 57,
       "icon_key": "742fa5b137ad426e8000ff2776abf3a1b9efb94913c5c126d614c6fc1bea8142"
+    },
+    {
+      "id": "mandrake",
+      "name": "Mandrake",
+      "kind": "app",
+      "title_id": "PPSA98510",
+      "filename": "PPSA98510.zip",
+      "url": "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.6.1/PPSA98510.zip",
+      "size": 24807622,
+      "installed_size": 72222309,
+      "elfs": [
+        "PPSA98510/lapy.elf"
+      ],
+      "source": "https://github.com/Oliv3rmoon/Mandrake/releases",
+      "description": "N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
+      "last_update": "2026-10-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.6.1",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "338e80e3d6404bab2eec5d1401c29f9f1a7f52535f9c745d5c331a4a2bb06c5e",
+      "author": "Oliv3rmoon",
+      "stars": 1,
+      "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
     },
     {
       "id": "prosperoeden",
@@ -2694,6 +2685,31 @@
       "author": "Marice",
       "stars": 1,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
+    },
+    {
+      "id": "playtendoh",
+      "name": "PlayTendoh",
+      "kind": "app",
+      "title_id": "PPSA99360",
+      "filename": "PS5-ECAM-v5.1.0.zip",
+      "url": "https://github.com/premohq/PlayTendoh/releases/download/v5.1.0/PS5-ECAM-v5.1.0.zip",
+      "size": 75002105,
+      "installed_size": 206488947,
+      "elfs": [
+        "PPSA99360/eden/lapy.elf",
+        "PPSA99360/sandbox-elevator.elf",
+        "PPSA99360/tile-installer.elf"
+      ],
+      "source": "https://github.com/premohq/PlayTendoh/releases",
+      "description": "Playtendoh: an all-in-one emulator for PS5 homebrew. Wii U, 3DS, DS, Switch, Switch 2, GameCube, Wii and the classics (Cemu, Azahar, melonDS, Eden, Eglantine, Dolphin, libretro)",
+      "last_update": "2026-10-28",
+      "added": "2026-12-18T06:47:55Z",
+      "version": "v5.1.0",
+      "category": "Games",
+      "sha256": "c6a0c0b50617d923a5e7a5cb37d799c746118342cd850d5bca634c3670a6562f",
+      "author": "premohq",
+      "stars": 573,
+      "icon_key": "0c9f6c30089446d0f229e6de5c54a0764065df58126e3e20f67f62706111992d"
     },
     {
       "id": "prospero-win",
@@ -2810,7 +2826,7 @@
       "sha256": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 65,
+      "stars": 66,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -3647,31 +3663,6 @@
       "icon_key": "6905cda65f4e545a42f07770f6a8058aaa7c4ade91aaa6c09ce8df74e2f4ddf2"
     },
     {
-      "id": "ps5lm-plus",
-      "name": "PS5LM-Plus",
-      "kind": "app",
-      "title_id": "PPSA99581",
-      "filename": "ps5lm-plus-v0.8.4.zip",
-      "url": "https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.4/ps5lm-plus-v0.8.4.zip",
-      "size": 37076511,
-      "installed_size": 130048154,
-      "elfs": [
-        "PPSA99581/payloads/ps5-exporter.elf"
-      ],
-      "source": "https://github.com/abhi245y/PS5LM-Plus/releases",
-      "description": "llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8",
-      "last_update": "2026-10-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.4",
-      "category": "Utilities & Tools",
-      "group": "AI",
-      "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
-      "author": "abhi245y",
-      "port": 8081,
-      "stars": 534,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
-    },
-    {
       "id": "raptorps5",
       "name": "RaptorPS5",
       "kind": "app",
@@ -4179,6 +4170,31 @@
       "author": "griches",
       "stars": 19,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
+    },
+    {
+      "id": "ps5lm-plus",
+      "name": "PS5LM-Plus",
+      "kind": "app",
+      "title_id": "PPSA99581",
+      "filename": "ps5lm-app-v0.8.3.zip",
+      "url": "https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.3/ps5lm-app-v0.8.3.zip",
+      "size": 37067695,
+      "installed_size": 130028344,
+      "elfs": [
+        "PPSA99581/payloads/ps5-exporter.elf"
+      ],
+      "source": "https://github.com/abhi245y/PS5LM-Plus/releases",
+      "description": "llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8",
+      "last_update": "2026-10-13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.8.3",
+      "category": "Utilities & Tools",
+      "group": "AI",
+      "sha256": "42acffcacc33f371b10a4cfaa6ede0100a677231de171712b9a879bc104b6ef9",
+      "author": "abhi245y",
+      "port": 8081,
+      "stars": 534,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "syobon-action-ps5",

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Files & Saves",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-17T14:00:41Z",
+  "updated": "2026-12-18T06:47:55Z",
   "payloads": [
     {
       "id": "garlic-savemgr",
@@ -23,25 +23,6 @@
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
-      "id": "bfpilot",
-      "name": "BFpilot",
-      "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf",
-      "source": "https://github.com/ItsBlurf/BFpilot/releases",
-      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf",
-      "description": "Lightweight PS5 file manager | browser based",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.5.0-beta.1",
-      "category": "Files & Saves",
-      "group": "File managers",
-      "checksum": "929d10fc67bd6d4aaa56723e83a2af6f48a1936e51e96ca5f3fa04a298d85f67",
-      "author": "ItsBlurf",
-      "port": 5905,
-      "stars": 74,
-      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
-    },
-    {
       "id": "ps5-web-file-manager-web-file-mgr-v1-17",
       "name": "ps5-web-file-manager (web-file-mgr-v1.17.elf)",
       "filename": "web-file-mgr-v1.17.elf",
@@ -57,7 +38,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 466,
+      "stars": 467,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -76,7 +57,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 466,
+      "stars": 467,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -206,6 +187,25 @@
       "author": "mastersword64",
       "stars": 9,
       "icon_key": "678bee6fc2c098b4cb3a9045364a0f2374bafbda22dc8c254ec251c4403a00e0"
+    },
+    {
+      "id": "bfpilot",
+      "name": "BFpilot",
+      "filename": "bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
+      "source": "https://github.com/ItsBlurf/BFpilot/releases",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
+      "description": "Lightweight PS5 file manager | browser based",
+      "last_update": "2026-08-11",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.4.4",
+      "category": "Files & Saves",
+      "group": "File managers",
+      "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
+      "author": "ItsBlurf",
+      "port": 5905,
+      "stars": 74,
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "ps5-file-explorer-file-explorer",

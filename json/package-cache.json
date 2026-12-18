@@ -44,12 +44,13 @@
   ]
  },
  "https://github.com/BRGZ3/PS5-Log-Collector/releases/download/v.0.7.0/PS5LogCollector-0.7.0-mac-arm64.zip": null,
- "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.320/PPSA99002.zip": {
+ "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.350/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
-  "installed_size": 117722763,
+  "installed_size": 119505437,
   "elfs": [
    "PPSA99002/lapy.elf",
+   "PPSA99002/ps5-hid-service.elf",
    "PPSA99002/self-updater.elf"
   ]
  },
@@ -194,18 +195,18 @@
    "PPSA99576/payloads/ps5sd-fan.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989-debug.zip": {
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989-debug.zip": {
   "kind": "app",
   "title_id": "PPSA47989",
-  "installed_size": 62012274,
+  "installed_size": 61861851,
   "elfs": [
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989.zip": {
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/PPSA47989.zip": {
   "kind": "app",
   "title_id": "PPSA47989",
-  "installed_size": 62107082,
+  "installed_size": 61955083,
   "elfs": [
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
@@ -279,13 +280,12 @@
  "https://github.com/GronedWaffel/TacHen/releases/download/v0.1.0-beta.3/TacHen-source.zip": null,
  "https://github.com/Guernica4u/PKG-Master/releases/download/v1.4.0/PKG-Master-v1.4.0-windows-x64.zip": null,
  "https://github.com/Guernica4u/PKG-Master/releases/download/v1.4.0/ROM-Master-v1.4.0-windows-x64.zip": null,
- "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip": {
+ "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.0-native/PPSA99288.zip": {
   "kind": "app",
   "title_id": "PPSA99288",
-  "installed_size": 117331577,
+  "installed_size": 115913258,
   "elfs": [
    "PPSA99288/nuvio-updater.elf",
-   "PPSA99288/nuvio-usb-cache.elf",
    "PPSA99288/nuvio-usb-reader.elf"
   ]
  },
@@ -424,9 +424,9 @@
  },
  "https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder/releases/download/v3.10.6/TheSimpsonsGame-PS5-Builder-v3.10.6-Source.zip": null,
  "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/PkgSender-1.2.9-portable-win-x64.zip": null,
- "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-Portable-1.20.6-pre1.zip": null,
- "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-macOS-arm64-v1.20.6-pre1.zip": null,
- "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-macOS-x86_64-v1.20.6-pre1.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-Portable-1.20.5.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-arm64-v1.20.5.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-x86_64-v1.20.5.zip": null,
  "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip": {
   "kind": "app",
   "title_id": "PPSA66120",
@@ -599,10 +599,10 @@
    "PPSA99002/self-updater.elf"
   ]
  },
- "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.8.1/PPSA98510.zip": {
+ "https://github.com/Oliv3rmoon/Mandrake/releases/download/1.6.1/PPSA98510.zip": {
   "kind": "app",
   "title_id": "PPSA98510",
-  "installed_size": 83379157,
+  "installed_size": 72222309,
   "elfs": [
    "PPSA98510/lapy.elf"
   ]
@@ -1035,24 +1035,19 @@
   ],
   "v": 2
  },
- "https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.4/ps5lm-plus-v0.8.4.zip": {
+ "https://github.com/abhi245y/PS5LM-Plus/releases/download/v0.8.3/ps5lm-app-v0.8.3.zip": {
   "kind": "app",
   "title_id": "PPSA99581",
-  "installed_size": 130048154,
+  "installed_size": 130028344,
   "elfs": [
    "PPSA99581/payloads/ps5-exporter.elf"
   ]
  },
- "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip": {
+ "https://github.com/abhi245y/dcord/releases/download/v0.6.0-alpha.2/ps5-discord-app-v0.6.0-alpha.2.zip": {
   "kind": "app",
   "title_id": "PPSA99072",
-  "installed_size": 90027346,
+  "installed_size": 72970741,
   "elfs": [
-   "PPSA99072/assets/controller-audio.elf",
-   "PPSA99072/assets/dcord-capture.elf",
-   "PPSA99072/assets/dcord-overlay-restart.elf",
-   "PPSA99072/assets/dcord-overlay.elf",
-   "PPSA99072/assets/dcord.elf",
    "PPSA99072/assets/ps5-discord.elf"
   ]
  },
@@ -1115,11 +1110,10 @@
   "installed_size": 68224181,
   "elfs": []
  },
- "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/Home5-1.1.0-shortcuts-test4-source.zip": null,
- "https://github.com/bornaradusin/Home5/releases/download/1.1.0-shortcuts-test4/PPSA11019-test.zip": {
+ "https://github.com/bornaradusin/Home5/releases/download/1.0.3/PPSA11019.zip": {
   "kind": "app",
   "title_id": "PPSA11019",
-  "installed_size": 21243631,
+  "installed_size": 21218319,
   "elfs": []
  },
  "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test10/PPSA11018-test.zip": {
@@ -1159,13 +1153,11 @@
    "PPSA99077/relauncher.elf"
   ]
  },
- "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v64/PPSA99456-v64.zip": {
+ "https://github.com/brinza666/movian_ps5/releases/download/v0.7.0/MovianPS5-v0.7.0.zip": {
   "kind": "app",
-  "title_id": "PPSA99456",
-  "installed_size": 15248381,
-  "elfs": [
-   "PPSA99456/lapy.elf"
-  ]
+  "title_id": "PPSA99455",
+  "installed_size": 6900318,
+  "elfs": []
  },
  "https://github.com/bucanero/save-decrypters/releases/download/e9f81c1f/build-e9f81c1f-macos.zip": null,
  "https://github.com/bucanero/save-decrypters/releases/download/e9f81c1f/build-e9f81c1f-ubuntu.zip": null,
@@ -1571,9 +1563,9 @@
   "elfs": []
  },
  "https://github.com/kerrdec97/Game-Catalogue/releases/download/v0.0.4/Game-Catalogue-v0.0.4-Windows-x64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test2/PS5BackportGUI-0.3.6-test2-macos-arm64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test2/PS5BackportGUI-0.3.6-test2-macos-x86_64.zip": null,
- "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test2/licenses.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test3/PS5BackportGUI-0.3.6-test3-macos-arm64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test3/PS5BackportGUI-0.3.6-test3-macos-x86_64.zip": null,
+ "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test3/licenses.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-5.3.2-win64-folder.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-arm64.zip": null,
  "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-x86_64.zip": null,
@@ -1633,12 +1625,11 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-kit-0.46.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-kit-0.42.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141131718,
+  "installed_size": 140015680,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",
@@ -1838,13 +1829,12 @@
   ]
  },
  "https://github.com/n0llptr/Playstation-5-Save-Mounter/releases/download/v2.0.1/save-mounter.zip": null,
- "https://github.com/niakw/ProsperoEden-Encore/releases/download/test-ns1-fix-0.1/Eden-Encore-PS5-FTP-PPSA99008.zip": {
+ "https://github.com/niakw/ProsperoEden-Encore/releases/download/encore-R1-56293953/Eden-Encore-56293953-FTP-PPSA99008.zip": {
   "kind": "app",
   "title_id": "PPSA99008",
-  "installed_size": 240741126,
+  "installed_size": 106766371,
   "elfs": [
-   "PPSA99008/sandbox-elevator.elf",
-   "PPSA99008/self-updater.elf"
+   "PPSA99008/sandbox-elevator.elf"
   ]
  },
  "https://github.com/nikay99/PS5MG/releases/download/v0.2.4/PPSA99577.zip": {
@@ -1893,11 +1883,20 @@
   ],
   "v": 2
  },
- "https://github.com/premohq/PlayTendoh/releases/download/es-de-1/ES-DE-PS5.zip": null,
+ "https://github.com/premohq/PlayTendoh/releases/download/v5.1.0/PS5-ECAM-v5.1.0.zip": {
+  "kind": "app",
+  "title_id": "PPSA99360",
+  "installed_size": 206488947,
+  "elfs": [
+   "PPSA99360/eden/lapy.elf",
+   "PPSA99360/sandbox-elevator.elf",
+   "PPSA99360/tile-installer.elf"
+  ]
+ },
  "https://github.com/ps5-payload-dev/sdk/releases/download/v0.50/ps5-payload-sdk.zip": null,
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/CrispyDoom.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/CrispyDoom.zip": {
   "kind": "payloads",
-  "installed_size": 73037598,
+  "installed_size": 73833926,
   "elfs": [
    "CrispyDoom/crispy-doom-setup.elf",
    "CrispyDoom/crispy-doom.elf",
@@ -1910,116 +1909,158 @@
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/DevilutionX.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/DevilutionX.zip": {
   "kind": "payloads",
-  "installed_size": 35614661,
+  "installed_size": 35729341,
   "elfs": [
    "DevilutionX/devilutionx.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/EDuke32.zip": null,
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/FBNeo.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/EDuke32.zip": {
   "kind": "payloads",
-  "installed_size": 65435186,
+  "installed_size": 19400500,
+  "elfs": [
+   "EDuke32/eduke32.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/FBNeo.zip": {
+  "kind": "payloads",
+  "installed_size": 65533482,
   "elfs": [
    "FBNeo/fbneo.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/FFplay.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/FFplay.zip": {
   "kind": "payloads",
-  "installed_size": 41922934,
+  "installed_size": 39365782,
   "elfs": [
    "FFplay/ffplay.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/LakeSnes.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/LakeSnes.zip": {
   "kind": "payloads",
-  "installed_size": 4933627,
+  "installed_size": 5045435,
   "elfs": [
    "LakeSnes/lakesnes.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/LinkDev.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/LinkDev.zip": {
   "kind": "payloads",
-  "installed_size": 6526359,
+  "installed_size": 6638167,
   "elfs": [
    "LinkDev/LinkDev.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Mari0.zip": null,
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Mednafen.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/Mari0.zip": {
   "kind": "payloads",
-  "installed_size": 100103869,
+  "installed_size": 138475886,
+  "elfs": [
+   "Mari0/love.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/Mednafen.zip": {
+  "kind": "payloads",
+  "installed_size": 100215693,
   "elfs": [
    "Mednafen/mednafen.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/OffAct.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/OffAct.zip": {
   "kind": "payloads",
-  "installed_size": 6531258,
+  "installed_size": 6643066,
   "elfs": [
    "OffAct/OffAct.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Omnispeak.zip": null,
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/OpenJazz.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/Omnispeak.zip": {
   "kind": "payloads",
-  "installed_size": 7860072,
+  "installed_size": 4548571,
+  "elfs": [
+   "omnispeak.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/OpenJazz.zip": {
+  "kind": "payloads",
+  "installed_size": 7955496,
   "elfs": [
    "OpenJazz/openjazz.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/PKGInstall.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/PKGInstall.zip": {
   "kind": "payloads",
-  "installed_size": 184120,
+  "installed_size": 183560,
   "elfs": [
    "PKGInstall/pkg_install.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/SVTplay.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/RetroArch.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/SVTplay.zip": {
   "kind": "payloads",
-  "installed_size": 41868303,
+  "installed_size": 39311151,
   "elfs": [
    "SVTplay/ffplay.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/ScummVM.zip": null,
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/SverigesRadio.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/ScummVM.zip": {
   "kind": "payloads",
-  "installed_size": 41863079,
+  "installed_size": 212950399,
+  "elfs": [
+   "ScummVM/scummvm.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/SverigesRadio.zip": {
+  "kind": "payloads",
+  "installed_size": 39305927,
   "elfs": [
    "SverigesRadio/ffplay.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/VVVVVV.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/TVHeadend.zip": {
   "kind": "payloads",
-  "installed_size": 75590666,
+  "installed_size": 39311195,
+  "elfs": [
+   "TVHeadend/ffplay.elf"
+  ],
+  "v": 2
+ },
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/VVVVVV.zip": {
+  "kind": "payloads",
+  "installed_size": 75686082,
   "elfs": [
    "VVVVVV/VVVVVV.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/Wolf4SDL.zip": {
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/Wolf4SDL.zip": {
   "kind": "payloads",
-  "installed_size": 10652934,
+  "installed_size": 10843790,
   "elfs": [
    "Wolf4SDL/wolf3d-shareware.elf",
    "Wolf4SDL/wolf3d.elf"
   ],
   "v": 2
  },
- "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/YQuake2.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/YQuake2.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/pfbneo-7.1_ps5.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/pgba-7.1_ps5.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/pgen-7.1_ps5.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/pnes-7.1_ps5.zip": null,
+ "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/psnes-7.1_ps5.zip": null,
  "https://github.com/quatrixone/ProsperoAI/releases/download/01.007.000/PPSA99004.zip": {
   "kind": "app",
   "title_id": "PPSA99004",
@@ -2065,10 +2106,10 @@
   "elfs": []
  },
  "https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip": null,
- "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip": {
+ "https://github.com/s0liton/RommPS/releases/download/v1.4.5/PPSA76677.zip": {
   "kind": "app",
   "title_id": "PPSA76677",
-  "installed_size": 88835315,
+  "installed_size": 88800467,
   "elfs": [
    "PPSA76677/assets/rommps/romm-sync.elf"
   ]
