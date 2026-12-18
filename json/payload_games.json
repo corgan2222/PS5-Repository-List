@@ -56,7 +56,7 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 444,
+      "stars": 446,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -207,7 +207,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 35,
+      "stars": 36,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -656,7 +656,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 316,
+      "stars": 317,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {

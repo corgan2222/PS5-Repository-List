@@ -1,8 +1,27 @@
 {
   "name": "PS5 Payloads - Files & Saves",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T06:54:54Z",
+  "updated": "2026-12-18T19:33:13Z",
   "payloads": [
+    {
+      "id": "bfpilot",
+      "name": "BFpilot",
+      "filename": "bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.2/bfpilot.elf",
+      "source": "https://github.com/ItsBlurf/BFpilot/releases",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.2/bfpilot.elf",
+      "description": "Lightweight PS5 file manager | browser based",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5.0-beta.2",
+      "category": "Files & Saves",
+      "group": "File managers",
+      "checksum": "3fba55d41d1d7c3bcfccdc17ebd099d829b886cc805a092a850ef18f469300bf",
+      "author": "ItsBlurf",
+      "port": 5905,
+      "stars": 74,
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
+    },
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
@@ -19,27 +38,8 @@
       "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
       "author": "earthonion",
       "port": 8082,
-      "stars": 328,
+      "stars": 327,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
-      "id": "bfpilot",
-      "name": "BFpilot",
-      "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf",
-      "source": "https://github.com/ItsBlurf/BFpilot/releases",
-      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf",
-      "description": "Lightweight PS5 file manager | browser based",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.5.0-beta.1",
-      "category": "Files & Saves",
-      "group": "File managers",
-      "checksum": "929d10fc67bd6d4aaa56723e83a2af6f48a1936e51e96ca5f3fa04a298d85f67",
-      "author": "ItsBlurf",
-      "port": 5905,
-      "stars": 74,
-      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "ps5-web-file-manager-web-file-mgr-v1-17",
@@ -57,7 +57,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 467,
+      "stars": 468,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -76,7 +76,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 467,
+      "stars": 468,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
