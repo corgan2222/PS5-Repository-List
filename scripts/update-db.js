@@ -233,13 +233,13 @@ function toRecentCommits(commitsData) {
   }));
 }
 
-/* The newest release that is neither a draft nor a pre-release: a pre-release is a test version for those who fetch
-   it themselves, and the catalog must not offer it to everyone. A repository that has only pre-releases among the
-   last ten publishes everything that way: its newest pre-release stands. GitHub lists releases newest first. */
-function toLatestRelease(releasesData) {
+/* The release the catalog offers: the newest one GitHub lists, pre-releases included, as every repository's
+   author expects. A repository marked "stableOnly" in repos-config.json opts out of that: it gets its newest
+   release that is neither a draft nor a pre-release, so that its pre-releases stay test versions for those who
+   download them. GitHub lists releases newest first. */
+function toLatestRelease(releasesData, stableOnly) {
   if (!Array.isArray(releasesData)) return null;
-  const published = releasesData.filter((r) => r && !r.draft);
-  const rel = published.find((r) => !r.prerelease) || published[0];
+  const rel = stableOnly ? releasesData.find((r) => r && !r.draft && !r.prerelease) : releasesData[0];
   if (!rel) return null;
   return {
     id: rel.id,
@@ -265,7 +265,7 @@ function toLatestRelease(releasesData) {
  * Collecte les données d'UN dépôt (une seule fois, même s'il est listé dans
  * plusieurs catégories). Renvoie les données partagées, ou null si introuvable.
  */
-async function fetchRepoData(rawUrl, cacheCandidate, nowIso) {
+async function fetchRepoData(rawUrl, cacheCandidate, nowIso, stableOnly) {
   const match = String(rawUrl || '').match(/github\.com\/([^/]+)\/([^/?#]+)/i);
   if (!match) {
     console.warn(`URL GitHub invalide ignorée : ${rawUrl}`);
@@ -312,7 +312,7 @@ async function fetchRepoData(rawUrl, cacheCandidate, nowIso) {
 
   let latestRelease = null;
   try {
-    latestRelease = toLatestRelease(await getJSON(`${repoBase}/releases?per_page=10`));
+    latestRelease = toLatestRelease(await getJSON(`${repoBase}/releases?per_page=${stableOnly ? 10 : 1}`), stableOnly);
   } catch (error) {
     console.warn(`-> Attention : Impossible de récupérer la release pour ${owner}/${repoName} (${error.message})`);
   }
@@ -442,7 +442,8 @@ async function main() {
 
   await mapWithConcurrency(groups, async (group) => {
     const previousEntries = previousIndex.get(group.key) || [];
-    const shared = await fetchRepoData(group.items[0].item.url, previousEntries[0] || null, nowIso);
+    const stableOnly = group.items.some((x) => x.item.stableOnly === true);
+    const shared = await fetchRepoData(group.items[0].item.url, previousEntries[0] || null, nowIso, stableOnly);
     if (!shared) return;
 
     group.items.forEach(({ item, index }, occurrence) => {
