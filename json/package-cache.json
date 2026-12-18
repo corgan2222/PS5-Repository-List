@@ -424,9 +424,9 @@
  },
  "https://github.com/LoZazaMastro/TheSimpsonsGame-PS5-Builder/releases/download/v3.10.6/TheSimpsonsGame-PS5-Builder-v3.10.6-Source.zip": null,
  "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/PkgSender-1.2.9-portable-win-x64.zip": null,
- "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-Portable-1.20.5.zip": null,
- "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-arm64-v1.20.5.zip": null,
- "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.5/PKGViewer-macOS-x86_64-v1.20.5.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-Portable-1.20.6-pre1.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-macOS-arm64-v1.20.6-pre1.zip": null,
+ "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-macOS-x86_64-v1.20.6-pre1.zip": null,
  "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip": {
   "kind": "app",
   "title_id": "PPSA66120",
@@ -2151,10 +2151,10 @@
   "installed_size": 46137691,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.82/PPSA86920.zip": {
+ "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/PPSA86920.zip": {
   "kind": "app",
   "title_id": "PPSA86920",
-  "installed_size": 10534231,
+  "installed_size": 10569575,
   "elfs": []
  },
  "https://github.com/sweenyxsky-oss/ps5-library-browser/releases/download/v0.5.1/ps5-library-browser_v0.5.1.zip": null,

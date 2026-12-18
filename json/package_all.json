@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-17T22:43:04Z",
+  "updated": "2026-12-18T01:58:31Z",
   "packages": [
     {
       "id": "alembic",
@@ -25,7 +25,7 @@
       "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 99,
+      "stars": 100,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -46,7 +46,7 @@
       "group": "Recomp ports",
       "sha256": "65ce299e0b00f3bd38181196bbbb1b147351c897237f18dde3b2cf09aeafce6b",
       "author": "saschb2b",
-      "stars": 62,
+      "stars": 63,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
@@ -152,17 +152,17 @@
       "kind": "app",
       "title_id": "PPSA86920",
       "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.82/PPSA86920.zip",
-      "size": 5699047,
-      "installed_size": 10534231,
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/PPSA86920.zip",
+      "size": 5716191,
+      "installed_size": 10569575,
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
       "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-17",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.82",
+      "version": "v2.6.83",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "sha256": "4c2a59f392f20092a5991f0ed4d52efa317c68b43bd2c11719ff88fe343cdd46",
+      "sha256": "616ef17653e3e793905b1dedb480359d8105e7d77df38c325341bd5f5f904292",
       "author": "strongt1me",
       "port": 8090,
       "stars": 17,
@@ -268,7 +268,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 969,
+      "stars": 970,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -342,7 +342,7 @@
       "category": "Networking & Servers",
       "sha256": "28aea45b7b241c322bce47a50fffe16901ef3c28bf1f076cee9f9fca6f9fc4d5",
       "author": "LedyBacer",
-      "stars": 180,
+      "stars": 181,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -701,7 +701,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 638,
+      "stars": 637,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1299,7 +1299,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1516,
+      "stars": 1515,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1350,7 +1350,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 476,
+      "stars": 477,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
