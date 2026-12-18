@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - System & Jailbreak",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T06:54:54Z",
+  "updated": "2026-12-18T14:54:41Z",
   "payloads": [
     {
       "id": "onionhen",
@@ -19,7 +19,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 760,
+      "stars": 762,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -38,7 +38,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1511,
+      "stars": 1519,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -269,6 +269,24 @@
       "port": 9095,
       "stars": 54,
       "icon_key": "4aa11724fc74d5c112b81b1a422da5b33b643168624f0f7aa95d746d99493e84"
+    },
+    {
+      "id": "onionhen-kernel-log-plugin",
+      "name": "onionHEN-kernel-log-plugin",
+      "filename": "KLOG00001.elf",
+      "url": "https://github.com/ps3120/onionHEN-kernel-log-plugin/releases/download/1.00/KLOG00001.elf",
+      "source": "https://github.com/ps3120/onionHEN-kernel-log-plugin/releases",
+      "source_direct": "https://github.com/ps3120/onionHEN-kernel-log-plugin/releases/download/1.00/KLOG00001.elf",
+      "description": "",
+      "last_update": "2026-10-10",
+      "added": "2026-12-18T14:54:41Z",
+      "version": "1.00",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "84e7c8c4999e2baf7a84684bae2da6f507abb89960403b1ba4f24c0fd562b733",
+      "author": "ps3120",
+      "stars": 5,
+      "icon_key": "43736a5b825caef7329bf804b701dd2e8c419dff6a68176e6ad5ac351ec85383"
     },
     {
       "id": "kstuff-a53",

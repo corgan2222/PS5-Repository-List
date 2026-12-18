@@ -428,11 +428,12 @@
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-Portable-1.20.6-pre1.zip": null,
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-macOS-arm64-v1.20.6-pre1.zip": null,
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre1/PKGViewer-macOS-x86_64-v1.20.6-pre1.zip": null,
- "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip": {
+ "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.130/Mediathek-PPSA66120-01.000.130.zip": {
   "kind": "app",
   "title_id": "PPSA66120",
-  "installed_size": 86122779,
+  "installed_size": 86283691,
   "elfs": [
+   "PPSA66120/assets/helper/mt-disk.elf",
    "PPSA66120/assets/helper/mt-scan.elf"
   ]
  },
@@ -589,8 +590,6 @@
   "elfs": []
  },
  "https://github.com/MisterTemaki/stellaPS5/releases/download/v1.0.2/stella-ps5-v1.0.2-src.zip": null,
- "https://github.com/MostimaJK/ControllerHub/releases/download/v1.1.0/ControllerHub-v1.1.0-source.zip": null,
- "https://github.com/MostimaJK/ControllerHub/releases/download/v1.1.0/ControllerHub-v1.1.0-win-x64.zip": null,
  "https://github.com/Oliv3rmoon/Datura/releases/download/01.001.002/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
@@ -1006,9 +1005,9 @@
    "PPSA97358/wbwriter.elf"
   ]
  },
- "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.8/ps5droid-elf-payload.zip": {
+ "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.9/ps5droid-elf-payload.zip": {
   "kind": "payloads",
-  "installed_size": 2544528,
+  "installed_size": 2544672,
   "elfs": [
    "ps5droid.elf"
   ],
@@ -1196,10 +1195,10 @@
   "installed_size": 63044249,
   "elfs": []
  },
- "https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip": {
+ "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip": {
   "kind": "app",
   "title_id": "PPSA99575",
-  "installed_size": 130903970,
+  "installed_size": 136575523,
   "elfs": [
    "PPSA99575/payloads/ps5-exporter.elf",
    "PPSA99575/payloads/ps5lm-ftpsrv.elf"
@@ -1634,12 +1633,12 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-kit-0.46.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/Playden-USB-Studio-win-x64.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-kit-0.46.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-ps5-0.14.0-beta.5.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141131718,
+  "installed_size": 141163437,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",
@@ -1876,11 +1875,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-13.1.40-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-13.1.40-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-13.1.40-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-13.1.40-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-Play-FAKE99261-13.1.40.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-13.1.42-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-Play-FAKE99261-13.1.42.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054050,

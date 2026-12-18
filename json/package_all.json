@@ -1,8 +1,59 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-18T06:54:54Z",
+  "updated": "2026-12-18T14:54:41Z",
   "packages": [
+    {
+      "id": "mediathek-ps5",
+      "name": "mediathek-ps5",
+      "kind": "app",
+      "title_id": "PPSA66120",
+      "filename": "Mediathek-PPSA66120-01.000.130.zip",
+      "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.130/Mediathek-PPSA66120-01.000.130.zip",
+      "size": 32911324,
+      "installed_size": 86283691,
+      "elfs": [
+        "PPSA66120/assets/helper/mt-disk.elf",
+        "PPSA66120/assets/helper/mt-scan.elf"
+      ],
+      "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases",
+      "description": "A Netflix-style movie and series library for your PS5.",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.130",
+      "category": "Utilities & Tools",
+      "group": "Linux",
+      "sha256": "27de3e441c3ced9d4795316e747a7f1f6d22a2bdca3b16d8cbb22fd18370c64c",
+      "author": "M0S4YSH3LL0",
+      "stars": 2,
+      "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0-beta.5.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-ps5-0.14.0-beta.5.zip",
+      "size": 61319760,
+      "installed_size": 141163437,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0-beta.5",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "82b724f213548a17906314cbe32669dffbcab46b2c69c9ddd58d50ad4b9cf4e1",
+      "author": "leolobato",
+      "stars": 1163,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
     {
       "id": "prosperolight",
       "name": "ProsperoLight",
@@ -27,6 +78,78 @@
       "author": "LedyBacer",
       "stars": 181,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
+    },
+    {
+      "id": "ps5droid",
+      "name": "PS5Droid",
+      "kind": "payloads",
+      "filename": "ps5droid-elf-payload.zip",
+      "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.9/ps5droid-elf-payload.zip",
+      "size": 871698,
+      "installed_size": 2544672,
+      "elfs": [
+        "ps5droid.elf"
+      ],
+      "source": "https://github.com/aarvsn/PS5Droid/releases",
+      "description": "Android games on your PS5",
+      "last_update": "2026-12-18",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v1.0.9",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "a33837b4f1606eaab3ad8812401ca5b42140896c63b5c9e4a55bf26366063b72",
+      "author": "aarvsn",
+      "stars": 96,
+      "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
+    },
+    {
+      "id": "ps5lm",
+      "name": "PS5LM",
+      "kind": "app",
+      "title_id": "PPSA99575",
+      "filename": "ps5lm-app-v0.12.0.zip",
+      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip",
+      "size": 38399058,
+      "installed_size": 136575523,
+      "elfs": [
+        "PPSA99575/payloads/ps5-exporter.elf",
+        "PPSA99575/payloads/ps5lm-ftpsrv.elf"
+      ],
+      "source": "https://github.com/cobanov/PS5LM/releases",
+      "description": "llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.12.0",
+      "category": "Utilities & Tools",
+      "group": "AI",
+      "sha256": "c6e512fed9ae8a00dc89bef0e922d456f0f2b48a376720676890d155a12dd64b",
+      "author": "cobanov",
+      "port": 8081,
+      "stars": 933,
+      "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.42.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/PS5Upload-Play-FAKE99261-13.1.42.zip",
+      "size": 19923083,
+      "installed_size": 52054050,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.42",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "231564ca346589038824d6d7a3952d54bd0de00c1d2620c3e11cb48a209db0cc",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1805,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "alembic",
@@ -194,55 +317,6 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.40.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/PS5Upload-Play-FAKE99261-13.1.40.zip",
-      "size": 19923074,
-      "installed_size": 52054050,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.40",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "595fc24d0d1f7b1751afca49c677010850eae1e229e140f296a86027cadef488",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1803,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.4.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.4/playden-ps5-0.14.0-beta.4.zip",
-      "size": 61308395,
-      "installed_size": 141131718,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.4",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "52118cbcd9d92bbcf10b965a213fc79b6fd4b60127f2e278015de88d8c3e518a",
-      "author": "leolobato",
-      "stars": 1161,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
       "id": "psflycast",
       "name": "PSFlycast",
       "kind": "app",
@@ -321,30 +395,6 @@
       "author": "Press5elect",
       "stars": 32,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
-      "id": "mediathek-ps5",
-      "name": "mediathek-ps5",
-      "kind": "app",
-      "title_id": "PPSA66120",
-      "filename": "Mediathek-PPSA66120-01.000.120.zip",
-      "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.120/Mediathek-PPSA66120-01.000.120.zip",
-      "size": 32856717,
-      "installed_size": 86122779,
-      "elfs": [
-        "PPSA66120/assets/helper/mt-scan.elf"
-      ],
-      "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases",
-      "description": "A Netflix-style movie and series library for your PS5.",
-      "last_update": "2026-12-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.120",
-      "category": "Utilities & Tools",
-      "group": "Linux",
-      "sha256": "61a25fd9e55b2a7dbad4a4534914fe21739ebf2cbaf3f806418e65b45b12aad4",
-      "author": "M0S4YSH3LL0",
-      "stars": 2,
-      "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
     },
     {
       "id": "psswanstation",
@@ -458,7 +508,7 @@
       "sha256": "e8080148536346ecd6ec3d015fae77efc183a29b92becf5e4de76fcf05fffadd",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 23,
+      "stars": 22,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -504,31 +554,8 @@
       "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 196,
+      "stars": 197,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
-      "id": "ps5droid",
-      "name": "PS5Droid",
-      "kind": "payloads",
-      "filename": "ps5droid-elf-payload.zip",
-      "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.8/ps5droid-elf-payload.zip",
-      "size": 871402,
-      "installed_size": 2544528,
-      "elfs": [
-        "ps5droid.elf"
-      ],
-      "source": "https://github.com/aarvsn/PS5Droid/releases",
-      "description": "Android games on your PS5",
-      "last_update": "2026-12-13",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v1.0.8",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "6e0a1bd5344e860f9445a6f1b6c259db4da673ea0bcc216f072c1b5630c12b95",
-      "author": "aarvsn",
-      "stars": 96,
-      "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
       "id": "dcord",
@@ -625,7 +652,7 @@
       "author": "Herbrax",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 21,
+      "stars": 22,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
@@ -926,7 +953,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 163,
+      "stars": 164,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1632,7 +1659,7 @@
       "group": "Emulators",
       "sha256": "807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
       "author": "viejunerd",
-      "stars": 178,
+      "stars": 179,
       "icon_key": "250ba2f9486ae1663425b9087daad81cd3d30be95037a2d4b821946c08a9a65a"
     },
     {
@@ -1706,7 +1733,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 341,
+      "stars": 342,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -1748,7 +1775,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 53,
+      "stars": 54,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2205,32 +2232,6 @@
       "author": "Yahballon",
       "stars": 4,
       "icon_key": "6e993692c0b529906a852adb742ccb74dad3c900315535b0ba0468656a54cfa5"
-    },
-    {
-      "id": "ps5lm",
-      "name": "PS5LM",
-      "kind": "app",
-      "title_id": "PPSA99575",
-      "filename": "ps5lm-app-v0.11.0.zip",
-      "url": "https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip",
-      "size": 36461656,
-      "installed_size": 130903970,
-      "elfs": [
-        "PPSA99575/payloads/ps5-exporter.elf",
-        "PPSA99575/payloads/ps5lm-ftpsrv.elf"
-      ],
-      "source": "https://github.com/cobanov/PS5LM/releases",
-      "description": "llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8",
-      "last_update": "2026-11-02",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.11.0",
-      "category": "Utilities & Tools",
-      "group": "AI",
-      "sha256": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
-      "author": "cobanov",
-      "port": 8081,
-      "stars": 933,
-      "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
       "id": "stremio-plus-ppsa74126",
