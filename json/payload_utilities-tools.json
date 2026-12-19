@@ -1,8 +1,29 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T06:54:54Z",
+  "updated": "2026-12-19T04:16:01Z",
   "payloads": [
+    {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "filename": "usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf",
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.84",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "8b5f1e228afd8708523613d030acf8bd5fc6874a3aaa9e3140f64936e1b61423",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
     {
       "id": "ps5-theme-ps5-theme",
       "name": "ps5-theme (ps5-theme.elf)",
@@ -44,27 +65,6 @@
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/usb_format.elf",
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.83",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "01487649c45253546bb2b048a882666e8d2a11df6f06dd736360b21fa2bacbc4",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
       "id": "ps5homescreenmanager",
       "name": "PS5HomeScreenManager",
       "filename": "HomeScreenManager.elf",
@@ -99,7 +99,7 @@
       "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 198,
+      "stars": 199,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -396,7 +396,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 121,
+      "stars": 122,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"

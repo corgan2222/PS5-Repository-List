@@ -1,8 +1,31 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-18T23:24:48Z",
+  "updated": "2026-12-19T04:16:01Z",
   "packages": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.44.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-Play-FAKE99261-13.1.44.zip",
+      "size": 19923082,
+      "installed_size": 52054050,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.44",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "66775109b51559553919a590f54663b7f5a6d9b5c40bd98e960e2fe37e156e59",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1809,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
     {
       "id": "mediathek-ps5",
       "name": "mediathek-ps5",
@@ -101,6 +124,28 @@
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "kind": "app",
+      "title_id": "PPSA86920",
+      "filename": "PPSA86920.zip",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/PPSA86920.zip",
+      "size": 5718160,
+      "installed_size": 10569959,
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-18",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.84",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "a703d99d117949f64b19e94c2aa5c9ae259a49c4927f0ae6c5f9f0aec83305c7",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
       "id": "ps5droid",
       "name": "PS5Droid",
       "kind": "payloads",
@@ -148,29 +193,6 @@
       "port": 8081,
       "stars": 933,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.43.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/PS5Upload-Play-FAKE99261-13.1.43.zip",
-      "size": 19923077,
-      "installed_size": 52054050,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.43",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "3ff0d4586b8e2a9cf06c65721574d573a2bd73c1f907c4f5d78169d8a14897f6",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1808,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "alembic",
@@ -261,7 +283,7 @@
       "group": "Emulators",
       "sha256": "3da34031b06cbeb0ee5ecd8cbd5139b6679a8f31bf12452e112d0a8e7e2ed904",
       "author": "bornaradusin",
-      "stars": 253,
+      "stars": 254,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -287,7 +309,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 126,
+      "stars": 127,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -314,28 +336,6 @@
       "port": 8095,
       "stars": 49,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "kind": "app",
-      "title_id": "PPSA86920",
-      "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/PPSA86920.zip",
-      "size": 5716191,
-      "installed_size": 10569575,
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.83",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "616ef17653e3e793905b1dedb480359d8105e7d77df38c325341bd5f5f904292",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "psflycast",
@@ -388,7 +388,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 974,
+      "stars": 975,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -550,7 +550,7 @@
       "group": "Recomp ports",
       "sha256": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
       "author": "mateo-cogeanu",
-      "stars": 68,
+      "stars": 69,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -575,7 +575,7 @@
       "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 198,
+      "stars": 199,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -750,7 +750,7 @@
       "group": "Free shops",
       "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
       "author": "darkxex",
-      "stars": 639,
+      "stars": 640,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -949,7 +949,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 36,
+      "stars": 37,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -4895,7 +4895,7 @@
       "group": "Fan & cooling",
       "sha256": "6006a16f6862829d2c0a6dcf686e593c717fe3792d838ad79d298aa58d4b3c75",
       "author": "drakmor",
-      "stars": 95,
+      "stars": 96,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {

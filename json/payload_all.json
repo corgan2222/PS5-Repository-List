@@ -1,8 +1,55 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T23:24:48Z",
+  "updated": "2026-12-19T04:16:01Z",
   "payloads": [
+    {
+      "id": "aniketoshen",
+      "name": "AniketosHEN",
+      "filename": "AniketosHEN.elf",
+      "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04w/AniketosHEN.elf",
+      "source": "https://github.com/xS3Cx/AniketosHEN/releases",
+      "source_direct": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04w/AniketosHEN.elf",
+      "description": "",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.04w",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
+      "author": "xS3Cx",
+      "stars": 17,
+      "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-13.1.44.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.44",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1809,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "bfpilot",
       "name": "BFpilot",
@@ -91,37 +138,29 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 684,
+      "stars": 686,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-13.1.43.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "filename": "usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf",
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-18",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.43",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1808,
+      "version": "v2.6.84",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "8b5f1e228afd8708523613d030acf8bd5fc6874a3aaa9e3140f64936e1b61423",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
       "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
-        }
-      ]
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "alembic",
@@ -222,27 +261,6 @@
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/usb_format.elf",
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.83/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.83",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "01487649c45253546bb2b048a882666e8d2a11df6f06dd736360b21fa2bacbc4",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
       "id": "ftpsrv-ftpsrv-ps5-install",
       "name": "ftpsrv (ftpsrv-ps5-install.elf)",
       "filename": "ftpsrv-ps5-install.elf",
@@ -259,7 +277,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 269,
+      "stars": 270,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -296,7 +314,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 659,
+      "stars": 660,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -353,7 +371,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 269,
+      "stars": 270,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -373,7 +391,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 269,
+      "stars": 270,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -508,7 +526,7 @@
       "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 198,
+      "stars": 199,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -624,7 +642,7 @@
       "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
       "author": "quer3q",
       "port": 8095,
-      "stars": 702,
+      "stars": 704,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -894,7 +912,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1386,
+      "stars": 1388,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -950,7 +968,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1043,
+      "stars": 1044,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1168,7 +1186,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 36,
+      "stars": 37,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1240,7 +1258,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1746,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1258,7 +1276,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1746,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1276,7 +1294,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1746,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1818,7 +1836,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 76,
+      "stars": 77,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -1920,7 +1938,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 121,
+      "stars": 122,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -2124,24 +2142,6 @@
       "port": 10101,
       "stars": 1763,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "id": "aniketoshen",
-      "name": "AniketosHEN",
-      "filename": "AniketosHEN.elf",
-      "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf",
-      "source": "https://github.com/xS3Cx/AniketosHEN/releases",
-      "source_direct": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf",
-      "description": "",
-      "last_update": "2026-11-07",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.04s",
-      "category": "System & Jailbreak",
-      "group": "HEN loaders",
-      "checksum": "ea0a63b2b0fcec089c6af62498cfd7d9af718423fabf5fe4d06f230dcdfb12a3",
-      "author": "xS3Cx",
-      "stars": 14,
-      "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
       "id": "mirrorpsx",
@@ -3707,7 +3707,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 317,
+      "stars": 316,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -4022,7 +4022,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1069,
+      "stars": 1068,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4375,7 +4375,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 748,
+      "stars": 749,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4397,7 +4397,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 748,
+      "stars": 749,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

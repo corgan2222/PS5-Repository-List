@@ -1,8 +1,26 @@
 {
   "name": "PS5 Payloads - System & Jailbreak",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T14:54:41Z",
+  "updated": "2026-12-19T04:16:01Z",
   "payloads": [
+    {
+      "id": "aniketoshen",
+      "name": "AniketosHEN",
+      "filename": "AniketosHEN.elf",
+      "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04w/AniketosHEN.elf",
+      "source": "https://github.com/xS3Cx/AniketosHEN/releases",
+      "source_direct": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04w/AniketosHEN.elf",
+      "description": "",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.04w",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
+      "author": "xS3Cx",
+      "stars": 17,
+      "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
+    },
     {
       "id": "onionhen",
       "name": "onionHEN",
@@ -95,7 +113,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1043,
+      "stars": 1044,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -134,24 +152,6 @@
       "port": 7070,
       "stars": 422,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
-    },
-    {
-      "id": "aniketoshen",
-      "name": "AniketosHEN",
-      "filename": "AniketosHEN.elf",
-      "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf",
-      "source": "https://github.com/xS3Cx/AniketosHEN/releases",
-      "source_direct": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04s/AniketosHEN.elf",
-      "description": "",
-      "last_update": "2026-11-07",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.04s",
-      "category": "System & Jailbreak",
-      "group": "HEN loaders",
-      "checksum": "ea0a63b2b0fcec089c6af62498cfd7d9af718423fabf5fe4d06f230dcdfb12a3",
-      "author": "xS3Cx",
-      "stars": 14,
-      "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
       "id": "hyperhen",
@@ -321,7 +321,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1069,
+      "stars": 1068,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
