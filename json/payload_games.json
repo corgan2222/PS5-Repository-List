@@ -1,8 +1,27 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T14:54:41Z",
+  "updated": "2026-12-19T10:30:02Z",
   "payloads": [
+    {
+      "id": "ps5-dump-forge",
+      "name": "ps5-dump-forge",
+      "filename": "ps5-dump-forge-0.7.0-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.7.0",
+      "category": "Games",
+      "group": "PC apps",
+      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
+      "author": "quer3q",
+      "port": 8095,
+      "stars": 704,
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
     {
       "id": "playden-ps5",
       "name": "playden-ps5",
@@ -60,25 +79,6 @@
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
-    },
-    {
-      "id": "ps5-dump-forge",
-      "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.4-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
-      "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "last_update": "2026-12-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.6.4",
-      "category": "Games",
-      "group": "PC apps",
-      "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
-      "author": "quer3q",
-      "port": 8095,
-      "stars": 704,
-      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
       "id": "fbneo-ps5",
@@ -225,7 +225,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1747,
+      "stars": 1748,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -243,7 +243,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1747,
+      "stars": 1748,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -261,7 +261,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1747,
+      "stars": 1748,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -451,7 +451,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1763,
+      "stars": 1764,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {

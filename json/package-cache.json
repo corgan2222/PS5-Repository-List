@@ -751,10 +751,10 @@
  },
  "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip": null,
  "https://github.com/SynoPiia/PSXS5/releases/download/v2.2.0/PSXS5-v2.2.0.zip": null,
- "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.120/PPSA99003.zip": {
+ "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.130/PPSA99003.zip": {
   "kind": "app",
   "title_id": "PPSA99003",
-  "installed_size": 133861028,
+  "installed_size": 134017444,
   "elfs": [
    "PPSA99003/lapy.elf",
    "PPSA99003/self-updater.elf"
@@ -1876,14 +1876,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-13.1.44-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-13.1.44-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-13.1.44-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-13.1.44-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/PS5Upload-Play-FAKE99261-13.1.44.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-Play-FAKE99261-13.1.45.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 52054050,
+  "installed_size": 52054168,
   "elfs": []
  },
  "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.zip": {
@@ -2088,10 +2088,10 @@
   ]
  },
  "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit-store-1.9.7-source-bundle.zip": null,
- "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.0/EVOPlayer-v0.14.0-PPSA99039.zip": {
+ "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.14.5/EVOPlayer-v0.14.5-PPSA99039.zip": {
   "kind": "app",
   "title_id": "PPSA99039",
-  "installed_size": 66097451,
+  "installed_size": 66518459,
   "elfs": []
  },
  "https://github.com/sainsaji/PS5-Audio-Passthrough-Research/releases/download/01.000.003/PPSA99051.zip": {
