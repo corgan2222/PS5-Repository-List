@@ -1876,11 +1876,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-13.1.45-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/PS5Upload-Play-FAKE99261-13.1.45.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/PS5Upload-13.1.46-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/PS5Upload-13.1.46-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/PS5Upload-13.1.46-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/PS5Upload-13.1.46-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/PS5Upload-Play-FAKE99261-13.1.46.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054168,
@@ -2126,16 +2126,16 @@
  "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.0/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 85942925,
+  "installed_size": 86749109,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 46827163,
+  "installed_size": 47631611,
   "elfs": []
  },
  "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/PPSA86920.zip": {

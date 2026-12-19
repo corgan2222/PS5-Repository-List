@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-19T15:43:53Z",
+  "updated": "2026-12-19T22:50:09Z",
   "payloads": [
     {
       "id": "aniketoshen",
@@ -37,7 +37,7 @@
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "author": "earthonion",
       "port": 8082,
-      "stars": 328,
+      "stars": 329,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -61,17 +61,17 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.15.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/PS5_Cooling_System_Center_v2.15.1.elf",
+      "filename": "PS5_Cooling_System_Center_v2.15.2.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/PS5_Cooling_System_Center_v2.15.2.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/PS5_Cooling_System_Center_v2.15.1.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/PS5_Cooling_System_Center_v2.15.2.elf",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-19",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.15.1",
+      "version": "v2.15.2",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "checksum": "1e4f41893535e7e33f553519b985874822a82027a169949cdb5b921ce1baaf07",
+      "checksum": "5d39358b46468dd1b7a84134bcc6b00f28dddb7feae0f111ac9384bf2d8565fe",
       "author": "strongt1me",
       "port": 8086,
       "stars": 25,
@@ -99,23 +99,57 @@
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
+      "id": "ps5-fgng-ps5-fg-ng-1-0-0",
+      "name": "ps5-fgng (ps5-fg-ng-1.0.0.elf)",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+      "last_update": "2026-12-19",
+      "added": "2026-12-19T22:50:09Z",
+      "version": "v1.0.0",
+      "category": "PPSA38500",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "author": "Swordpdf",
+      "stars": 823,
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
+    },
+    {
+      "id": "ps5-fgng-ps5-fg-ng-1-0-0-lsfg4",
+      "name": "ps5-fgng (ps5-fg-ng-1.0.0-lsfg4.elf)",
+      "filename": "ps5-fg-ng-1.0.0-lsfg4.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+      "last_update": "2026-12-19",
+      "added": "2026-12-19T22:50:09Z",
+      "version": "v1.0.0",
+      "category": "PPSA38500",
+      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
+      "author": "Swordpdf",
+      "stars": 823,
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.45.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+      "filename": "ps5upload-13.1.46.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-19",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.45",
+      "version": "v13.1.46",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
+      "checksum": "2d555c400bf95a1ed1d6f73557d3971a78a0464fe93a9eb83876b733adb0726c",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1819,
+      "stars": 1820,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -317,7 +351,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 270,
+      "stars": 271,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -335,7 +369,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1544,
+      "stars": 1549,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -354,7 +388,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 665,
+      "stars": 666,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -411,7 +445,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 270,
+      "stars": 271,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -431,7 +465,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 270,
+      "stars": 271,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -486,7 +520,7 @@
       "category": "PPSA38500",
       "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
       "author": "HSgod",
-      "stars": 852,
+      "stars": 853,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -505,7 +539,7 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 448,
+      "stars": 449,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -545,7 +579,7 @@
       "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 199,
+      "stars": 200,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -797,7 +831,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2079,
+      "stars": 2083,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -912,7 +946,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1390,
+      "stars": 1392,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -968,7 +1002,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1046,
+      "stars": 1047,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1022,64 +1056,6 @@
       "author": "X-F1REBALL-X",
       "stars": 51,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "ps5-mvfg-auto-mvfg120",
-      "name": "ps5-mvfg (auto-mvfg120.elf)",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9",
-      "category": "PPSA38500",
-      "group": "GTA VI",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-      "author": "Swordpdf",
-      "stars": 813,
-      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1",
-      "process_names": [
-        "auto-ps5-mvfg.elf",
-        "ps5-mvfg.elf"
-      ]
-    },
-    {
-      "id": "ps5-mvfg-fwprobe",
-      "name": "ps5-mvfg (fwprobe.elf)",
-      "filename": "fwprobe.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
-      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9",
-      "category": "PPSA38500",
-      "group": "GTA VI",
-      "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
-      "author": "Swordpdf",
-      "stars": 813,
-      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
-    },
-    {
-      "id": "ps5-mvfg-mvfg120",
-      "name": "ps5-mvfg (mvfg120.elf)",
-      "filename": "mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
-      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9",
-      "category": "PPSA38500",
-      "group": "GTA VI",
-      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
-      "author": "Swordpdf",
-      "stars": 813,
-      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "rommps-romm-sync",
@@ -1258,7 +1234,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1748,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1276,7 +1252,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1748,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1294,7 +1270,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1748,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1836,7 +1812,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 79,
+      "stars": 80,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -2140,7 +2116,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1766,
+      "stars": 1767,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -3082,7 +3058,7 @@
       "group": "Controllers",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "author": "ItsBlurf",
-      "stars": 174,
+      "stars": 175,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -3100,7 +3076,7 @@
       "group": "Controllers",
       "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
       "author": "ItsBlurf",
-      "stars": 174,
+      "stars": 175,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -3118,7 +3094,7 @@
       "group": "Controllers",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 174,
+      "stars": 175,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -4301,7 +4277,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
-      "stars": 298,
+      "stars": 299,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {

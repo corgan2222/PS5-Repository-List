@@ -374,6 +374,8 @@
   "payload/ps5-ezremote-client": "2026-12-01T00:00:00Z",
   "payload/ps5-ezremote-server": "2026-12-01T00:00:00Z",
   "payload/ps5-fan-control": "2026-12-01T00:00:00Z",
+  "payload/ps5-fgng-ps5-fg-ng-1-0-0": "2026-12-19T22:50:09Z",
+  "payload/ps5-fgng-ps5-fg-ng-1-0-0-lsfg4": "2026-12-19T22:50:09Z",
   "payload/ps5-file-explorer-file-explorer": "2026-12-01T00:00:00Z",
   "payload/ps5-file-explorer-file-explorer-core": "2026-12-01T00:00:00Z",
   "payload/ps5-fm-ps5fm-install": "2026-12-01T00:00:00Z",
