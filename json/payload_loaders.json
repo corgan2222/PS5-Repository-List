@@ -53,7 +53,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2078,
+      "stars": 2079,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -305,7 +305,7 @@
       "group": "Linux",
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
       "author": "pLabs5",
-      "stars": 190,
+      "stars": 189,
       "fw_min": 1320,
       "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
@@ -325,7 +325,7 @@
       "group": "Linux",
       "checksum": "585e403b2238c488031d506834770cea6acd283eb7804a84b14d15b1a9df416d",
       "author": "pLabs5",
-      "stars": 190,
+      "stars": 189,
       "fw_min": 1320,
       "fw_max": 1320,
       "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
