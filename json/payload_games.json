@@ -114,7 +114,7 @@
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "author": "gasb07",
       "port": 8765,
-      "stars": 284,
+      "stars": 285,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -451,7 +451,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1764,
+      "stars": 1765,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {

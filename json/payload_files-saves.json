@@ -1,8 +1,27 @@
 {
   "name": "PS5 Payloads - Files & Saves",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-18T23:24:48Z",
+  "updated": "2026-12-19T15:43:53Z",
   "payloads": [
+    {
+      "id": "garlic-savemgr",
+      "name": "garlic-savemgr",
+      "filename": "garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
+      "description": "A Local Save Manager for your PS5",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.0.8",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
+      "author": "earthonion",
+      "port": 8082,
+      "stars": 327,
+      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
+    },
     {
       "id": "bfpilot",
       "name": "BFpilot",
@@ -59,25 +78,6 @@
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
-      "id": "garlic-savemgr",
-      "name": "garlic-savemgr",
-      "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
-      "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
-      "description": "A Local Save Manager for your PS5",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.0.6",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
-      "author": "earthonion",
-      "port": 8082,
-      "stars": 327,
-      "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
       "id": "ps5-web-file-manager-web-file-mgr-v1-17",
       "name": "ps5-web-file-manager (web-file-mgr-v1.17.elf)",
       "filename": "web-file-mgr-v1.17.elf",
@@ -93,7 +93,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 470,
+      "stars": 471,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -112,7 +112,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 470,
+      "stars": 471,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
