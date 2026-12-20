@@ -18,7 +18,7 @@
       "group": "Controllers",
       "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
       "author": "ItsBlurf",
-      "stars": 175,
+      "stars": 176,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -36,7 +36,7 @@
       "group": "Controllers",
       "checksum": "cb20534d803606af93516169217a027048d191e18f8eff584bda97f0215cbe42",
       "author": "ItsBlurf",
-      "stars": 175,
+      "stars": 176,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -54,7 +54,7 @@
       "group": "Controllers",
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
-      "stars": 175,
+      "stars": 176,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -72,7 +72,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 689,
+      "stars": 690,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -92,7 +92,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1822,
+      "stars": 1829,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -119,7 +119,7 @@
       "group": "HEN loaders",
       "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
       "author": "xS3Cx",
-      "stars": 25,
+      "stars": 27,
       "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
@@ -215,7 +215,7 @@
       "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
       "author": "quer3q",
       "port": 8095,
-      "stars": 706,
+      "stars": 708,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -232,7 +232,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 855,
+      "stars": 867,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -249,7 +249,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 855,
+      "stars": 867,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -344,7 +344,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 763,
+      "stars": 765,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -423,7 +423,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1559,
+      "stars": 1570,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -521,7 +521,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 472,
+      "stars": 473,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -540,7 +540,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 472,
+      "stars": 473,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -576,7 +576,7 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 451,
+      "stars": 452,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -616,7 +616,7 @@
       "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 200,
+      "stars": 201,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -713,7 +713,7 @@
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 321,
+      "stars": 322,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -868,7 +868,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2088,
+      "stars": 2089,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -983,7 +983,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1392,
+      "stars": 1395,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1039,7 +1039,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1049,
+      "stars": 1051,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1236,7 +1236,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 258,
+      "stars": 261,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -1831,7 +1831,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 424,
+      "stars": 425,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -2153,7 +2153,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1769,
+      "stars": 1771,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -3077,7 +3077,7 @@
       "group": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 430,
+      "stars": 431,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3290,7 +3290,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 158,
+      "stars": 159,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -3666,7 +3666,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 316,
+      "stars": 317,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -3799,7 +3799,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 224,
+      "stars": 225,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -3981,7 +3981,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1066,
+      "stars": 1067,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4260,7 +4260,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
-      "stars": 299,
+      "stars": 301,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -4334,7 +4334,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 753,
+      "stars": 754,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4356,7 +4356,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 753,
+      "stars": 754,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
