@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-20T14:08:37Z",
+  "updated": "2026-12-20T23:09:09Z",
   "packages": [
     {
       "id": "pc5-ppsa11018",
@@ -29,6 +29,58 @@
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0-beta.7.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-ps5-0.14.0-beta.7.zip",
+      "size": 61349238,
+      "installed_size": 141248948,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-20",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0-beta.7",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "bb441daf1280e3ffe457dfad8fc0f1ab9f53d3a524a3fdfc50c41dc613ddf265",
+      "author": "leolobato",
+      "stars": 1164,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "prosperostore",
+      "name": "ProsperoStore",
+      "kind": "app",
+      "title_id": "PPSA99000",
+      "filename": "PPSA99000.zip",
+      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip",
+      "size": 32017619,
+      "installed_size": 85737679,
+      "elfs": [
+        "PPSA99000/lapy.elf",
+        "PPSA99000/self-updater.elf",
+        "PPSA99000/store-worker.elf"
+      ],
+      "source": "https://github.com/darkxex/ProsperoStore/releases",
+      "description": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
+      "last_update": "2026-12-20",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.000.123",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
+      "author": "darkxex",
+      "stars": 644,
+      "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
@@ -48,7 +100,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1829,
+      "stars": 1831,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -72,32 +124,6 @@
       "port": 9780,
       "stars": 74,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.6.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/playden-ps5-0.14.0-beta.6.zip",
-      "size": 61338851,
-      "installed_size": 141207564,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-19",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.6",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "ce7e5180838fa34c366899c4a1a97b17e41ffcbd5c40754585fe6a4fcce75336",
-      "author": "leolobato",
-      "stars": 1163,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "prosperotv",
@@ -430,7 +456,7 @@
       "group": "Emulators",
       "sha256": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
       "author": "Press5elect",
-      "stars": 45,
+      "stars": 44,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -485,7 +511,7 @@
       "group": "Emulators",
       "sha256": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
       "author": "Press5elect",
-      "stars": 32,
+      "stars": 31,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -510,7 +536,7 @@
       "group": "Emulators",
       "sha256": "210798fbb6a496ba7b713e6c450581ff2e72d9acd43affe044333be8be4bcdb2",
       "author": "Press5elect",
-      "stars": 42,
+      "stars": 41,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -531,7 +557,7 @@
       "group": "Recomp ports",
       "sha256": "46ee5160f1a8d3f8c64d7b86becaf736ca891ce394d9b95e6a47b040b4f9a109",
       "author": "dragonscales123",
-      "stars": 3,
+      "stars": 4,
       "icon_key": "f2681e56af5bc8475a2eafe3384347fc4f71f886d51a5fc66178e2ecf1a01834"
     },
     {
@@ -699,7 +725,7 @@
       "group": "Emulators",
       "sha256": "4116820711a118d011370b7194abcaac992672cf615d84b4e675e0e1375f3428",
       "author": "MisterTemaki",
-      "stars": 15,
+      "stars": 14,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -731,32 +757,6 @@
       "port": 9062,
       "stars": 52,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
-    },
-    {
-      "id": "prosperostore",
-      "name": "ProsperoStore",
-      "kind": "app",
-      "title_id": "PPSA99000",
-      "filename": "PPSA99000.zip",
-      "url": "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip",
-      "size": 32016716,
-      "installed_size": 85751903,
-      "elfs": [
-        "PPSA99000/lapy.elf",
-        "PPSA99000/self-updater.elf",
-        "PPSA99000/store-worker.elf"
-      ],
-      "source": "https://github.com/darkxex/ProsperoStore/releases",
-      "description": "Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B",
-      "last_update": "2026-12-06",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.000.122",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "104a09a9b2c9a4d23ff3689071150debbcf5550156dd635134473fb56b52d0c0",
-      "author": "darkxex",
-      "stars": 644,
-      "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
       "id": "ps5sd",
@@ -848,7 +848,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 146,
+      "stars": 147,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -898,7 +898,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 53,
+      "stars": 54,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -953,7 +953,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 167,
+      "stars": 168,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1610,7 +1610,7 @@
       "group": "Utilities",
       "sha256": "f358e620d261df02d4e577a07c10745031ebfdf09a51f9f55ac9581df0051115",
       "author": "bps2414",
-      "stars": 23,
+      "stars": 24,
       "icon_key": "dcfe05bc971012c590a7c25da574a9254500e9c4965707c103de0d69fda36bd7"
     },
     {
@@ -1659,7 +1659,7 @@
       "group": "Emulators",
       "sha256": "807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
       "author": "viejunerd",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "250ba2f9486ae1663425b9087daad81cd3d30be95037a2d4b821946c08a9a65a"
     },
     {
@@ -1733,7 +1733,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 341,
+      "stars": 342,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -4379,7 +4379,7 @@
       "group": "Utilities",
       "sha256": "a9a07cdeac7b6ab6d6ce5faebb1e128d232ce9c173b976170a77abecdb8be807",
       "author": "StonedModder",
-      "stars": 37,
+      "stars": 38,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {

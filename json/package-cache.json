@@ -1284,10 +1284,10 @@
   "installed_size": 56255103,
   "elfs": []
  },
- "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.122/PPSA99000.zip": {
+ "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip": {
   "kind": "app",
   "title_id": "PPSA99000",
-  "installed_size": 85751903,
+  "installed_size": 85737679,
   "elfs": [
    "PPSA99000/lapy.elf",
    "PPSA99000/self-updater.elf",
@@ -1634,12 +1634,12 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/playden-kit-0.47.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/playden-ps5-0.14.0-beta.6.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/Playden-USB-Studio-win-x64.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-kit-0.48.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-ps5-0.14.0-beta.7.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141207564,
+  "installed_size": 141248948,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",
