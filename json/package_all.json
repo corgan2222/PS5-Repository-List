@@ -1,17 +1,17 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-20T01:43:44Z",
+  "updated": "2026-12-20T07:42:50Z",
   "packages": [
     {
-      "id": "pc5-ppsa11018-test",
+      "id": "pc5-ppsa11018",
       "name": "PC5",
       "kind": "app",
       "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test13/PPSA11018-test.zip",
-      "size": 321376973,
-      "installed_size": 923889483,
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.0/PPSA11018.zip",
+      "size": 321376965,
+      "installed_size": 923889412,
       "elfs": [
         "PPSA11018/lapy.elf",
         "PPSA11018/pc5child.elf"
@@ -19,14 +19,37 @@
       "source": "https://github.com/bornaradusin/PC5/releases",
       "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
       "last_update": "2026-12-20",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v2.6.3-test13",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.7.0",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "4c6cfa3ce95427e9079bab74077eabf86a8d3feaeedacb8a2db8b5818dd5af3d",
+      "sha256": "0e1839a5050003e3f196554244de6f2bd7e59b43c5dc17da5e2fa2fa3a06091e",
       "author": "bornaradusin",
       "stars": 253,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.48.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.48/PS5Upload-Play-FAKE99261-13.1.48.zip",
+      "size": 19923131,
+      "installed_size": 52054168,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-20",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.48",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "7a48d987c3884f1c1f7b9d429f50856a67f9195961921dd893d8041229c77ab1",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1822,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "evo-player-ps5",
@@ -145,29 +168,6 @@
       "port": 8086,
       "stars": 25,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.46.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/PS5Upload-Play-FAKE99261-13.1.46.zip",
-      "size": 19923129,
-      "installed_size": 52054168,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-19",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.46",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "a7aac9914cbbb93aa74ce49fd532e02190d3513059558151b81b73e82b1421aa",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1821,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "mediathek-ps5",
@@ -380,7 +380,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 128,
+      "stars": 129,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -803,7 +803,7 @@
       "group": "Video players",
       "sha256": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "author": "02dnot",
-      "stars": 65,
+      "stars": 66,
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
@@ -928,7 +928,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 37,
+      "stars": 38,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1026,7 +1026,7 @@
       "category": "Games",
       "sha256": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "author": "thelinkin3000",
-      "stars": 104,
+      "stars": 105,
       "icon_key": "027200bd38ff3257014d4c74a84782902617d1bc7d0c85eb2a5f67195a7c575f"
     },
     {
@@ -1075,7 +1075,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 428,
+      "stars": 427,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1138,7 +1138,7 @@
       "group": "Recomp ports",
       "sha256": "67e92dde0b201698cef7028ce499ecc77b2c5ef46c01aa13c9fc50b4fea1d4dc",
       "author": "bystritskiy",
-      "stars": 9,
+      "stars": 10,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
