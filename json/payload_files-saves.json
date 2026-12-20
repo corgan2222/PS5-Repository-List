@@ -1,8 +1,27 @@
 {
   "name": "PS5 Payloads - Files & Saves",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-19T15:43:53Z",
+  "updated": "2026-12-20T01:43:44Z",
   "payloads": [
+    {
+      "id": "bfpilot",
+      "name": "BFpilot",
+      "filename": "bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+      "source": "https://github.com/ItsBlurf/BFpilot/releases",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+      "description": "Lightweight PS5 file manager | browser based",
+      "last_update": "2026-12-19",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5.0",
+      "category": "Files & Saves",
+      "group": "File managers",
+      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+      "author": "ItsBlurf",
+      "port": 5905,
+      "stars": 74,
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
+    },
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
@@ -21,25 +40,6 @@
       "port": 8082,
       "stars": 329,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
-      "id": "bfpilot",
-      "name": "BFpilot",
-      "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.2/bfpilot.elf",
-      "source": "https://github.com/ItsBlurf/BFpilot/releases",
-      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.2/bfpilot.elf",
-      "description": "Lightweight PS5 file manager | browser based",
-      "last_update": "2026-12-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.5.0-beta.2",
-      "category": "Files & Saves",
-      "group": "File managers",
-      "checksum": "3fba55d41d1d7c3bcfccdc17ebd099d829b886cc805a092a850ef18f469300bf",
-      "author": "ItsBlurf",
-      "port": 5905,
-      "stars": 74,
-      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "garlic-worker-garlic-worker-ps4",

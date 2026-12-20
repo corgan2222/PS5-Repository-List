@@ -322,7 +322,7 @@
   "elfs": []
  },
  "https://github.com/Iswebro/console-shelf-ps5/releases/download/v0.1.1/isShelf-v0.1.1-Source-and-Relink.zip": null,
- "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.2/BFpilot-0.5.0-beta.2-source.zip": null,
+ "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/BFpilot-0.5.0-source.zip": null,
  "https://github.com/ItsBlurf/BFplayer/releases/download/v0.1.0-alpha.44/BFplayer-standalone.zip": {
   "kind": "payloads",
   "installed_size": 17984632,
@@ -339,14 +339,14 @@
   ],
   "v": 2
  },
- "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-v0.2.0-source.zip": null,
- "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-v0.2.0.zip": {
+ "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-v0.3.0-source.zip": null,
+ "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-v0.3.0.zip": {
   "kind": "payloads",
-  "installed_size": 573848,
+  "installed_size": 647384,
   "elfs": [
-   "PoorDS4-v0.2.0/PoorDS4-status.elf",
-   "PoorDS4-v0.2.0/PoorDS4-stop.elf",
-   "PoorDS4-v0.2.0/PoorDS4.elf"
+   "PoorDS4-v0.3.0/PoorDS4-status.elf",
+   "PoorDS4-v0.3.0/PoorDS4-stop.elf",
+   "PoorDS4-v0.3.0/PoorDS4.elf"
   ],
   "v": 2
  },
@@ -1123,19 +1123,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test12/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test13/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923603286,
+  "installed_size": 923889483,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test12/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.6.3-test13/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 103921816,
+  "installed_size": 166246070,
   "elfs": []
  },
  "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
@@ -1634,12 +1634,12 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-kit-0.46.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.5/playden-ps5-0.14.0-beta.5.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/Playden-USB-Studio-win-x64.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/playden-kit-0.47.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.6/playden-ps5-0.14.0-beta.6.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141163437,
+  "installed_size": 141207564,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",
