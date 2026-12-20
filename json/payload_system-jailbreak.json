@@ -18,7 +18,7 @@
       "group": "HEN loaders",
       "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
       "author": "xS3Cx",
-      "stars": 22,
+      "stars": 25,
       "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
@@ -58,7 +58,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 762,
+      "stars": 763,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -77,7 +77,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1552,
+      "stars": 1559,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -150,7 +150,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 423,
+      "stars": 424,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -169,7 +169,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 258,
+      "stars": 257,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -303,7 +303,7 @@
       "group": "kstuff",
       "checksum": "a7e5c9e300f88f2730437d2e77e0adfda9c6f8bfd259a3c7643b140ebe2204bd",
       "author": "Soonniicc",
-      "stars": 11,
+      "stars": 10,
       "icon_key": "e24bee50a1961c099fbda75e0dcacf737dd16ba918b2c9d5d2826101a7b59fa7"
     },
     {
@@ -321,7 +321,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1069,
+      "stars": 1066,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -396,7 +396,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 413,
+      "stars": 414,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
