@@ -1,8 +1,29 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-21T04:27:20Z",
+  "updated": "2026-12-21T12:42:20Z",
   "packages": [
+    {
+      "id": "fbneo-ps5",
+      "name": "fbneo-ps5",
+      "kind": "app",
+      "title_id": "PPSA99924",
+      "filename": "FBNeoPS5-v2.6-PPSA99924.zip",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6-PPSA99924.zip",
+      "size": 92239546,
+      "installed_size": 92238180,
+      "source": "https://github.com/MisterTemaki/fbneo-ps5/releases",
+      "description": "Port of Final Burn Neo for PS5",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "d5351da74efcf6976f4431b8d2fca297bfdfdca63c4e698828ec60fb033ca1c1",
+      "author": "MisterTemaki",
+      "stars": 22,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
     {
       "id": "mega-man-battle-network-cyberworld-endless",
       "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
@@ -21,7 +42,7 @@
       "group": "Recomp ports",
       "sha256": "2dbb2f3cc6104dc0bc221b00e174bd4cbca4f8edc648386eacffdac294733b8f",
       "author": "saschb2b",
-      "stars": 63,
+      "stars": 64,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
@@ -29,23 +50,44 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.51.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-Play-FAKE99261-13.1.51.zip",
-      "size": 19923130,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.52.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-Play-FAKE99261-13.1.52.zip",
+      "size": 19923134,
       "installed_size": 52054168,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-21",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.51",
+      "version": "v13.1.52",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "eda41696b6d09603bdb96edd8e0834dc179e4f3b773d97fb4f18f6484e86e2ea",
+      "sha256": "1b9434fbba8098cd3d06376a26887a7b6abf1df3436e2e3a53f44d2d4103befd",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1833,
+      "stars": 1839,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "xerenge-ps5",
+      "name": "xerenge-ps5",
+      "kind": "app",
+      "title_id": "PPSA92006",
+      "filename": "Xerenge-PS5-01.002.000.zip",
+      "url": "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.002.000/Xerenge-PS5-01.002.000.zip",
+      "size": 19977217,
+      "installed_size": 63042918,
+      "source": "https://github.com/bystritskiy/xerenge-ps5/releases",
+      "description": "Burnout Revenge (Xbox 360), statically recompiled for PS5. Bring your own game.",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.002.000",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "26b269915db4db332fc733b3b72a46c6e46a1eb4781c55e12284bf621678bb65",
+      "author": "bystritskiy",
+      "stars": 4,
+      "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
       "id": "pc5-ppsa11018",
@@ -329,7 +371,7 @@
       "group": "Emulators",
       "sha256": "a33837b4f1606eaab3ad8812401ca5b42140896c63b5c9e4a55bf26366063b72",
       "author": "aarvsn",
-      "stars": 96,
+      "stars": 97,
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
@@ -427,7 +469,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 129,
+      "stars": 130,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -506,7 +548,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 986,
+      "stars": 988,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -624,7 +666,7 @@
       "group": "Recomp ports",
       "sha256": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
       "author": "mateo-cogeanu",
-      "stars": 69,
+      "stars": 68,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -649,7 +691,7 @@
       "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 201,
+      "stars": 202,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -679,27 +721,6 @@
       "author": "abhi245y",
       "stars": 46,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
-    },
-    {
-      "id": "fbneo-ps5",
-      "name": "fbneo-ps5",
-      "kind": "app",
-      "title_id": "PPSA99924",
-      "filename": "FBNeoPS5-v2.5-PPSA99924.zip",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5-PPSA99924.zip",
-      "size": 91947274,
-      "installed_size": 91945908,
-      "source": "https://github.com/MisterTemaki/fbneo-ps5/releases",
-      "description": "Port of Final Burn Neo for PS5",
-      "last_update": "2026-12-10",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.5",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "c9943b1f2e586ea1ae542e528bb0d3d1bcb4e7c915c2c9724602bc1b902b2e4b",
-      "author": "MisterTemaki",
-      "stars": 22,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "chiral-ftp",
@@ -919,7 +940,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 55,
+      "stars": 56,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -974,7 +995,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 169,
+      "stars": 168,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1251,7 +1272,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 489,
+      "stars": 490,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1348,7 +1369,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1512,
+      "stars": 1513,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1462,7 +1483,7 @@
       "group": "Video players",
       "sha256": "6d77826e82cf59396e8752ded1b11aa96fdb7fb3c3cb31b2c4d7c36a4dfffd6b",
       "author": "axotk1k1",
-      "stars": 6,
+      "stars": 7,
       "icon_key": "beffa206e2a00e41a74c2fef49d4d13cb849b991dca2e2597a871866a671feba"
     },
     {
@@ -1576,7 +1597,7 @@
       "group": "Recomp ports",
       "sha256": "e573f69fce53eeeb2d0433d8457005a55565398c2ba57b4a51d0aa3804e8d582",
       "author": "bystritskiy",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
@@ -1655,7 +1676,7 @@
       "group": "Cloud gaming",
       "sha256": "5e45ba026bc2fd1168e096036db70a19b41bb73e87c5ea1d3465489da9d52a34",
       "author": "RafaelNGP",
-      "stars": 6,
+      "stars": 7,
       "icon_key": "b9b43c6c015910c4b1a2971517f047bf49db290d303ff0321955ecdc9326d9e2"
     },
     {
@@ -2280,27 +2301,6 @@
       "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
-      "id": "xerenge-ps5",
-      "name": "xerenge-ps5",
-      "kind": "app",
-      "title_id": "PPSA92006",
-      "filename": "Xerenge-PS5-01.001.000.zip",
-      "url": "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.001.000/Xerenge-PS5-01.001.000.zip",
-      "size": 19972881,
-      "installed_size": 63044249,
-      "source": "https://github.com/bystritskiy/xerenge-ps5/releases",
-      "description": "Burnout Revenge (Xbox 360), statically recompiled for PS5. Bring your own game.",
-      "last_update": "2026-11-02",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.001.000",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "2f63e29b657f262fea5f40d183fca7749961142c3ea82d1758016c023456e475",
-      "author": "bystritskiy",
-      "stars": 4,
-      "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
-    },
-    {
       "id": "codex-ps5",
       "name": "Codex-PS5",
       "kind": "app",
@@ -2763,7 +2763,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -2833,7 +2833,7 @@
       "sha256": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 66,
+      "stars": 67,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -4158,7 +4158,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 837,
+      "stars": 838,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

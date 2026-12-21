@@ -1,8 +1,47 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-20T23:09:09Z",
+  "updated": "2026-12-21T12:42:20Z",
   "payloads": [
+    {
+      "id": "fbneo-ps5",
+      "name": "fbneo-ps5",
+      "filename": "FBNeoPS5-v2.6.elf",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf",
+      "source": "https://github.com/MisterTemaki/fbneo-ps5/releases",
+      "source_direct": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf",
+      "description": "Port of Final Burn Neo for PS5",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "b27ea9a0bafadf7165b38811e5b608a032e1ce441463ea56cdaa764435a33b3e",
+      "author": "MisterTemaki",
+      "stars": 22,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
+      "id": "ps5-patchdl",
+      "name": "ps5-patchdl",
+      "filename": "patchdl_0.3.18.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.18",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
+      "author": "knutwurst",
+      "port": 12880,
+      "stars": 454,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
+    },
     {
       "id": "playden-ps5",
       "name": "playden-ps5",
@@ -58,45 +97,6 @@
       "port": 5940,
       "stars": 100,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
-    },
-    {
-      "id": "ps5-patchdl",
-      "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.17.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "last_update": "2026-12-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.17",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
-      "author": "knutwurst",
-      "port": 12880,
-      "stars": 453,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
-    },
-    {
-      "id": "fbneo-ps5",
-      "name": "fbneo-ps5",
-      "filename": "FBNeoPS5-v2.5.elf",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf",
-      "source": "https://github.com/MisterTemaki/fbneo-ps5/releases",
-      "source_direct": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf",
-      "description": "Port of Final Burn Neo for PS5",
-      "last_update": "2026-12-10",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.5",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
-      "author": "MisterTemaki",
-      "stars": 22,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "neoenabler",
@@ -299,7 +299,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1512,
+      "stars": 1513,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -451,7 +451,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1772,
+      "stars": 1773,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -693,7 +693,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 268,
+      "stars": 269,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {

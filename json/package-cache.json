@@ -556,13 +556,13 @@
   "elfs": []
  },
  "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/pce-ps5-v1.1.1-src.zip": null,
- "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5-PPSA99924.zip": {
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6-PPSA99924.zip": {
   "kind": "app",
   "title_id": "PPSA99924",
-  "installed_size": 91945908,
+  "installed_size": 92238180,
   "elfs": []
  },
- "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/fbneo-ps5-v2.5-src.zip": null,
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/fbneo-ps5-v2.6-src.zip": null,
  "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2-PPSA99013.zip": {
   "kind": "app",
   "title_id": "PPSA99013",
@@ -1190,10 +1190,10 @@
   "installed_size": 142383125,
   "elfs": []
  },
- "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.001.000/Xerenge-PS5-01.001.000.zip": {
+ "https://github.com/bystritskiy/xerenge-ps5/releases/download/01.002.000/Xerenge-PS5-01.002.000.zip": {
   "kind": "app",
   "title_id": "PPSA92006",
-  "installed_size": 63044249,
+  "installed_size": 63042918,
   "elfs": []
  },
  "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip": {
@@ -1586,9 +1586,9 @@
  },
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Source.zip": null,
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Windows-x64.zip": null,
- "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/PatchDL_v0.3.17.zip": {
+ "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/PatchDL_v0.3.18.zip": {
   "kind": "payloads",
-  "installed_size": 10528069,
+  "installed_size": 10528891,
   "elfs": [
    "patchdl-ps5.elf"
   ],
@@ -1876,11 +1876,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-13.1.51-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-13.1.51-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-13.1.51-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-13.1.51-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/PS5Upload-Play-FAKE99261-13.1.51.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-13.1.52-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-13.1.52-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-13.1.52-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-13.1.52-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/PS5Upload-Play-FAKE99261-13.1.52.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054168,
