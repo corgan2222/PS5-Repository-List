@@ -1,8 +1,37 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-20T23:09:09Z",
+  "updated": "2026-12-21T04:27:20Z",
   "payloads": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-13.1.51.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.51",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1833,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "playden-ps5",
       "name": "playden-ps5",
@@ -90,37 +119,8 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 691,
+      "stars": 692,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-13.1.49.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.49",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1831,
-      "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "aniketoshen",
@@ -175,7 +175,7 @@
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "author": "earthonion",
       "port": 8082,
-      "stars": 333,
+      "stars": 335,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -232,7 +232,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 874,
+      "stars": 883,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -249,7 +249,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 874,
+      "stars": 883,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -267,7 +267,7 @@
       "group": "Saves",
       "checksum": "392d74ea6e8186b2b18b41160bc60eca508b4da998bbea112ad33f209b6eaee0",
       "author": "earthonion",
-      "stars": 33,
+      "stars": 34,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -285,7 +285,7 @@
       "group": "Saves",
       "checksum": "53fcd1aa5ae7bb259ef6966fed5a33a9ededed0545471451c772d61ecb387b19",
       "author": "earthonion",
-      "stars": 33,
+      "stars": 34,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -423,7 +423,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1578,
+      "stars": 1579,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -442,7 +442,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 668,
+      "stars": 670,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -521,7 +521,7 @@
       "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
       "author": "owendswang",
       "port": 8888,
-      "stars": 473,
+      "stars": 474,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -540,7 +540,7 @@
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "author": "owendswang",
       "port": 8888,
-      "stars": 473,
+      "stars": 474,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -576,7 +576,7 @@
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 452,
+      "stars": 453,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -868,7 +868,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2091,
+      "stars": 2095,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -983,7 +983,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1395,
+      "stars": 1396,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1039,7 +1039,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1052,
+      "stars": 1054,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1236,7 +1236,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 263,
+      "stars": 265,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -1271,7 +1271,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1746,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1289,7 +1289,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1746,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1307,7 +1307,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1746,
+      "stars": 1747,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1533,7 +1533,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1511,
+      "stars": 1512,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2227,7 +2227,7 @@
       "category": "Games",
       "checksum": "605de0fa37d359a7fb0b20da14c8628f5428358ef67454d147b71da4a4380d3a",
       "author": "Tenten1824",
-      "stars": 0,
+      "stars": 1,
       "fw_min": 701,
       "fw_max": 1360,
       "icon_key": "410a61c23beca7cebef4dbff9a924b0829d1102cf1b347ba510925b2ac4c99bc"
@@ -2342,7 +2342,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 257,
+      "stars": 258,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -3191,7 +3191,7 @@
       "checksum": "d663a8eb3756994a3f409a9a8624f838c4755f2924b8c936f62101920acfd285",
       "author": "smoxa",
       "port": 8585,
-      "stars": 66,
+      "stars": 65,
       "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
@@ -3211,7 +3211,7 @@
       "checksum": "fbb798d01fa413ca0d04b81ff9c719e1da0535e4145858459d9982e163b975d1",
       "author": "smoxa",
       "port": 8585,
-      "stars": 66,
+      "stars": 65,
       "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
@@ -3462,7 +3462,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 34,
+      "stars": 35,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -3538,7 +3538,7 @@
       "checksum": "54f0e98c3903086dc11c52609be7da1cf7024527aeaaf2162de49ec77049232f",
       "author": "GronedWaffel",
       "port": 8780,
-      "stars": 21,
+      "stars": 22,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790",
@@ -3566,7 +3566,7 @@
       "checksum": "78e0455221d556388bef402cc4f8c34288187ee0a186251eacd07ff709f1872f",
       "author": "GronedWaffel",
       "port": 8780,
-      "stars": 21,
+      "stars": 22,
       "fw_min": 1100,
       "fw_max": 1360,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790",
@@ -3780,7 +3780,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 267,
+      "stars": 268,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -3981,7 +3981,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1067,
+      "stars": 1068,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4260,7 +4260,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
-      "stars": 301,
+      "stars": 302,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -4458,7 +4458,7 @@
       "author": "ps5-payload-dev",
       "port": 2323,
       "port_protocol": "telnet",
-      "stars": 29,
+      "stars": 30,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {

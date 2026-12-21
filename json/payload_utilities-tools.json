@@ -1099,7 +1099,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 34,
+      "stars": 35,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -1136,7 +1136,7 @@
       "checksum": "54f0e98c3903086dc11c52609be7da1cf7024527aeaaf2162de49ec77049232f",
       "author": "GronedWaffel",
       "port": 8780,
-      "stars": 21,
+      "stars": 22,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790",
@@ -1164,7 +1164,7 @@
       "checksum": "78e0455221d556388bef402cc4f8c34288187ee0a186251eacd07ff709f1872f",
       "author": "GronedWaffel",
       "port": 8780,
-      "stars": 21,
+      "stars": 22,
       "fw_min": 1100,
       "fw_max": 1360,
       "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790",
