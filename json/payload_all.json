@@ -1,8 +1,27 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-21T12:42:20Z",
+  "updated": "2026-12-21T21:29:47Z",
   "payloads": [
+    {
+      "id": "bfpilot",
+      "name": "BFpilot",
+      "filename": "bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
+      "source": "https://github.com/ItsBlurf/BFpilot/releases",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
+      "description": "Lightweight PS5 file manager | browser based",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5.1",
+      "category": "Files & Saves",
+      "group": "File managers",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "author": "ItsBlurf",
+      "port": 5905,
+      "stars": 74,
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
+    },
     {
       "id": "fbneo-ps5",
       "name": "fbneo-ps5",
@@ -19,6 +38,43 @@
       "checksum": "b27ea9a0bafadf7165b38811e5b608a032e1ce441463ea56cdaa764435a33b3e",
       "author": "MisterTemaki",
       "stars": 22,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
+      "id": "hearbridge-ps5",
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-1.5.1.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.1",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
+      "author": "X-F1REBALL-X",
+      "port": 6767,
+      "stars": 325,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "mediaplayerclassicps5",
+      "name": "MediaPlayerClassicPS5",
+      "filename": "MediaPlayerClassicPS5-v1.7.2.elf",
+      "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2.elf",
+      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2.elf",
+      "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.2",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "checksum": "c11c4bf279df7de206e777d46c73894e1eb2225596f097a1ce3fd0c54cbfabb2",
+      "author": "MisterTemaki",
+      "stars": 14,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -43,6 +99,37 @@
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
+      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v8.2.0",
+      "category": "Utilities & Tools",
+      "group": "PC apps",
+      "checksum": "045a97f209ffc65bff1f8bea7f42d0e8d98fa1d574b894ec7a614a676f9a91a2",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 117,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload-13.1.52.elf",
@@ -59,7 +146,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1839,
+      "stars": 1842,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -158,7 +245,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 695,
+      "stars": 696,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -176,27 +263,8 @@
       "group": "HEN loaders",
       "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
       "author": "xS3Cx",
-      "stars": 27,
+      "stars": 28,
       "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
-    },
-    {
-      "id": "bfpilot",
-      "name": "BFpilot",
-      "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
-      "source": "https://github.com/ItsBlurf/BFpilot/releases",
-      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
-      "description": "Lightweight PS5 file manager | browser based",
-      "last_update": "2026-12-19",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.5.0",
-      "category": "Files & Saves",
-      "group": "File managers",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
-      "author": "ItsBlurf",
-      "port": 5905,
-      "stars": 74,
-      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "garlic-savemgr",
@@ -214,7 +282,7 @@
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "author": "earthonion",
       "port": 8082,
-      "stars": 339,
+      "stars": 340,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -233,7 +301,7 @@
       "checksum": "5d39358b46468dd1b7a84134bcc6b00f28dddb7feae0f111ac9384bf2d8565fe",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 25,
+      "stars": 26,
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
@@ -254,7 +322,7 @@
       "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
       "author": "quer3q",
       "port": 8095,
-      "stars": 708,
+      "stars": 710,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -271,7 +339,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 889,
+      "stars": 895,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -288,7 +356,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 889,
+      "stars": 895,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -364,7 +432,7 @@
       "checksum": "b9264a51a2ed583a9446cdabb1d67d7a6e40f85cdfd369cc2017510d7cca6fbe",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 100,
+      "stars": 101,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -383,7 +451,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 765,
+      "stars": 766,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -462,7 +530,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1587,
+      "stars": 1591,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -481,7 +549,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 671,
+      "stars": 672,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -596,7 +664,7 @@
       "category": "PPSA38500",
       "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
       "author": "HSgod",
-      "stars": 857,
+      "stars": 858,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -654,7 +722,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 54,
+      "stars": 55,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -672,7 +740,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 54,
+      "stars": 55,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -714,25 +782,6 @@
       "port_protocol": "tcp",
       "stars": 17,
       "icon_key": "bdab77ed6a0dc70b80407fea73f2fab209d4e39a9772794bb5cae22235e31254"
-    },
-    {
-      "id": "hearbridge-ps5",
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.5.0.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
-      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "last_update": "2026-12-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.5.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
-      "author": "X-F1REBALL-X",
-      "port": 6767,
-      "stars": 323,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "gta6-free-radio-fm",
@@ -868,7 +917,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2098,
+      "stars": 2100,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -908,7 +957,7 @@
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "author": "gasb07",
       "port": 8765,
-      "stars": 286,
+      "stars": 287,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -983,7 +1032,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1399,
+      "stars": 1402,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1039,7 +1088,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1054,
+      "stars": 1055,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1109,7 +1158,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 147,
+      "stars": 148,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1127,7 +1176,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 147,
+      "stars": 148,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1236,7 +1285,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 266,
+      "stars": 267,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -1271,7 +1320,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1747,
+      "stars": 1751,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1289,7 +1338,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1747,
+      "stars": 1751,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1307,7 +1356,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1747,
+      "stars": 1751,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1497,24 +1546,6 @@
       "author": "porhe911",
       "stars": 48,
       "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
-    },
-    {
-      "id": "mediaplayerclassicps5",
-      "name": "MediaPlayerClassicPS5",
-      "filename": "MediaPlayerClassicPS5-v1.7.1.elf",
-      "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1.elf",
-      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1.elf",
-      "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
-      "last_update": "2026-11-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.1",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "checksum": "1763401f7d4c5adaeb1e192e21d61e55bcc53b70da6b3cd88d5731c7459503d3",
-      "author": "MisterTemaki",
-      "stars": 14,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "orbit-store-ps5",
@@ -1849,7 +1880,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 80,
+      "stars": 81,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -2107,37 +2138,6 @@
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/ps5_suite_server.elf",
-      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
-      "last_update": "2026-11-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.1.1",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 117,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
-    },
-    {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus",
       "filename": "shadowmountplus.elf",
@@ -2153,7 +2153,7 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1773,
+      "stars": 1776,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -2672,7 +2672,7 @@
       "author": "Marice",
       "port": 445,
       "port_protocol": "tcp",
-      "stars": 9,
+      "stars": 10,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -3290,7 +3290,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 160,
+      "stars": 161,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -3780,7 +3780,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 269,
+      "stars": 270,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -3981,7 +3981,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1068,
+      "stars": 1067,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4077,7 +4077,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 688,
+      "stars": 689,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -4296,7 +4296,7 @@
       "group": "Video players",
       "checksum": "40b9955273982cd563e1b16bd428ea6a9c399e7d4bc55b220fe223948572cdad",
       "author": "KINGDKAK",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "b88ac90a62b3933120b5b02b02879bc695cd8f2b750c478754dac80ddd483e6a"
     },
     {
@@ -4334,7 +4334,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 754,
+      "stars": 757,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4356,7 +4356,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 754,
+      "stars": 757,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -5064,7 +5064,7 @@
       "group": "Remote control",
       "checksum": "1d611c1856dd2f4b4b6cb42ead1128a7f08a26585788f92de79fa4f67d721472",
       "author": "idlesauce",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     }
   ]

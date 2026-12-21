@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-21T12:42:20Z",
+  "updated": "2026-12-21T21:29:47Z",
   "packages": [
     {
       "id": "fbneo-ps5",
@@ -25,25 +25,147 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
+      "id": "mediaplayerclassicps5",
+      "name": "MediaPlayerClassicPS5",
+      "kind": "app",
+      "title_id": "PPSA99015",
+      "filename": "MediaPlayerClassicPS5-v1.7.2-PPSA99015.zip",
+      "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2-PPSA99015.zip",
+      "size": 73298143,
+      "installed_size": 73296903,
+      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases",
+      "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.2",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "481640cdaa6a112f06d662c3972ca62042cf53b2ca0ecb84f59fb3257a75e512",
+      "author": "MisterTemaki",
+      "stars": 14,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
       "id": "mega-man-battle-network-cyberworld-endless",
       "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
       "kind": "app",
       "title_id": "CWEN00001",
       "filename": "cyberworld-endless-ps5.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.0/cyberworld-endless-ps5.zip",
-      "size": 7258181,
-      "installed_size": 17668488,
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.1/cyberworld-endless-ps5.zip",
+      "size": 7258645,
+      "installed_size": 17669896,
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
       "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
       "last_update": "2026-12-21",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.29.0",
+      "version": "v0.29.1",
       "category": "Games",
       "group": "Recomp ports",
-      "sha256": "2dbb2f3cc6104dc0bc221b00e174bd4cbca4f8edc648386eacffdac294733b8f",
+      "sha256": "982480db544b2a17987d1a844542e138bea6e6a313bbbcf88a7663c978331c4e",
       "author": "saschb2b",
-      "stars": 64,
+      "stars": 65,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "orion-media-center",
+      "name": "Orion-Media-Center",
+      "kind": "app",
+      "title_id": "PPSA99062",
+      "filename": "PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip",
+      "size": 42648317,
+      "installed_size": 85754826,
+      "elfs": [
+        "PPSA99062/assets/payloads/orion-autostart.elf",
+        "PPSA99062/assets/payloads/orion-launcher.elf",
+        "PPSA99062/assets/payloads/orion-pkginstall.elf",
+        "PPSA99062/assets/payloads/orion-playtime.elf",
+        "PPSA99062/assets/payloads/orion-resume.elf",
+        "PPSA99062/assets/payloads/orion-smbshare.elf"
+      ],
+      "source": "https://github.com/XeN-Made/Orion-Media-Center/releases",
+      "description": "",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.202.000",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "e039606cce6f16f80def0e60129ed5683e5cfe7e14e492cadad4084c6a89465b",
+      "author": "XeN-Made",
+      "port": 9062,
+      "stars": 52,
+      "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
+    },
+    {
+      "id": "pc5-ppsa11018",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018.zip",
+      "size": 321382117,
+      "installed_size": 923900864,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.7.1",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "ea9215ef423c4fe6208d7b0249cec150cb2544d5617f20c6b76da38a2e015a14",
+      "author": "bornaradusin",
+      "stars": 254,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "prosperocraft",
+      "name": "ProsperoCraft",
+      "kind": "app",
+      "title_id": "PPSA99874",
+      "filename": "PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip",
+      "size": 197229996,
+      "installed_size": 419624839,
+      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
+      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.330",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "3d075484a0f536e0f4eaf02574593202582c969cc4c29a122798335b8c390e4f",
+      "author": "mateo-cogeanu",
+      "stars": 68,
+      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
+    },
+    {
+      "id": "prosperolight",
+      "name": "ProsperoLight",
+      "kind": "app",
+      "title_id": "PPSA99002",
+      "filename": "PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.zip",
+      "size": 43755965,
+      "installed_size": 125729126,
+      "elfs": [
+        "PPSA99002/lapy.elf",
+        "PPSA99002/ps5-hid-service.elf",
+        "PPSA99002/self-updater.elf"
+      ],
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
+      "description": "An unofficial Moonlight port (game streaming) for PS5",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.000.380",
+      "category": "Networking & Servers",
+      "sha256": "0be7c17ef1a92e03156a3d5de9afe1d8935952d4b3149e5ec10505e2c1c0ae4c",
+      "author": "LedyBacer",
+      "stars": 181,
+      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
       "id": "ps5upload",
@@ -65,7 +187,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1839,
+      "stars": 1842,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -88,31 +210,6 @@
       "author": "bystritskiy",
       "stars": 4,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
-    },
-    {
-      "id": "pc5-ppsa11018",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.0/PPSA11018.zip",
-      "size": 321376965,
-      "installed_size": 923889412,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.0",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "0e1839a5050003e3f196554244de6f2bd7e59b43c5dc17da5e2fa2fa3a06091e",
-      "author": "bornaradusin",
-      "stars": 254,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -185,7 +282,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 74,
+      "stars": 75,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -233,7 +330,7 @@
       "sha256": "394f0731e5071a0ef22b030a628092291b5deb4a1b8ffb8e8678c5ae388c78ec",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 25,
+      "stars": 26,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -255,7 +352,7 @@
       "sha256": "d1f1fd78d803df58205d7bbb3b6b9c9d2eae91ffdc2883cf32ff6a62e11ae6cf",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 25,
+      "stars": 26,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -282,31 +379,6 @@
       "author": "M0S4YSH3LL0",
       "stars": 2,
       "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
-    },
-    {
-      "id": "prosperolight",
-      "name": "ProsperoLight",
-      "kind": "app",
-      "title_id": "PPSA99002",
-      "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.350/PPSA99002.zip",
-      "size": 41668973,
-      "installed_size": 119505437,
-      "elfs": [
-        "PPSA99002/lapy.elf",
-        "PPSA99002/ps5-hid-service.elf",
-        "PPSA99002/self-updater.elf"
-      ],
-      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
-      "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "last_update": "2026-12-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.000.350",
-      "category": "Networking & Servers",
-      "sha256": "80d559e12847fd3f22eb6b85aeee46c8d6b1f2972d94f6c78b1326e7138b02d7",
-      "author": "LedyBacer",
-      "stars": 181,
-      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
       "id": "ps5-eternaldarkness",
@@ -422,7 +494,7 @@
       "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 100,
+      "stars": 101,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -469,7 +541,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 130,
+      "stars": 131,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -548,7 +620,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 988,
+      "stars": 992,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -647,27 +719,6 @@
       "port": 9797,
       "stars": 23,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
-    },
-    {
-      "id": "prosperocraft",
-      "name": "ProsperoCraft",
-      "kind": "app",
-      "title_id": "PPSA99874",
-      "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.316/PPSA99874.zip",
-      "size": 128757448,
-      "installed_size": 252508570,
-      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
-      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
-      "last_update": "2026-12-13",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.316",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "2d85a2fabd172f73efbf06e164cfe193f5778b13aa8eef3ac49d07c2e5f78af1",
-      "author": "mateo-cogeanu",
-      "stars": 68,
-      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
       "id": "ps5-cleanup-ps5cleanup-app-1-8",
@@ -771,36 +822,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "orion-media-center",
-      "name": "Orion-Media-Center",
-      "kind": "app",
-      "title_id": "PPSA99062",
-      "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.201.000/PPSA99062.zip",
-      "size": 42646598,
-      "installed_size": 85751105,
-      "elfs": [
-        "PPSA99062/assets/payloads/orion-autostart.elf",
-        "PPSA99062/assets/payloads/orion-launcher.elf",
-        "PPSA99062/assets/payloads/orion-pkginstall.elf",
-        "PPSA99062/assets/payloads/orion-playtime.elf",
-        "PPSA99062/assets/payloads/orion-resume.elf",
-        "PPSA99062/assets/payloads/orion-smbshare.elf"
-      ],
-      "source": "https://github.com/XeN-Made/Orion-Media-Center/releases",
-      "description": "",
-      "last_update": "2026-12-06",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.201.000",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "f8303cfe41a520daeffc7a190fdf68ad94a731665925253ed15b1b7acf79ced6",
-      "author": "XeN-Made",
-      "port": 9062,
-      "stars": 52,
-      "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
-    },
-    {
       "id": "ps5sd",
       "name": "PS5SD",
       "kind": "app",
@@ -890,7 +911,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 147,
+      "stars": 148,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -995,7 +1016,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 168,
+      "stars": 170,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1021,7 +1042,7 @@
       "group": "Video players",
       "sha256": "322e0396a149889e95d65132599af04e48c2faa8068ebcb6848937f0eebc8cd0",
       "author": "HandshakeHackin",
-      "stars": 16,
+      "stars": 19,
       "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
@@ -1182,27 +1203,6 @@
       "author": "bystritskiy",
       "stars": 10,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
-    },
-    {
-      "id": "mediaplayerclassicps5",
-      "name": "MediaPlayerClassicPS5",
-      "kind": "app",
-      "title_id": "PPSA99015",
-      "filename": "MediaPlayerClassicPS5-v1.7.1-PPSA99015.zip",
-      "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1-PPSA99015.zip",
-      "size": 73296303,
-      "installed_size": 73295063,
-      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases",
-      "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
-      "last_update": "2026-11-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.1",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "524f8eb7492aa1916384bbfe87f63e140e621ac7a6889080342f0e4733cb6f60",
-      "author": "MisterTemaki",
-      "stars": 14,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "pokemmo-prospero",
@@ -1775,7 +1775,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 342,
+      "stars": 343,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -4158,7 +4158,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 838,
+      "stars": 840,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

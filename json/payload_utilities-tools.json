@@ -1,8 +1,76 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-20T01:43:44Z",
+  "updated": "2026-12-21T21:29:47Z",
   "payloads": [
+    {
+      "id": "hearbridge-ps5",
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-1.5.1.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.1",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
+      "author": "X-F1REBALL-X",
+      "port": 6767,
+      "stars": 325,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "mediaplayerclassicps5",
+      "name": "MediaPlayerClassicPS5",
+      "filename": "MediaPlayerClassicPS5-v1.7.2.elf",
+      "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2.elf",
+      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.2/MediaPlayerClassicPS5-v1.7.2.elf",
+      "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.2",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "checksum": "c11c4bf279df7de206e777d46c73894e1eb2225596f097a1ce3fd0c54cbfabb2",
+      "author": "MisterTemaki",
+      "stars": 14,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
+      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
+      "last_update": "2026-12-21",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v8.2.0",
+      "category": "Utilities & Tools",
+      "group": "PC apps",
+      "checksum": "045a97f209ffc65bff1f8bea7f42d0e8d98fa1d574b894ec7a614a676f9a91a2",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 117,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "poords4-poords4",
       "name": "PoorDS4 (PoorDS4.elf)",
@@ -173,7 +241,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 54,
+      "stars": 55,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -191,27 +259,8 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 54,
+      "stars": 55,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
-    },
-    {
-      "id": "hearbridge-ps5",
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.5.0.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
-      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "last_update": "2026-12-12",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.5.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
-      "author": "X-F1REBALL-X",
-      "port": 6767,
-      "stars": 323,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "pldmgr",
@@ -363,24 +412,6 @@
       "author": "porhe911",
       "stars": 16,
       "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
-    },
-    {
-      "id": "mediaplayerclassicps5",
-      "name": "MediaPlayerClassicPS5",
-      "filename": "MediaPlayerClassicPS5-v1.7.1.elf",
-      "url": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1.elf",
-      "source": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/MediaPlayerClassicPS5/releases/download/v1.7.1/MediaPlayerClassicPS5-v1.7.1.elf",
-      "description": "Media Player Classic Home Cinema as a native PS5 app (FFmpeg)",
-      "last_update": "2026-11-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.1",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "checksum": "1763401f7d4c5adaeb1e192e21d61e55bcc53b70da6b3cd88d5731c7459503d3",
-      "author": "MisterTemaki",
-      "stars": 14,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "playbridge",
@@ -586,37 +617,6 @@
       "port": 7733,
       "stars": 68,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
-    },
-    {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/ps5_suite_server.elf",
-      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
-      "last_update": "2026-11-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.1.1",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 117,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "mirrorpsx",
@@ -1005,7 +1005,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 160,
+      "stars": 161,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -1466,7 +1466,7 @@
       "group": "Video players",
       "checksum": "40b9955273982cd563e1b16bd428ea6a9c399e7d4bc55b220fe223948572cdad",
       "author": "KINGDKAK",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "b88ac90a62b3933120b5b02b02879bc695cd8f2b750c478754dac80ddd483e6a"
     },
     {
