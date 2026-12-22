@@ -1,8 +1,48 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-21T12:42:20Z",
+  "updated": "2026-12-22T18:52:28Z",
   "payloads": [
+    {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.0-experimental",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "1b9074893cf3d2c08d8338946d2dd10f2f5f13f1711cdaa4d20aa53f2fbf304e",
+      "author": "gasb07",
+      "port": 8765,
+      "stars": 287,
+      "fw_min": 400,
+      "fw_max": 1360,
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
+      "id": "ps5-dump-forge",
+      "name": "ps5-dump-forge",
+      "filename": "ps5-dump-forge-0.7.1-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
+      "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.7.1",
+      "category": "Games",
+      "group": "PC apps",
+      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
+      "author": "quer3q",
+      "port": 8095,
+      "stars": 712,
+      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+    },
     {
       "id": "fbneo-ps5",
       "name": "fbneo-ps5",
@@ -37,7 +77,7 @@
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 456,
+      "stars": 457,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -61,25 +101,6 @@
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
-      "id": "ps5-dump-forge",
-      "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.0-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
-      "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
-      "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
-      "last_update": "2026-12-19",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.7.0",
-      "category": "Games",
-      "group": "PC apps",
-      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
-      "author": "quer3q",
-      "port": 8095,
-      "stars": 711,
-      "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
-    },
-    {
       "id": "alembic",
       "name": "Alembic",
       "filename": "alembic-v0.8.5.elf",
@@ -97,27 +118,6 @@
       "port": 5940,
       "stars": 101,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
-    },
-    {
-      "id": "neoenabler",
-      "name": "NeoEnabler",
-      "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-08",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.0",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
-      "author": "gasb07",
-      "port": 8765,
-      "stars": 287,
-      "fw_min": 400,
-      "fw_max": 1360,
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "hldrive",
@@ -436,25 +436,6 @@
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
-      "id": "shadowmountplus",
-      "name": "ShadowMountPlus",
-      "filename": "shadowmountplus.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-      "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
-      "last_update": "2026-11-08",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.7beta12",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "author": "drakmor",
-      "port": 10101,
-      "stars": 1779,
-      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
       "id": "gwen-replay-ps5",
       "name": "GWEN-RePLAY-PS5",
       "filename": "GWEN-RePLAY-PS5.elf",
@@ -489,7 +470,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 351,
+      "stars": 353,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -656,7 +637,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 317,
+      "stars": 318,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -712,7 +693,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 225,
+      "stars": 226,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },

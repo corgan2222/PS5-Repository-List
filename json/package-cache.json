@@ -280,10 +280,10 @@
  "https://github.com/GronedWaffel/TacHen/releases/download/v0.1.0-beta.3/TacHen-source.zip": null,
  "https://github.com/Guernica4u/PKG-Master/releases/download/v1.4.0/PKG-Master-v1.4.0-windows-x64.zip": null,
  "https://github.com/Guernica4u/PKG-Master/releases/download/v1.4.0/ROM-Master-v1.4.0-windows-x64.zip": null,
- "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip": {
+ "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.11-native-experimental/PPSA99288.zip": {
   "kind": "app",
   "title_id": "PPSA99288",
-  "installed_size": 117331577,
+  "installed_size": 118183655,
   "elfs": [
    "PPSA99288/nuvio-updater.elf",
    "PPSA99288/nuvio-usb-cache.elf",
@@ -673,10 +673,10 @@
    "PPSA99247/sandbox-elevator.elf"
   ]
  },
- "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip": {
+ "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip": {
   "kind": "app",
   "title_id": "PPSA99248",
-  "installed_size": 88477860,
+  "installed_size": 89265827,
   "elfs": [
    "PPSA99248/notify-relay.elf",
    "PPSA99248/sandbox-elevator.elf"
@@ -851,7 +851,7 @@
   "installed_size": 169986112,
   "elfs": []
  },
- "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v1.4.1/PS-Stream-v1.4.1-windows-x64.zip": null,
+ "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v1.6.2/PS-Stream-v1.6.2-windows-x64.zip": null,
  "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire-v0.3.0-beta.3-source.zip": null,
  "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip": {
   "kind": "app",
@@ -1123,28 +1123,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 18441378,
+  "installed_size": 18441986,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 923900864,
+  "installed_size": 923901472,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
-  ]
- },
- "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip": {
-  "kind": "app",
-  "title_id": "PPSA99001",
-  "installed_size": 54348633,
-  "elfs": [
-   "PPSA99001/lapy.elf",
-   "PPSA99001/self-updater.elf"
   ]
  },
  "https://github.com/bps2414/lineup/releases/download/v2.0.1/Lineup-2.0.1.zip": {
@@ -1344,9 +1335,9 @@
   "installed_size": 129514197,
   "elfs": []
  },
- "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip": {
+ "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip": {
   "kind": "payloads",
-  "installed_size": 4560143,
+  "installed_size": 4561551,
   "elfs": [
    "shadowmountplus.elf"
   ],
@@ -1876,14 +1867,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-13.1.53-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-13.1.53-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-13.1.53-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-13.1.53-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-Play-FAKE99261-13.1.53.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-13.1.55-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-13.1.55-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-13.1.55-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-13.1.55-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-Play-FAKE99261-13.1.55.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 52054168,
+  "installed_size": 52054264,
   "elfs": []
  },
  "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.zip": {

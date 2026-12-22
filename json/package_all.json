@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-22T03:05:04Z",
+  "updated": "2026-12-22T18:52:28Z",
   "packages": [
     {
       "id": "mega-man-battle-network-cyberworld-endless",
@@ -25,27 +25,103 @@
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
+      "id": "nuvio-maxd-releases",
+      "name": "Nuvio-maxd-releases",
+      "kind": "app",
+      "title_id": "PPSA99288",
+      "filename": "PPSA99288.zip",
+      "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.11-native-experimental/PPSA99288.zip",
+      "size": 48259157,
+      "installed_size": 118183655,
+      "elfs": [
+        "PPSA99288/nuvio-updater.elf",
+        "PPSA99288/nuvio-usb-cache.elf",
+        "PPSA99288/nuvio-usb-reader.elf"
+      ],
+      "source": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases",
+      "description": "Nuvio Max'd brings Nuvio to PS5 with synced watch progress, addon streams, episode skipping and experimental HDR10 playback. An unofficial native app, with public downloads and matching source.",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.1.11-native-experimental",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "9c1e7e5e6311da8ac4af6631b1499e64174e40bc807a8f39d99b133d09387b8c",
+      "author": "HandshakeHackin",
+      "stars": 19,
+      "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
+    },
+    {
+      "id": "pc5-ppsa11018",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip",
+      "size": 321381571,
+      "installed_size": 923901472,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.7.2",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
+      "author": "bornaradusin",
+      "stars": 254,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.53.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/PS5Upload-Play-FAKE99261-13.1.53.zip",
-      "size": 19923133,
-      "installed_size": 52054168,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.55.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-Play-FAKE99261-13.1.55.zip",
+      "size": 19923057,
+      "installed_size": 52054264,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-22",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.53",
+      "version": "v13.1.55",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "75f8802b1099566d186609c5920c3d5f4baf1d13d70e3aa064ea1398a5815921",
+      "sha256": "517f67b9c2fe2a8cf00f68a12c644decb5c5c28acc5427b86e66111aa3d18bb0",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1848,
+      "stars": 1853,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "psswanstation",
+      "name": "PSSwanStation",
+      "kind": "app",
+      "title_id": "PPSA99248",
+      "filename": "PSSwanStation-PS5-PPSA99248-build32.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip",
+      "size": 38670703,
+      "installed_size": 89265827,
+      "elfs": [
+        "PPSA99248/notify-relay.elf",
+        "PPSA99248/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSSwanStation/releases",
+      "description": "Port of Swanstation for PS5",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "build32",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "6ef563f64c47202886316ae0283cf61099a9522c5b669062387a7b6353c13d33",
+      "author": "Press5elect",
+      "stars": 41,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "fbneo-ps5",
@@ -118,31 +194,6 @@
       "port": 9062,
       "stars": 53,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
-    },
-    {
-      "id": "pc5-ppsa11018",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018.zip",
-      "size": 321382117,
-      "installed_size": 923900864,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.1",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "ea9215ef423c4fe6208d7b0249cec150cb2544d5617f20c6b76da38a2e015a14",
-      "author": "bornaradusin",
-      "stars": 255,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "prosperocraft",
@@ -260,7 +311,7 @@
       "group": "Free shops",
       "sha256": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
       "author": "darkxex",
-      "stars": 644,
+      "stars": 643,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -591,7 +642,7 @@
       "group": "Emulators",
       "sha256": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
       "author": "Press5elect",
-      "stars": 44,
+      "stars": 45,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -620,7 +671,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 994,
+      "stars": 997,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -646,32 +697,7 @@
       "group": "Emulators",
       "sha256": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
       "author": "Press5elect",
-      "stars": 31,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
-      "id": "psswanstation",
-      "name": "PSSwanStation",
-      "kind": "app",
-      "title_id": "PPSA99248",
-      "filename": "PSSwanStation-PS5-PPSA99248-build31.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip",
-      "size": 38326265,
-      "installed_size": 88477860,
-      "elfs": [
-        "PPSA99248/notify-relay.elf",
-        "PPSA99248/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSSwanStation/releases",
-      "description": "Port of Swanstation for PS5",
-      "last_update": "2026-12-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "build31",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "210798fbb6a496ba7b713e6c450581ff2e72d9acd43affe044333be8be4bcdb2",
-      "author": "Press5elect",
-      "stars": 41,
+      "stars": 32,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -742,7 +768,7 @@
       "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 202,
+      "stars": 203,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1016,34 +1042,8 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 170,
+      "stars": 171,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
-    },
-    {
-      "id": "nuvio-maxd-releases",
-      "name": "Nuvio-maxd-releases",
-      "kind": "app",
-      "title_id": "PPSA99288",
-      "filename": "PPSA99288.zip",
-      "url": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases/download/v1.0.1.4-native-experimental/PPSA99288.zip",
-      "size": 47890001,
-      "installed_size": 117331577,
-      "elfs": [
-        "PPSA99288/nuvio-updater.elf",
-        "PPSA99288/nuvio-usb-cache.elf",
-        "PPSA99288/nuvio-usb-reader.elf"
-      ],
-      "source": "https://github.com/HandshakeHackin/Nuvio-maxd-releases/releases",
-      "description": "Nuvio Max'd brings Nuvio to PS5 with synced watch progress, addon streams, episode skipping and experimental HDR10 playback. An unofficial native app, with public downloads and matching source.",
-      "last_update": "2026-11-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.1.4-native-experimental",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "322e0396a149889e95d65132599af04e48c2faa8068ebcb6848937f0eebc8cd0",
-      "author": "HandshakeHackin",
-      "stars": 19,
-      "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
       "id": "porpoise-dolphin-emulator-for-ps5",
@@ -1555,7 +1555,7 @@
       "group": "Emulators",
       "sha256": "0e0da671d1d9d41b8e9c2a51ed72ddd9262bac113abaa8eab2585569550e1563",
       "author": "ZiZc3",
-      "stars": 226,
+      "stars": 225,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1775,7 +1775,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 343,
+      "stars": 344,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -1817,7 +1817,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2297,7 +2297,7 @@
       "group": "Video players",
       "sha256": "dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
       "author": "LoZazaMastro",
-      "stars": 13,
+      "stars": 14,
       "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
@@ -2442,7 +2442,7 @@
       "group": "Emulators",
       "sha256": "a5cb5fadc05519083da66b66fab347d3c29e8c429a9d67b6d3d6bd9781b02da0",
       "author": "mucahidkambur",
-      "stars": 221,
+      "stars": 220,
       "icon_key": "14042c5164f284463ed5226dcfe40eddbcd32d3050dc6ef9b6711d7603885663"
     },
     {
@@ -3181,31 +3181,6 @@
       "author": "CHI-GETSU",
       "stars": 0,
       "icon_key": "456f7a226fa04f27e6536db0e7fa40ff804f06d2a08090d718804c5a9a6953a4"
-    },
-    {
-      "id": "prosperoradio",
-      "name": "ProsperoRadio",
-      "kind": "app",
-      "title_id": "PPSA99001",
-      "filename": "PPSA99001.zip",
-      "url": "https://github.com/bornaradusin/ProsperoRadio/releases/download/01.000.010/PPSA99001.zip",
-      "size": 18186530,
-      "installed_size": 54348633,
-      "elfs": [
-        "PPSA99001/lapy.elf",
-        "PPSA99001/self-updater.elf"
-      ],
-      "source": "https://github.com/bornaradusin/ProsperoRadio/releases",
-      "description": "A continuation of ProsperoRadio, a native Internet radio application for PS5 homebrew. Originally developed by BlackBearReloaded.",
-      "last_update": "2026-10-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.010",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "sha256": "cadcb62e3a55ed0f81fa449dd53a9e52edbc2ebb1cb0e4148c9b1d7a3085e370",
-      "author": "bornaradusin",
-      "stars": 6,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "ps5-burnout3",
