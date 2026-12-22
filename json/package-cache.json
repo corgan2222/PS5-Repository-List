@@ -429,10 +429,10 @@
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre2/PKGViewer-Portable-1.20.6-pre2.zip": null,
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre2/PKGViewer-macOS-arm64-v1.20.6-pre2.zip": null,
  "https://github.com/Loopayeh/pkg-viewer/releases/download/v1.20.6-pre2/PKGViewer-macOS-x86_64-v1.20.6-pre2.zip": null,
- "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.130/Mediathek-PPSA66120-01.000.130.zip": {
+ "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.131/Mediathek-PPSA66120-01.000.131.zip": {
   "kind": "app",
   "title_id": "PPSA66120",
-  "installed_size": 86283691,
+  "installed_size": 86290859,
   "elfs": [
    "PPSA66120/assets/helper/mt-disk.elf",
    "PPSA66120/assets/helper/mt-scan.elf"
@@ -1625,12 +1625,12 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-kit-0.48.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-ps5-0.14.0-beta.7.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/Playden-USB-Studio-win-x64.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-kit-0.49.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-ps5-0.14.0-beta.8.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141248948,
+  "installed_size": 141271958,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",

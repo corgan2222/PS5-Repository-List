@@ -1,8 +1,33 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-22T18:52:28Z",
+  "updated": "2026-12-22T23:42:28Z",
   "packages": [
+    {
+      "id": "mediathek-ps5",
+      "name": "mediathek-ps5",
+      "kind": "app",
+      "title_id": "PPSA66120",
+      "filename": "Mediathek-PPSA66120-01.000.131.zip",
+      "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.131/Mediathek-PPSA66120-01.000.131.zip",
+      "size": 32917440,
+      "installed_size": 86290859,
+      "elfs": [
+        "PPSA66120/assets/helper/mt-disk.elf",
+        "PPSA66120/assets/helper/mt-scan.elf"
+      ],
+      "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases",
+      "description": "A Netflix-style movie and series library for your PS5.",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.131",
+      "category": "Utilities & Tools",
+      "group": "Linux",
+      "sha256": "417eb931a56bfd4ce5d3672d71759abe2d10f5ddc55d67fb74cd9d20a73ee60d",
+      "author": "M0S4YSH3LL0",
+      "stars": 2,
+      "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
+    },
     {
       "id": "mega-man-battle-network-cyberworld-endless",
       "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
@@ -76,6 +101,32 @@
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0-beta.8.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-ps5-0.14.0-beta.8.zip",
+      "size": 61358250,
+      "installed_size": 141271958,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0-beta.8",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "82606cc5a2b5a46f3aa8e0cd419050f73d933e0f10674b4bd865dcc0fbdb6053",
+      "author": "leolobato",
+      "stars": 1166,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
@@ -95,7 +146,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1853,
+      "stars": 1854,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -192,7 +243,7 @@
       "sha256": "e039606cce6f16f80def0e60129ed5683e5cfe7e14e492cadad4084c6a89465b",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 53,
+      "stars": 54,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -213,7 +264,7 @@
       "group": "Recomp ports",
       "sha256": "3d075484a0f536e0f4eaf02574593202582c969cc4c29a122798335b8c390e4f",
       "author": "mateo-cogeanu",
-      "stars": 68,
+      "stars": 69,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -263,32 +314,6 @@
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.7.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.7/playden-ps5-0.14.0-beta.7.zip",
-      "size": 61349238,
-      "installed_size": 141248948,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.7",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "bb441daf1280e3ffe457dfad8fc0f1ab9f53d3a524a3fdfc50c41dc613ddf265",
-      "author": "leolobato",
-      "stars": 1165,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
       "id": "prosperostore",
       "name": "ProsperoStore",
       "kind": "app",
@@ -311,7 +336,7 @@
       "group": "Free shops",
       "sha256": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
       "author": "darkxex",
-      "stars": 643,
+      "stars": 644,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -405,31 +430,6 @@
       "port": 8086,
       "stars": 26,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "mediathek-ps5",
-      "name": "mediathek-ps5",
-      "kind": "app",
-      "title_id": "PPSA66120",
-      "filename": "Mediathek-PPSA66120-01.000.130.zip",
-      "url": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases/download/01.000.130/Mediathek-PPSA66120-01.000.130.zip",
-      "size": 32911324,
-      "installed_size": 86283691,
-      "elfs": [
-        "PPSA66120/assets/helper/mt-disk.elf",
-        "PPSA66120/assets/helper/mt-scan.elf"
-      ],
-      "source": "https://github.com/M0S4YSH3LL0/mediathek-ps5/releases",
-      "description": "A Netflix-style movie and series library for your PS5.",
-      "last_update": "2026-12-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.130",
-      "category": "Utilities & Tools",
-      "group": "Linux",
-      "sha256": "27de3e441c3ced9d4795316e747a7f1f6d22a2bdca3b16d8cbb22fd18370c64c",
-      "author": "M0S4YSH3LL0",
-      "stars": 2,
-      "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
     },
     {
       "id": "ps5-eternaldarkness",
@@ -987,7 +987,7 @@
       "group": "Recomp ports",
       "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
       "author": "SecondCoat",
-      "stars": 57,
+      "stars": 58,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
