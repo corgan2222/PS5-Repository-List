@@ -1,8 +1,25 @@
 {
   "name": "PS5 Payloads - PPSA38500",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-19T22:50:09Z",
+  "updated": "2026-12-22T03:05:04Z",
   "payloads": [
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "last_update": "2026-12-22",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.4.1",
+      "category": "PPSA38500",
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
+      "author": "HSgod",
+      "stars": 858,
+      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
+    },
     {
       "id": "ps5-fgng-ps5-fg-ng-1-0-0",
       "name": "ps5-fgng (ps5-fg-ng-1.0.0.elf)",
@@ -17,7 +34,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 895,
+      "stars": 902,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -34,7 +51,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 895,
+      "stars": 902,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -53,25 +70,8 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 672,
+      "stars": 673,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
-    },
-    {
-      "id": "vicetuner",
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "source": "https://github.com/HSgod/ViceTuner/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.4.0",
-      "category": "PPSA38500",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
-      "author": "HSgod",
-      "stars": 858,
-      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
       "id": "gta6-free-radio-fm",
