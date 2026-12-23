@@ -195,22 +195,6 @@
    "PPSA99576/payloads/ps5sd-fan.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989-debug.zip": {
-  "kind": "app",
-  "title_id": "PPSA47989",
-  "installed_size": 62012274,
-  "elfs": [
-   "PPSA47989/payloads/prospero_sunshine.elf"
-  ]
- },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.3/PPSA47989.zip": {
-  "kind": "app",
-  "title_id": "PPSA47989",
-  "installed_size": 62107082,
-  "elfs": [
-   "PPSA47989/payloads/prospero_sunshine.elf"
-  ]
- },
  "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip": {
   "kind": "app",
   "title_id": "PPSA90210",
@@ -674,10 +658,10 @@
    "PPSA99247/sandbox-elevator.elf"
   ]
  },
- "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip": {
+ "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip": {
   "kind": "app",
   "title_id": "PPSA99248",
-  "installed_size": 89265827,
+  "installed_size": 89581350,
   "elfs": [
    "PPSA99248/notify-relay.elf",
    "PPSA99248/sandbox-elevator.elf"
@@ -852,7 +836,7 @@
   "installed_size": 169986112,
   "elfs": []
  },
- "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v1.6.2/PS-Stream-v1.6.2-windows-x64.zip": null,
+ "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v2.0.0/PS-Stream-v2.0.0-windows-x64.zip": null,
  "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire-v0.3.0-beta.3-source.zip": null,
  "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip": {
   "kind": "app",
@@ -1374,15 +1358,15 @@
   ],
   "v": 2
  },
- "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip": {
+ "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip": {
   "kind": "app",
   "title_id": "PPSA99764",
-  "installed_size": 88401226,
+  "installed_size": 89011620,
   "elfs": [
    "PPSA99764/assets/forwarder/home-launcher.elf"
   ]
  },
- "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Source-Code-Porpoise-5.0.zip": null,
+ "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Source-Code-Porpoise-5.1.zip": null,
  "https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/PPSA99272-folder.zip": {
   "kind": "app",
   "title_id": "PPSA99272",
@@ -2132,16 +2116,16 @@
  "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.0/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 86749109,
+  "installed_size": 87766865,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 47631611,
+  "installed_size": 48206539,
   "elfs": []
  },
  "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/PPSA86920.zip": {
