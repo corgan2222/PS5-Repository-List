@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-23T19:48:22Z",
+  "updated": "2026-12-23T23:59:25Z",
   "payloads": [
     {
       "id": "garlic-worker-garlic-worker-ps4",
@@ -42,19 +42,19 @@
     {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.5.20.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.20/bazzite-bootc-loader-v3.5.20.elf",
+      "filename": "bazzite-bootc-loader-v3.5.21.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.20/bazzite-bootc-loader-v3.5.20.elf",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf",
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v3.5.20",
+      "version": "v3.5.21",
       "category": "Loaders",
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 702,
+      "stars": 703,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -115,23 +115,23 @@
       "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
       "author": "quer3q",
       "port": 8095,
-      "stars": 718,
+      "stars": 719,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
       "id": "ps5-usb-formatierer",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.85",
+      "version": "v2.6.86",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "3cc1acc4c3aabe864630ee4d7f599efae1d6f9e8246d4774807a2d0f29368fec",
+      "checksum": "627d40cbf0eff773978e191b3dcaedd1f61da1fde9a96047487131f12237fc7a",
       "author": "strongt1me",
       "port": 8090,
       "stars": 17,
@@ -156,7 +156,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1871,
+      "stars": 1876,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -184,8 +184,25 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1840,
+      "stars": 1846,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.2.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "last_update": "2026-12-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.4.2",
+      "category": "PPSA38500",
+      "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
+      "author": "HSgod",
+      "stars": 874,
+      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
       "id": "ftpsrv-ftpsrv-ps4",
@@ -243,7 +260,7 @@
       "checksum": "1b9074893cf3d2c08d8338946d2dd10f2f5f13f1711cdaa4d20aa53f2fbf304e",
       "author": "gasb07",
       "port": 8765,
-      "stars": 287,
+      "stars": 288,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -282,7 +299,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 482,
+      "stars": 484,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -301,25 +318,8 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 482,
+      "stars": 484,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
-    },
-    {
-      "id": "vicetuner",
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.1.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
-      "source": "https://github.com/HSgod/ViceTuner/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
-      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.4.1",
-      "category": "PPSA38500",
-      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
-      "author": "HSgod",
-      "stars": 873,
-      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
       "id": "bfpilot",
@@ -374,7 +374,7 @@
       "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 328,
+      "stars": 329,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -431,7 +431,7 @@
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 483,
+      "stars": 486,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -608,7 +608,7 @@
       "checksum": "b9264a51a2ed583a9446cdabb1d67d7a6e40f85cdfd369cc2017510d7cca6fbe",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 101,
+      "stars": 102,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -627,7 +627,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 779,
+      "stars": 780,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -706,7 +706,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1666,
+      "stars": 1672,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -725,7 +725,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 682,
+      "stars": 683,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -1091,7 +1091,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1407,
+      "stars": 1408,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1147,7 +1147,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1089,
+      "stars": 1093,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1307,7 +1307,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 40,
+      "stars": 41,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1344,7 +1344,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 273,
+      "stars": 274,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -1379,7 +1379,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1753,
+      "stars": 1754,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1397,7 +1397,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1753,
+      "stars": 1754,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1415,7 +1415,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1753,
+      "stars": 1754,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1623,7 +1623,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1517,
+      "stars": 1518,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1847,7 +1847,7 @@
       "group": "Emulators",
       "checksum": "f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
       "author": "darkxex",
-      "stars": 126,
+      "stars": 127,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1921,7 +1921,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 430,
+      "stars": 431,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -2133,7 +2133,7 @@
       "group": "Utilities",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
-      "stars": 31,
+      "stars": 32,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -2153,7 +2153,7 @@
       "group": "Utilities",
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
-      "stars": 31,
+      "stars": 32,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -3117,7 +3117,7 @@
       "group": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 432,
+      "stars": 433,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3839,7 +3839,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 227,
+      "stars": 228,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4260,7 +4260,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
-      "stars": 302,
+      "stars": 301,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {
@@ -4334,7 +4334,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 763,
+      "stars": 765,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4356,7 +4356,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 763,
+      "stars": 765,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4946,7 +4946,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 415,
+      "stars": 416,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"

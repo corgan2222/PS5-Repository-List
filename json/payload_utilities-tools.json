@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-23T19:48:22Z",
+  "updated": "2026-12-23T23:59:25Z",
   "payloads": [
     {
       "id": "ps5-cleanup",
@@ -28,16 +28,16 @@
       "id": "ps5-usb-formatierer",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.85",
+      "version": "v2.6.86",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "3cc1acc4c3aabe864630ee4d7f599efae1d6f9e8246d4774807a2d0f29368fec",
+      "checksum": "627d40cbf0eff773978e191b3dcaedd1f61da1fde9a96047487131f12237fc7a",
       "author": "strongt1me",
       "port": 8090,
       "stars": 17,
@@ -61,7 +61,7 @@
       "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 328,
+      "stars": 329,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -555,7 +555,7 @@
       "group": "Utilities",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "author": "owendswang",
-      "stars": 31,
+      "stars": 32,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -575,7 +575,7 @@
       "group": "Utilities",
       "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
       "author": "owendswang",
-      "stars": 31,
+      "stars": 32,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"

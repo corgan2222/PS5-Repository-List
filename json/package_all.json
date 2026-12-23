@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-23T19:48:22Z",
+  "updated": "2026-12-23T23:59:25Z",
   "packages": [
     {
       "id": "porpoise-dolphin-emulator-for-ps5",
@@ -102,17 +102,17 @@
       "kind": "app",
       "title_id": "PPSA86920",
       "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/PPSA86920.zip",
-      "size": 5717070,
-      "installed_size": 10569959,
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip",
+      "size": 5721130,
+      "installed_size": 10570007,
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.85",
+      "version": "v2.6.86",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "sha256": "e50171653488c8cc8a81b777b8167578da2ed9ab435a2ae1eadb27186408b8a6",
+      "sha256": "3b1a0f8c0c7645b39ee54733cad6e7c141060e944fae3f2c9d370b73c2b2939a",
       "author": "strongt1me",
       "port": 8090,
       "stars": 17,
@@ -138,7 +138,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1871,
+      "stars": 1876,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -476,7 +476,7 @@
       "group": "Free shops",
       "sha256": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
       "author": "darkxex",
-      "stars": 651,
+      "stars": 652,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -619,7 +619,7 @@
       "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 101,
+      "stars": 102,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -719,7 +719,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 1001,
+      "stars": 1003,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -1040,7 +1040,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 40,
+      "stars": 41,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1368,7 +1368,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1517,
+      "stars": 1518,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1506,7 +1506,7 @@
       "group": "Emulators",
       "sha256": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
       "author": "darkxex",
-      "stars": 126,
+      "stars": 127,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -3269,7 +3269,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 432,
+      "stars": 433,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {

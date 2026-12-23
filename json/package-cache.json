@@ -836,7 +836,7 @@
   "installed_size": 169986112,
   "elfs": []
  },
- "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v2.0.0/PS-Stream-v2.0.0-windows-x64.zip": null,
+ "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v2.1.0/PS-Stream-v2.1.0-windows-x64.zip": null,
  "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire-v0.3.0-beta.3-source.zip": null,
  "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip": {
   "kind": "app",
@@ -2113,7 +2113,7 @@
   "installed_size": 44450372,
   "elfs": []
  },
- "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.0/SwitchForge.zip": null,
+ "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.1/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
  "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86921.zip": {
@@ -2128,10 +2128,10 @@
   "installed_size": 48222955,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/PPSA86920.zip": {
+ "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip": {
   "kind": "app",
   "title_id": "PPSA86920",
-  "installed_size": 10569959,
+  "installed_size": 10570007,
   "elfs": []
  },
  "https://github.com/sweenyxsky-oss/ps5-library-browser/releases/download/v0.5.1/ps5-library-browser_v0.5.1.zip": null,
