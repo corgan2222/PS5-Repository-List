@@ -202,7 +202,7 @@
       "checksum": "a0b08e71d3cd019303319a06fb335126ab0968179edf47e80fc75c5051527e76",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -854,7 +854,7 @@
       "group": "Controllers",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
-      "stars": 25,
+      "stars": 26,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
@@ -947,7 +947,7 @@
       "checksum": "823d0f602b010dd137104f8ccfb08334688b48a8299782c8346dc1ce00620786",
       "author": "Marice",
       "port": 9150,
-      "stars": 5,
+      "stars": 6,
       "fw_min": 900,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
@@ -967,7 +967,7 @@
       "checksum": "db96cdfcc382fb9d2e1cefa4e725c2739d7c780b82666edd15603fe8bbe3809e",
       "author": "Marice",
       "port": 9150,
-      "stars": 5,
+      "stars": 6,
       "fw_min": 900,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
@@ -1339,7 +1339,7 @@
       "group": "Audio",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
     },
     {

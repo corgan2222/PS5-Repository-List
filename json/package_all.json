@@ -1,8 +1,56 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-22T23:42:28Z",
+  "updated": "2026-12-23T05:05:44Z",
   "packages": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-13.1.56.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-FAKE99261-13.1.56.zip",
+      "size": 19923221,
+      "installed_size": 52054574,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v13.1.56",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "ec46461b096470e6cb98e37b40eadb0de94abb46fbcb703561958ffad4d92f4b",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1858,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "wings-app",
+      "name": "wings-app",
+      "kind": "app",
+      "title_id": "PPSA99178",
+      "filename": "PPSA99178-Alternative.zip",
+      "url": "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.4/PPSA99178-Alternative.zip",
+      "size": 19830650,
+      "installed_size": 60167044,
+      "elfs": [
+        "PPSA99178/assets/backend/wings-backend.elf",
+        "PPSA99178/assets/helper/wings-helper.elf"
+      ],
+      "source": "https://github.com/LaRazaDelSol/wings-app/releases",
+      "description": "A PS5 Frontend Solution for a Seamless & Frustration Free On-Device Experiences",
+      "last_update": "2026-12-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.1.4",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "e2cdec6b199e2afd703ffcbc505d3d2b942b2567e851a4684ce653550fda0a52",
+      "author": "LaRazaDelSol",
+      "stars": 11,
+      "icon_key": "52e20ac242d04b3131b2c2b7116ed78e9c78cd731a0f075f23aaf89a2386cfd9"
+    },
     {
       "id": "mediathek-ps5",
       "name": "mediathek-ps5",
@@ -125,29 +173,6 @@
       "author": "leolobato",
       "stars": 1166,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.55.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/PS5Upload-Play-FAKE99261-13.1.55.zip",
-      "size": 19923057,
-      "installed_size": 52054264,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.55",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "517f67b9c2fe2a8cf00f68a12c644decb5c5c28acc5427b86e66111aa3d18bb0",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1854,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "psswanstation",
@@ -336,7 +361,7 @@
       "group": "Free shops",
       "sha256": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
       "author": "darkxex",
-      "stars": 644,
+      "stars": 645,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -520,7 +545,7 @@
       "sha256": "c6e512fed9ae8a00dc89bef0e922d456f0f2b48a376720676890d155a12dd64b",
       "author": "cobanov",
       "port": 8081,
-      "stars": 939,
+      "stars": 942,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -671,7 +696,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 997,
+      "stars": 999,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -743,7 +768,7 @@
       "sha256": "e8080148536346ecd6ec3d015fae77efc183a29b92becf5e4de76fcf05fffadd",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -1017,7 +1042,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 39,
+      "stars": 40,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1042,7 +1067,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 171,
+      "stars": 172,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1066,7 +1091,7 @@
       "group": "Emulators",
       "sha256": "e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
       "author": "elripalda",
-      "stars": 269,
+      "stars": 268,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -1369,7 +1394,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1514,
+      "stars": 1515,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2673,7 +2698,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 79,
+      "stars": 78,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -3270,7 +3295,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 431,
+      "stars": 432,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3883,30 +3908,6 @@
       "author": "Marice",
       "stars": 0,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
-    },
-    {
-      "id": "wings-app",
-      "name": "wings-app",
-      "kind": "app",
-      "title_id": "PPSA99178",
-      "filename": "PPSA99178-Alternative.zip",
-      "url": "https://github.com/LaRazaDelSol/wings-app/releases/download/v0.1.3/PPSA99178-Alternative.zip",
-      "size": 15572092,
-      "installed_size": 49701099,
-      "elfs": [
-        "PPSA99178/assets/helper/wings-helper.elf"
-      ],
-      "source": "https://github.com/LaRazaDelSol/wings-app/releases",
-      "description": "A PS5 Frontend Solution for a Seamless & Frustration Free On-Device Experiences",
-      "last_update": "2026-10-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.1.3",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "d07ecb971be9c96d2126b8eb80cee2144f21ce01575ec9e657d73a0167b6cd1c",
-      "author": "LaRazaDelSol",
-      "stars": 11,
-      "icon_key": "52e20ac242d04b3131b2c2b7116ed78e9c78cd731a0f075f23aaf89a2386cfd9"
     },
     {
       "id": "5s2cd",
@@ -4918,7 +4919,7 @@
       "group": "kstuff",
       "sha256": "ec6b227b233810e2e9cea2895820b74b5185732d2c2153f3508a03bc68a7f14d",
       "author": "EchoStretch",
-      "stars": 57,
+      "stars": 58,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     },
     {
