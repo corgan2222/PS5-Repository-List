@@ -78,7 +78,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 272,
+      "stars": 273,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -402,7 +402,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 36,
+      "stars": 37,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -422,7 +422,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 36,
+      "stars": 37,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {

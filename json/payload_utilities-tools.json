@@ -1,8 +1,50 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-21T21:29:47Z",
+  "updated": "2026-12-23T19:48:22Z",
   "payloads": [
+    {
+      "id": "ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "filename": "ps5cleanup_v1.9.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.9",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 205,
+      "fw_min": 403,
+      "fw_max": 1360,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "filename": "usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.85",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "3cc1acc4c3aabe864630ee4d7f599efae1d6f9e8246d4774807a2d0f29368fec",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
@@ -19,7 +61,7 @@
       "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 327,
+      "stars": 328,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -126,27 +168,6 @@
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf",
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.84",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "8b5f1e228afd8708523613d030acf8bd5fc6874a3aaa9e3140f64936e1b61423",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
       "id": "ps5-theme-ps5-theme",
       "name": "ps5-theme (ps5-theme.elf)",
       "filename": "ps5-theme.elf",
@@ -162,7 +183,7 @@
       "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 51,
+      "stars": 52,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -182,7 +203,7 @@
       "checksum": "0906ffa677cc9a0e634b9d79d7dd517e46c3a56a56e06b5bbc8f4b0f48fc5689",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 51,
+      "stars": 52,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -204,27 +225,6 @@
       "port": 9797,
       "stars": 24,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
-    },
-    {
-      "id": "ps5-cleanup",
-      "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.8.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-13",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.8",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 205,
-      "fw_min": 403,
-      "fw_max": 1360,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "ps5-control-hub-ps5-control-hub-diag-v026",
@@ -1267,7 +1267,7 @@
       "group": "Utilities",
       "checksum": "c85a14c7305ab696fccc4e09ce8e8aca92d3f213bc8bebf9eadee16a70f37319",
       "author": "c0w-ar",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1285,7 +1285,7 @@
       "group": "Utilities",
       "checksum": "9edce448b42906d6943650f6d223a714f1af3220e20a1b0aac28e2832b82db90",
       "author": "c0w-ar",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1303,7 +1303,7 @@
       "group": "Utilities",
       "checksum": "3980798f45e03332cbf4db01964c183b459f7c836b65757b7a30eec1b642c1ea",
       "author": "c0w-ar",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -1321,7 +1321,7 @@
       "group": "Utilities",
       "checksum": "92047accc186e47af0c9d685d86ec3ec080c37a2cfccddf5e43c20ebd8c1e0bf",
       "author": "c0w-ar",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {

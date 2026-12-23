@@ -1320,9 +1320,9 @@
   "installed_size": 129514197,
   "elfs": []
  },
- "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip": {
+ "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/ShadowMountPlus_1.17beta13b.zip": {
   "kind": "payloads",
-  "installed_size": 4561551,
+  "installed_size": 4562287,
   "elfs": [
    "shadowmountplus.elf"
   ],
@@ -1852,14 +1852,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-13.1.56-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-13.1.56-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-13.1.56-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-13.1.56-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-FAKE99261-13.1.56.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-Play-FAKE99261-13.1.57.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 52054574,
+  "installed_size": 52054606,
   "elfs": []
  },
  "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.zip": {
@@ -2116,19 +2116,19 @@
  "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.0/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 87766865,
+  "installed_size": 87783281,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 48206539,
+  "installed_size": 48222955,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/PPSA86920.zip": {
+ "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/PPSA86920.zip": {
   "kind": "app",
   "title_id": "PPSA86920",
   "installed_size": 10569959,
@@ -2199,18 +2199,18 @@
    "PPSA98515/self-updater.elf"
   ]
  },
- "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5-Cleanup-1.8.zip": {
+ "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5-Cleanup-1.9.zip": {
   "kind": "payloads",
-  "installed_size": 25129940,
+  "installed_size": 25222284,
   "elfs": [
-   "PS5-Cleanup-1.8/ps5cleanup_v1.8.elf"
+   "PS5-Cleanup-1.9/ps5cleanup_v1.9.elf"
   ],
   "v": 2
  },
- "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip": {
+ "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip": {
   "kind": "app",
   "title_id": "PSCL00001",
-  "installed_size": 51658339,
+  "installed_size": 49396110,
   "elfs": [
    "PSCL00001/ps5cleanup.elf"
   ]

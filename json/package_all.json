@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-23T13:15:33Z",
+  "updated": "2026-12-23T19:48:22Z",
   "packages": [
     {
       "id": "porpoise-dolphin-emulator-for-ps5",
@@ -28,22 +28,47 @@
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
+      "id": "ps5-cleanup-ps5cleanup-app-1-9",
+      "name": "PS5-Cleanup",
+      "kind": "app",
+      "title_id": "PSCL00001",
+      "filename": "PS5Cleanup_App_1.9.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip",
+      "size": 22287362,
+      "installed_size": 49396110,
+      "elfs": [
+        "PSCL00001/ps5cleanup.elf"
+      ],
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-23",
+      "added": "2026-12-23T19:48:22Z",
+      "version": "v1.9",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 205,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
       "id": "ps5-cooling-system-center-pro-fake86921",
       "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
       "kind": "app",
       "title_id": "FAKE86921",
       "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86921.zip",
-      "size": 87783167,
-      "installed_size": 87766865,
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86921.zip",
+      "size": 87799583,
+      "installed_size": 87783281,
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.16.0",
+      "version": "v2.17.0",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "sha256": "435466c214df676b840fb4057a349d8593290832d52ac05a50587b9a65534581",
+      "sha256": "ce4d540574c13590ff4d3ad29dabdb6bcd2ace191c0f8478c76c3daa04e4e15b",
       "author": "strongt1me",
       "port": 8086,
       "stars": 26,
@@ -55,20 +80,42 @@
       "kind": "app",
       "title_id": "FAKE86922",
       "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/FAKE86922.zip",
-      "size": 48207583,
-      "installed_size": 48206539,
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86922.zip",
+      "size": 48223999,
+      "installed_size": 48222955,
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.16.0",
+      "version": "v2.17.0",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "sha256": "04121c065cdb742ce1f79cefeac769b47073fcaf59f1f99b33eac5d1bf10ae93",
+      "sha256": "871f7c19f9a5f6a3f9a9a4c14d9a5a9dc271c4dbbba39d83396e5cbb24293110",
       "author": "strongt1me",
       "port": 8086,
       "stars": 26,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "kind": "app",
+      "title_id": "PPSA86920",
+      "filename": "PPSA86920.zip",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/PPSA86920.zip",
+      "size": 5717070,
+      "installed_size": 10569959,
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-23",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.85",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "e50171653488c8cc8a81b777b8167578da2ed9ab435a2ae1eadb27186408b8a6",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -76,22 +123,22 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-13.1.56.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/PS5Upload-Play-FAKE99261-13.1.56.zip",
-      "size": 19923221,
-      "installed_size": 52054574,
+      "filename": "PS5Upload-Play-FAKE99261-13.1.57.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-Play-FAKE99261-13.1.57.zip",
+      "size": 19923264,
+      "installed_size": 52054606,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-23",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v13.1.56",
+      "version": "v13.1.57",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "ec46461b096470e6cb98e37b40eadb0de94abb46fbcb703561958ffad4d92f4b",
+      "sha256": "d3f748443c3b5c92970fb58e713b0ff5801160666e90400cdddd9bdfc2c3b552",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1861,
+      "stars": 1871,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -116,7 +163,7 @@
       "group": "Emulators",
       "sha256": "1f7fa07ca78808962f6c92f7d419f2c9bb85f5d96dd99785b26c0f3821706305",
       "author": "Press5elect",
-      "stars": 41,
+      "stars": 42,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -264,7 +311,7 @@
       "group": "Emulators",
       "sha256": "82606cc5a2b5a46f3aa8e0cd419050f73d933e0f10674b4bd865dcc0fbdb6053",
       "author": "leolobato",
-      "stars": 1168,
+      "stars": 1170,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -429,7 +476,7 @@
       "group": "Free shops",
       "sha256": "a7e5818ef1ef85cc540d8550c8091bb1a89038cccaa24c85b02ba739f9f1500c",
       "author": "darkxex",
-      "stars": 648,
+      "stars": 651,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -500,28 +547,6 @@
       "author": "griches",
       "stars": 9,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
-    },
-    {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "kind": "app",
-      "title_id": "PPSA86920",
-      "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.84/PPSA86920.zip",
-      "size": 5718160,
-      "installed_size": 10569959,
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-18",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.84",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "a703d99d117949f64b19e94c2aa5c9ae259a49c4927f0ae6c5f9f0aec83305c7",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5droid",
@@ -640,7 +665,7 @@
       "sha256": "a0434d4f46ee270d9669e1ee75150cd62f509c22b7662778e96e103ec8414d22",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 51,
+      "stars": 52,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -770,31 +795,6 @@
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
-      "id": "ps5-cleanup-ps5cleanup-app-1-8",
-      "name": "PS5-Cleanup",
-      "kind": "app",
-      "title_id": "PSCL00001",
-      "filename": "PS5Cleanup_App_1.8.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/PS5Cleanup_App_1.8.zip",
-      "size": 23782598,
-      "installed_size": 51658339,
-      "elfs": [
-        "PSCL00001/ps5cleanup.elf"
-      ],
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-13",
-      "added": "2026-12-14T04:09:56Z",
-      "version": "v1.8",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "e90670918c22984f862e5da96fc77991fef1c51f060514fe24c71fcadf85f6d1",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 205,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
       "id": "dcord",
       "name": "dcord",
       "kind": "app",
@@ -846,7 +846,7 @@
       "author": "Herbrax",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 22,
+      "stars": 23,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
@@ -960,7 +960,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 150,
+      "stars": 151,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1368,7 +1368,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1515,
+      "stars": 1517,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2738,7 +2738,7 @@
       "group": "Emulators",
       "sha256": "b17c5daf19e5053edfbc1ce2588db403ae553592cced39ca92a337bfe1f8eb41",
       "author": "mpereiraesaa",
-      "stars": 271,
+      "stars": 272,
       "icon_key": "65b8968c673d871e5f1b02871cf43c4f4269ab07fbbd797e439d39d503abe14c"
     },
     {
@@ -4108,7 +4108,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 840,
+      "stars": 842,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
