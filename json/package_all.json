@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-24T19:49:41Z",
+  "updated": "2026-12-24T23:57:29Z",
   "packages": [
     {
       "id": "orion-media-center",
@@ -81,8 +81,34 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 657,
+      "stars": 658,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
+    },
+    {
+      "id": "prosperosunshine-ppsa47989",
+      "name": "ProsperoSunshine",
+      "kind": "app",
+      "title_id": "PPSA47989",
+      "filename": "PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989.zip",
+      "size": 25933367,
+      "installed_size": 62153378,
+      "elfs": [
+        "PPSA47989/payloads/prospero_sunshine.elf"
+      ],
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.0-rc.4",
+      "category": "Networking & Servers",
+      "group": "Cloud gaming",
+      "sha256": "3f6815f587c2318d887ff82b553e4ddcfa782f7c929c6f8c58ccd6fa63857c68",
+      "author": "Darkatek7",
+      "port": 47990,
+      "port_protocol": "https",
+      "stars": 133,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
       "id": "ps5-cooling-system-center-pro-fake86921",
@@ -199,7 +225,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1903,
+      "stars": 1906,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -244,7 +270,7 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 127,
+      "stars": 128,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -267,7 +293,7 @@
       "category": "Games",
       "sha256": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
       "author": "elripalda",
-      "stars": 271,
+      "stars": 272,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -487,7 +513,7 @@
       "group": "Emulators",
       "sha256": "82606cc5a2b5a46f3aa8e0cd419050f73d933e0f10674b4bd865dcc0fbdb6053",
       "author": "leolobato",
-      "stars": 1175,
+      "stars": 1177,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -788,7 +814,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 1011,
+      "stars": 1014,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -938,7 +964,7 @@
       "sha256": "6d0a16219ed98f29f3fadef63ef19b0265ca60ccb3b8ac1483c255dcbc3a48e3",
       "author": "Darkatek7",
       "port": 7860,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -959,7 +985,7 @@
       "group": "Video players",
       "sha256": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "author": "02dnot",
-      "stars": 67,
+      "stars": 68,
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
@@ -1412,7 +1438,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1519,
+      "stars": 1521,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {

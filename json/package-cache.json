@@ -195,6 +195,22 @@
    "PPSA99576/payloads/ps5sd-fan.elf"
   ]
  },
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989-debug.zip": {
+  "kind": "app",
+  "title_id": "PPSA47989",
+  "installed_size": 62042018,
+  "elfs": [
+   "PPSA47989/payloads/prospero_sunshine.elf"
+  ]
+ },
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.4/PPSA47989.zip": {
+  "kind": "app",
+  "title_id": "PPSA47989",
+  "installed_size": 62153378,
+  "elfs": [
+   "PPSA47989/payloads/prospero_sunshine.elf"
+  ]
+ },
  "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip": {
   "kind": "app",
   "title_id": "PPSA90210",
