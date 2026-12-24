@@ -1172,10 +1172,10 @@
   "installed_size": 63042918,
   "elfs": []
  },
- "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip": {
+ "https://github.com/cobanov/PS5LM/releases/download/v0.13.0/ps5lm-app-v0.13.0.zip": {
   "kind": "app",
   "title_id": "PPSA99575",
-  "installed_size": 136575523,
+  "installed_size": 136612435,
   "elfs": [
    "PPSA99575/payloads/ps5-exporter.elf",
    "PPSA99575/payloads/ps5lm-ftpsrv.elf"
@@ -1358,7 +1358,7 @@
   ],
   "v": 2
  },
- "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip": {
+ "https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip": {
   "kind": "app",
   "title_id": "PPSA99764",
   "installed_size": 89011620,
@@ -1366,7 +1366,7 @@
    "PPSA99764/assets/forwarder/home-launcher.elf"
   ]
  },
- "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Source-Code-Porpoise-5.1.zip": null,
+ "https://github.com/elripalda/Porpoise/releases/download/v5.1/Source-Code-Porpoise-5.1.zip": null,
  "https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/PPSA99272-folder.zip": {
   "kind": "app",
   "title_id": "PPSA99272",
@@ -1602,10 +1602,10 @@
    "PPSA99403/store-worker.elf"
   ]
  },
- "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/PPSA97979.zip": {
+ "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/PPSA97979.zip": {
   "kind": "app",
   "title_id": "PPSA97979",
-  "installed_size": 3557091,
+  "installed_size": 4310787,
   "elfs": [
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
@@ -1852,11 +1852,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-13.1.57-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/PS5Upload-Play-FAKE99261-13.1.57.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-14.0.0-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-14.0.0-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-14.0.0-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-14.0.0-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-Play-FAKE99261-14.0.0.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054606,
@@ -2113,7 +2113,6 @@
   "installed_size": 44583092,
   "elfs": []
  },
- "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.1/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
  "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/FAKE86921.zip": {
