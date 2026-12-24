@@ -1,8 +1,111 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-24T13:25:41Z",
+  "updated": "2026-12-24T19:49:41Z",
   "payloads": [
+    {
+      "id": "ftpsrv-ftpsrv-ps4",
+      "name": "ftpsrv (ftpsrv-ps4.elf)",
+      "filename": "ftpsrv-ps4.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.2-ng/ftpsrv-ps4.elf",
+      "source": "https://github.com/drakmor/ftpsrv/releases",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.2-ng/ftpsrv-ps4.elf",
+      "description": "A simple FTP server for jailbroken PS4s and PS5s",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.16.2-ng",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "85ba0704b54fc4b59dd1ed838b8a31891afac5bbeaf3c12a10681889dcc5aabe",
+      "author": "drakmor",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 194,
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "ftpsrv-ftpsrv-ps5",
+      "name": "ftpsrv (ftpsrv-ps5.elf)",
+      "filename": "ftpsrv-ps5.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.2-ng/ftpsrv-ps5.elf",
+      "source": "https://github.com/drakmor/ftpsrv/releases",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.2-ng/ftpsrv-ps5.elf",
+      "description": "A simple FTP server for jailbroken PS4s and PS5s",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.16.2-ng",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "284783dbf014235c44904ed83a2900398576191ce49dc2ccdc258d802a35a673",
+      "author": "drakmor",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 194,
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "hearbridge-ps5",
+      "name": "HearBridge-PS5",
+      "filename": "HearBridge-1.5.2.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.2",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
+      "author": "X-F1REBALL-X",
+      "port": 6767,
+      "stars": 331,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "nanodns-nanodns",
+      "name": "nanoDNS (nanodns.elf)",
+      "filename": "nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "description": "Playstation 4/5 DNS proxy server",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "0.4a",
+      "category": "Networking & Servers",
+      "group": "DNS",
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "author": "drakmor",
+      "port": 53,
+      "port_protocol": "dns",
+      "stars": 772,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "nanodns-nanodns-ps4",
+      "name": "nanoDNS (nanodns-ps4.elf)",
+      "filename": "nanodns-ps4.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns-ps4.elf",
+      "source": "https://github.com/drakmor/nanoDNS/releases",
+      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns-ps4.elf",
+      "description": "Playstation 4/5 DNS proxy server",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "0.4a",
+      "category": "Networking & Servers",
+      "group": "DNS",
+      "checksum": "fc53eeb9365470c3f54e76401b9d09d4c70e47453753f96ea820213246d7534f",
+      "author": "drakmor",
+      "port": 53,
+      "port_protocol": "dns",
+      "stars": 772,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
     {
       "id": "ps5-cachyos",
       "name": "PS5-CachyOS",
@@ -23,20 +126,20 @@
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-24",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.1",
+      "version": "v2.17.3",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
+      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 26,
+      "stars": 28,
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
@@ -83,21 +186,21 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+      "filename": "ps5upload-14.0.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-24",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.0",
+      "version": "v14.0.2",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
+      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1895,
+      "stars": 1903,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -126,6 +229,40 @@
       "author": "darkxex",
       "stars": 127,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
+    },
+    {
+      "id": "wk-store-wk-store-restore-v1-2-6",
+      "name": "wk-store (WK_Store_Restore_V1.2.6.elf)",
+      "filename": "WK_Store_Restore_V1.2.6.elf",
+      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.6/WK_Store_Restore_V1.2.6.elf",
+      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.6/WK_Store_Restore_V1.2.6.elf",
+      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
+      "last_update": "2026-12-24",
+      "added": "2026-12-24T19:49:41Z",
+      "version": "v1.2.6",
+      "category": "Loaders",
+      "checksum": "5e580b2427b2881866f778a8d6e2876267c9a64c12a42c57546c776b01d51c75",
+      "author": "X-F1REBALL-X",
+      "stars": 51,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "wk-store-wk-store-v1-2-6",
+      "name": "wk-store (WK_Store_V1.2.6.elf)",
+      "filename": "WK_Store_V1.2.6.elf",
+      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.6/WK_Store_V1.2.6.elf",
+      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.6/WK_Store_V1.2.6.elf",
+      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
+      "last_update": "2026-12-24",
+      "added": "2026-12-24T19:49:41Z",
+      "version": "v1.2.6",
+      "category": "Loaders",
+      "checksum": "de74b744641abb0b9ced48f23e8cdac92a60ba60eac6dcfec960d71f4ce2e94c",
+      "author": "X-F1REBALL-X",
+      "stars": 51,
+      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
       "id": "garlic-worker-garlic-worker-ps4",
@@ -178,7 +315,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 707,
+      "stars": 708,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -197,7 +334,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 206,
+      "stars": 207,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -258,7 +395,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1854,
+      "stars": 1860,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -275,48 +412,8 @@
       "category": "PPSA38500",
       "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
       "author": "HSgod",
-      "stars": 897,
+      "stars": 900,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
-    },
-    {
-      "id": "ftpsrv-ftpsrv-ps4",
-      "name": "ftpsrv (ftpsrv-ps4.elf)",
-      "filename": "ftpsrv-ps4.elf",
-      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps4.elf",
-      "source": "https://github.com/drakmor/ftpsrv/releases",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps4.elf",
-      "description": "A simple FTP server for jailbroken PS4s and PS5s",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.16.1-ng",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "9dd1a6340251fe49e2a47318a754041a6ebc0d395431204848983e5060865df6",
-      "author": "drakmor",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 195,
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "ftpsrv-ftpsrv-ps5",
-      "name": "ftpsrv (ftpsrv-ps5.elf)",
-      "filename": "ftpsrv-ps5.elf",
-      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
-      "source": "https://github.com/drakmor/ftpsrv/releases",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
-      "description": "A simple FTP server for jailbroken PS4s and PS5s",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.16.1-ng",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "b5ce92eeb1f58964fcaae0e032e22c59040c6e12841effacd69d74590793df88",
-      "author": "drakmor",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 195,
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "neoenabler",
@@ -354,7 +451,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1173,
+      "stars": 1175,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -373,7 +470,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 490,
+      "stars": 491,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -392,7 +489,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 490,
+      "stars": 491,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -433,25 +530,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "hearbridge-ps5",
-      "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.5.1.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
-      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
-      "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "last_update": "2026-12-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.5.1",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
-      "author": "X-F1REBALL-X",
-      "port": 6767,
-      "stars": 329,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
       "id": "mediaplayerclassicps5",
       "name": "MediaPlayerClassicPS5",
       "filename": "MediaPlayerClassicPS5-v1.7.2.elf",
@@ -485,7 +563,7 @@
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 497,
+      "stars": 499,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -590,7 +668,7 @@
       "group": "HEN loaders",
       "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
       "author": "xS3Cx",
-      "stars": 29,
+      "stars": 30,
       "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
@@ -609,7 +687,7 @@
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "author": "earthonion",
       "port": 8082,
-      "stars": 350,
+      "stars": 351,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -626,7 +704,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 949,
+      "stars": 950,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -643,7 +721,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 949,
+      "stars": 950,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -760,7 +838,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1687,
+      "stars": 1698,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -940,7 +1018,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 7,
+      "stars": 8,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -1032,7 +1110,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2121,
+      "stars": 2127,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -1126,7 +1204,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1411,
+      "stars": 1412,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1182,7 +1260,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1098,
+      "stars": 1100,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1204,40 +1282,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "wk-store-wk-store-restore-v1-2-5",
-      "name": "wk-store (WK_Store_Restore_V1.2.5.elf)",
-      "filename": "WK_Store_Restore_V1.2.5.elf",
-      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_Restore_V1.2.5.elf",
-      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_Restore_V1.2.5.elf",
-      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
-      "last_update": "2026-12-05",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2.5",
-      "category": "Loaders",
-      "checksum": "bddbcf2c06581e447372890950e31d1405ad2bb2bd0ff9ae3f1aefc162887833",
-      "author": "X-F1REBALL-X",
-      "stars": 51,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "wk-store-wk-store-v1-2-5",
-      "name": "wk-store (WK_Store_V1.2.5.elf)",
-      "filename": "WK_Store_V1.2.5.elf",
-      "url": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_V1.2.5.elf",
-      "source": "https://github.com/X-F1REBALL-X/wk-store/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/wk-store/releases/download/v1.2.5/WK_Store_V1.2.5.elf",
-      "description": "PS5 jailbreak installed on the Store tile. Runs Relapse from the home screen, then opens Elf Launcher.",
-      "last_update": "2026-12-05",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2.5",
-      "category": "Loaders",
-      "checksum": "03f22f5cdd24be0a4c915e46303d7fae6f732b7c57d130f09e8eaa7e94c561bd",
-      "author": "X-F1REBALL-X",
-      "stars": 51,
-      "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
       "id": "rommps-romm-sync",
       "name": "RommPS (romm-sync.elf)",
       "filename": "romm-sync.elf",
@@ -1252,7 +1296,7 @@
       "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
       "author": "s0liton",
       "port": 8780,
-      "stars": 151,
+      "stars": 152,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1270,7 +1314,7 @@
       "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
       "author": "s0liton",
       "port": 8780,
-      "stars": 151,
+      "stars": 152,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1414,7 +1458,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1757,
+      "stars": 1759,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1432,7 +1476,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1757,
+      "stars": 1759,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1450,7 +1494,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1757,
+      "stars": 1759,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1793,7 +1837,7 @@
       "author": "ps5-payload-dev",
       "port": 9021,
       "port_protocol": "tcp",
-      "stars": 226,
+      "stars": 227,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -1938,7 +1982,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 434,
+      "stars": 435,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -2857,7 +2901,7 @@
       "checksum": "8cebe80fa2510b581df5fa2602ce42bacdccc61cae82a21b3e699954248352a7",
       "author": "XXD3V3L0P3RXX",
       "port": 5918,
-      "stars": 27,
+      "stars": 28,
       "icon_key": "0e439d8eece306a264998796d089c8eb76fdc06b4392197231e82206c8f6562c"
     },
     {
@@ -3134,7 +3178,7 @@
       "group": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 433,
+      "stars": 434,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3650,7 +3694,7 @@
       "group": "Controllers",
       "checksum": "99f14fd628d0be27e981cc45781ef067c6ae8e640706e4c2cc273edf87de01fb",
       "author": "felipemelchior",
-      "stars": 7,
+      "stars": 8,
       "icon_key": "b31cc25b2ec0e253dfef6b834716c75e8970aa2dd46bee3082677ef86ff2e2c0"
     },
     {
@@ -4038,7 +4082,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1072,
+      "stars": 1073,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4333,50 +4377,6 @@
       "author": "owendswang",
       "stars": 20,
       "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
-    },
-    {
-      "id": "nanodns-nanodns",
-      "name": "nanoDNS (nanodns.elf)",
-      "filename": "nanodns.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "source": "https://github.com/drakmor/nanoDNS/releases",
-      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "description": "Playstation 4/5 DNS proxy server",
-      "last_update": "2026-08-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "0.4",
-      "category": "Networking & Servers",
-      "group": "DNS",
-      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
-      "author": "drakmor",
-      "port": 53,
-      "port_protocol": "dns",
-      "stars": 769,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "nanodns-nanodns-ps4",
-      "name": "nanoDNS (nanodns-ps4.elf)",
-      "filename": "nanodns-ps4.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns-ps4.elf",
-      "source": "https://github.com/drakmor/nanoDNS/releases",
-      "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns-ps4.elf",
-      "description": "Playstation 4/5 DNS proxy server",
-      "last_update": "2026-08-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "0.4",
-      "category": "Networking & Servers",
-      "group": "DNS",
-      "checksum": "3843adb55e6a29fc20eb36f3d89d47341d8f0daf0f5f3a28202307036ede7180",
-      "author": "drakmor",
-      "port": 53,
-      "port_protocol": "dns",
-      "stars": 769,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
       "id": "gdbsrv-gdbsrv-ps4",

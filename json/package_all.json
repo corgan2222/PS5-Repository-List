@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-24T13:25:41Z",
+  "updated": "2026-12-24T19:49:41Z",
   "packages": [
     {
       "id": "orion-media-center",
@@ -81,7 +81,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 655,
+      "stars": 657,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -90,20 +90,20 @@
       "kind": "app",
       "title_id": "FAKE86921",
       "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86921.zip",
       "size": 87817477,
       "installed_size": 87801175,
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-24",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.1",
+      "version": "v2.17.3",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "sha256": "ae4a43655d7723c908f280a0af1f636675f6d0f78448c11013cf18a99f832141",
+      "sha256": "37c28eb08d644dbfa85ce6ff6e1ff06ec0e3442825dca3386623a4c1c8806dc5",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 26,
+      "stars": 28,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -112,20 +112,20 @@
       "kind": "app",
       "title_id": "FAKE86922",
       "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86922.zip",
       "size": 48240415,
       "installed_size": 48239371,
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
       "last_update": "2026-12-24",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.1",
+      "version": "v2.17.3",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "sha256": "cd4b6a24045aa813ba7e4fb60ea5ff172d4f8cc1f7400f2cccc47cae2b50b387",
+      "sha256": "57cc02b7dc7019b6998fc87a844df4633885de6e995c0cb515b139349187f0c8",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 26,
+      "stars": 28,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -176,7 +176,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 944,
+      "stars": 945,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -184,22 +184,22 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.0.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/PS5Upload-Play-FAKE99261-14.0.0.zip",
-      "size": 19923269,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.2.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-FAKE99261-14.0.2.zip",
+      "size": 19923273,
       "installed_size": 52054606,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-24",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.0",
+      "version": "v14.0.2",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "a590e2b5dbae6046daaa3fec31f52b2a89bb89d9c3c82c3faeb4b593c3f70523",
+      "sha256": "729bca9453a3f29606ced630675b57afcd6c7980151a9cea1941c2f5e653c03b",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1895,
+      "stars": 1903,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -267,7 +267,7 @@
       "category": "Games",
       "sha256": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
       "author": "elripalda",
-      "stars": 270,
+      "stars": 271,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -292,7 +292,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 206,
+      "stars": 207,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -461,7 +461,7 @@
       "group": "Emulators",
       "sha256": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
       "author": "bornaradusin",
-      "stars": 255,
+      "stars": 256,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -487,7 +487,7 @@
       "group": "Emulators",
       "sha256": "82606cc5a2b5a46f3aa8e0cd419050f73d933e0f10674b4bd865dcc0fbdb6053",
       "author": "leolobato",
-      "stars": 1173,
+      "stars": 1175,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -788,7 +788,7 @@
       "group": "Free shops",
       "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
       "author": "D3ATHLY",
-      "stars": 1010,
+      "stars": 1011,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -1004,7 +1004,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 151,
+      "stars": 152,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1463,7 +1463,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 481,
+      "stars": 482,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1574,7 +1574,7 @@
       "group": "Emulators",
       "sha256": "0e0da671d1d9d41b8e9c2a51ed72ddd9262bac113abaa8eab2585569550e1563",
       "author": "ZiZc3",
-      "stars": 225,
+      "stars": 226,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2852,7 +2852,7 @@
       "group": "Utilities",
       "sha256": "efab591241e986df3e7d0221cc8036c888b1fbfe8dbc9780bd60b9667d45aaa3",
       "author": "kauansilvalopes",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "827c155c5a3c18e7fb9bbd8a2c6b5dc1232dc053f323be775dcb2360807d70d0"
     },
     {
@@ -3268,7 +3268,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 433,
+      "stars": 434,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -4107,7 +4107,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 843,
+      "stars": 844,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4282,7 +4282,7 @@
       "group": "Controllers",
       "sha256": "06fa838c0747ea25075876e28df9c684d17988938b82707c9592f1d2c217c86c",
       "author": "felipemelchior",
-      "stars": 7,
+      "stars": 8,
       "icon_key": "b31cc25b2ec0e253dfef6b834716c75e8970aa2dd46bee3082677ef86ff2e2c0"
     },
     {
