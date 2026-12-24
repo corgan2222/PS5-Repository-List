@@ -1,8 +1,84 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-23T23:59:25Z",
+  "updated": "2026-12-24T05:52:14Z",
   "payloads": [
+    {
+      "id": "ps5-cachyos",
+      "name": "PS5-CachyOS",
+      "filename": "m2loader.elf",
+      "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/m2linux-starter-pc8fe5/m2loader.elf",
+      "source": "https://github.com/abrocoma/PS5-CachyOS/releases",
+      "source_direct": "https://github.com/abrocoma/PS5-CachyOS/releases/download/m2linux-starter-pc8fe5/m2loader.elf",
+      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "m2linux-starter-pc8fe5",
+      "category": "Loaders",
+      "checksum": "92f69d5a3575c1da17841c511b452a078765310c2f6f14502ffb1f1d7384dfed",
+      "author": "abrocoma",
+      "stars": 128,
+      "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro",
+      "name": "ps5-cooling-system-center-pro",
+      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.1",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 26,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-ezremote-client",
+      "name": "ps5-ezremote-client",
+      "filename": "ezRemote-Loader-1.04.elf",
+      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.25/ezRemote-Loader-1.04.elf",
+      "source": "https://github.com/cy33hc/ps5-ezremote-client/releases",
+      "source_direct": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.25/ezRemote-Loader-1.04.elf",
+      "description": "",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.25",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3",
+      "author": "cy33hc",
+      "port": 6701,
+      "stars": 89,
+      "fw_max": 1422,
+      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
+    },
+    {
+      "id": "swanstationps5",
+      "name": "SwanStationPS5",
+      "filename": "SwanStationPS5-DiscDaemon.elf",
+      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/SwanStationPS5-DiscDaemon.elf",
+      "source": "https://github.com/darkxex/SwanStationPS5/releases",
+      "source_direct": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/SwanStationPS5-DiscDaemon.elf",
+      "description": "SwanStationPS5: a PlayStation 1 emulator running natively on jailbroken PS5, based on SwanStation.  https://discord.gg/Drx8tsqq3B",
+      "last_update": "2026-12-24",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.6.7",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "043d596708e4f90b16c8ae109a541583da3a50a1f7c9213ae098145efef4f1a7",
+      "author": "darkxex",
+      "stars": 127,
+      "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
+    },
     {
       "id": "garlic-worker-garlic-worker-ps4",
       "name": "garlic-worker (garlic-worker-ps4.elf)",
@@ -54,7 +130,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 703,
+      "stars": 704,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -73,31 +149,10 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 205,
+      "stars": 206,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro",
-      "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-23",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.0",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "checksum": "ad13f2d4509784f220ea9afc10851d94d51a123de0fb0db0f372824ad7173038",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 26,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5-dump-forge",
@@ -115,7 +170,7 @@
       "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
       "author": "quer3q",
       "port": 8095,
-      "stars": 719,
+      "stars": 720,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -156,7 +211,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1876,
+      "stars": 1886,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -184,7 +239,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1846,
+      "stars": 1851,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -201,7 +256,7 @@
       "category": "PPSA38500",
       "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
       "author": "HSgod",
-      "stars": 874,
+      "stars": 880,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -221,7 +276,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 194,
+      "stars": 195,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -241,7 +296,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 194,
+      "stars": 195,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -280,7 +335,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1170,
+      "stars": 1171,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -299,7 +354,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 484,
+      "stars": 487,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -318,7 +373,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 484,
+      "stars": 487,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -396,26 +451,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "ps5-ezremote-client",
-      "name": "ps5-ezremote-client",
-      "filename": "ezRemote-Loader-1.03.elf",
-      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.24/ezRemote-Loader-1.03.elf",
-      "source": "https://github.com/cy33hc/ps5-ezremote-client/releases",
-      "source_direct": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.24/ezRemote-Loader-1.03.elf",
-      "description": "",
-      "last_update": "2026-12-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.24",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0",
-      "author": "cy33hc",
-      "port": 6701,
-      "stars": 89,
-      "fw_max": 1422,
-      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
-    },
-    {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
       "filename": "patchdl_0.3.18.elf",
@@ -431,7 +466,7 @@
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 486,
+      "stars": 493,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -452,7 +487,7 @@
       "checksum": "045a97f209ffc65bff1f8bea7f42d0e8d98fa1d574b894ec7a614a676f9a91a2",
       "author": "manos555555",
       "port": 17382,
-      "stars": 116,
+      "stars": 117,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
       "ports": [
         {
@@ -555,7 +590,7 @@
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
       "author": "earthonion",
       "port": 8082,
-      "stars": 347,
+      "stars": 348,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -572,7 +607,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 934,
+      "stars": 940,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -589,7 +624,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 934,
+      "stars": 940,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -706,7 +741,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1672,
+      "stars": 1676,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -725,7 +760,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 683,
+      "stars": 685,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -997,7 +1032,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2118,
+      "stars": 2121,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -1091,7 +1126,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1408,
+      "stars": 1411,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1147,7 +1182,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1093,
+      "stars": 1095,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1379,7 +1414,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1754,
+      "stars": 1755,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1397,7 +1432,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1754,
+      "stars": 1755,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1415,7 +1450,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1754,
+      "stars": 1755,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1623,7 +1658,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1518,
+      "stars": 1519,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1833,24 +1868,6 @@
       ]
     },
     {
-      "id": "swanstationps5",
-      "name": "SwanStationPS5",
-      "filename": "SwanStationPS5-DiscDaemon.elf",
-      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/SwanStationPS5-DiscDaemon.elf",
-      "source": "https://github.com/darkxex/SwanStationPS5/releases",
-      "source_direct": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/SwanStationPS5-DiscDaemon.elf",
-      "description": "SwanStationPS5: a PlayStation 1 emulator running natively on jailbroken PS5, based on SwanStation.  https://discord.gg/Drx8tsqq3B",
-      "last_update": "2026-11-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.6.6",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
-      "author": "darkxex",
-      "stars": 127,
-      "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
-    },
-    {
       "id": "archivefetch",
       "name": "ArchiveFetch",
       "filename": "ArchiveFetch-1.0.1.elf",
@@ -1921,7 +1938,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 431,
+      "stars": 433,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -3063,7 +3080,7 @@
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
       "port": 7788,
-      "stars": 20,
+      "stars": 21,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
@@ -3820,7 +3837,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 271,
+      "stars": 272,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -4077,7 +4094,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 695,
+      "stars": 696,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -4334,7 +4351,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 765,
+      "stars": 766,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -4356,7 +4373,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 765,
+      "stars": 766,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

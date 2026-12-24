@@ -1,22 +1,22 @@
 {
   "name": "PS5 Payloads - System & Jailbreak",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-23T19:48:22Z",
+  "updated": "2026-12-24T05:52:14Z",
   "payloads": [
     {
       "id": "ps5-cooling-system-center-pro",
       "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
       "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-23",
+      "last_update": "2026-12-24",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.0",
+      "version": "v2.17.1",
       "category": "System & Jailbreak",
       "group": "Fan & cooling",
-      "checksum": "ad13f2d4509784f220ea9afc10851d94d51a123de0fb0db0f372824ad7173038",
+      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
       "author": "strongt1me",
       "port": 8086,
       "stars": 26,
@@ -77,7 +77,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1672,
+      "stars": 1676,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -113,7 +113,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1093,
+      "stars": 1095,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -150,7 +150,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 431,
+      "stars": 433,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {

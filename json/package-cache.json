@@ -44,10 +44,10 @@
   ]
  },
  "https://github.com/BRGZ3/PS5-Log-Collector/releases/download/v.0.7.0/PS5LogCollector-0.7.0-mac-arm64.zip": null,
- "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.380/PPSA99002.zip": {
+ "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
-  "installed_size": 125729126,
+  "installed_size": 128027739,
   "elfs": [
    "PPSA99002/lapy.elf",
    "PPSA99002/ps5-hid-service.elf",
@@ -838,10 +838,10 @@
  },
  "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v2.1.0/PS-Stream-v2.1.0-windows-x64.zip": null,
  "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire-v0.3.0-beta.3-source.zip": null,
- "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.202.000/PPSA99062.zip": {
+ "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.300.000/PPSA99062.zip": {
   "kind": "app",
   "title_id": "PPSA99062",
-  "installed_size": 85754826,
+  "installed_size": 87850829,
   "elfs": [
    "PPSA99062/assets/payloads/orion-autostart.elf",
    "PPSA99062/assets/payloads/orion-launcher.elf",
@@ -1193,9 +1193,9 @@
   ],
   "v": 2
  },
- "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.24/ezremote-client.zip": {
+ "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.25/ezremote-client.zip": {
   "kind": "payloads",
-  "installed_size": 162174064,
+  "installed_size": 162187409,
   "elfs": [
    "ezremote-client/ezremote-dpi.elf",
    "ezremote-client/ezremote-loader.elf",
@@ -1260,10 +1260,10 @@
   "installed_size": 56255103,
   "elfs": []
  },
- "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.123/PPSA99000.zip": {
+ "https://github.com/darkxex/ProsperoStore/releases/download/v1.000.124/PPSA99000.zip": {
   "kind": "app",
   "title_id": "PPSA99000",
-  "installed_size": 85737679,
+  "installed_size": 85738575,
   "elfs": [
    "PPSA99000/lapy.elf",
    "PPSA99000/self-updater.elf",
@@ -1278,10 +1278,10 @@
    "PPSA98511/lapy.elf"
   ]
  },
- "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip": {
+ "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/PPSA98510.zip": {
   "kind": "app",
   "title_id": "PPSA98510",
-  "installed_size": 74126660,
+  "installed_size": 74127738,
   "elfs": [
    "PPSA98510/lapy.elf"
   ]
@@ -2107,25 +2107,25 @@
  "https://github.com/seregonwar/MirrorPSX/releases/download/nightly-20261106-g212f3469f7f7/MirrorPSX-Windows-preview.zip": null,
  "https://github.com/seregonwar/PSXTERM/releases/download/nightly-20261213-gd7966e5-r49090081182/psxterm-nightly-20261213-gd7966e5-r49090081182-windows-x86_64.zip": null,
  "https://github.com/seregonwar/PkgToolBox/releases/download/v1.5.0/PkgToolBox-macos.zip": null,
- "https://github.com/shwan-ps5/pulse/releases/download/01.000.001/Pulse-01.000.001.zip": {
+ "https://github.com/shwan-ps5/pulse/releases/download/01.000.003/Pulse-01.000.003.zip": {
   "kind": "app",
   "title_id": "PPSA99993",
-  "installed_size": 44450372,
+  "installed_size": 44583092,
   "elfs": []
  },
  "https://github.com/sinjunyoung/SwitchForge/releases/download/v2.1.1/SwitchForge.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 87783281,
+  "installed_size": 87801175,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 48222955,
+  "installed_size": 48239371,
   "elfs": []
  },
  "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip": {
