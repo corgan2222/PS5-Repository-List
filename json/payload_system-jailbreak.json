@@ -58,7 +58,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 781,
+      "stars": 784,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -77,7 +77,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1719,
+      "stars": 1739,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -113,7 +113,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1101,
+      "stars": 1105,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -359,7 +359,7 @@
       "group": "Fan & cooling",
       "checksum": "b10b6b9b9c00efed8bf9202a83b6cb762345d1f84130a419eff7139250026b36",
       "author": "owendswang",
-      "stars": 20,
+      "stars": 19,
       "icon_key": "ebd636c430a6f3be958869cc9374e61957620e605f258b0193b4ce89871a0e6f"
     },
     {
@@ -396,7 +396,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 416,
+      "stars": 418,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
