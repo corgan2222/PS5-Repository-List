@@ -1,8 +1,107 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-24T23:57:29Z",
+  "updated": "2026-12-25T13:13:55Z",
   "packages": [
+    {
+      "id": "blackbox",
+      "name": "blackbox",
+      "kind": "app",
+      "title_id": "PPSA11453",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip",
+      "size": 62977584,
+      "installed_size": 140279625,
+      "elfs": [
+        "PPSA11453/browser-capture.elf",
+        "PPSA11453/lapy.elf",
+        "PPSA11453/link-receiver.elf",
+        "PPSA11453/pkg-installer.elf",
+        "PPSA11453/rar-extract.elf",
+        "PPSA11453/relauncher.elf"
+      ],
+      "source": "https://github.com/D3ATHLY/blackbox/releases",
+      "description": "Homebrew Game & App Package installer for PS5",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.1.8",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
+      "author": "D3ATHLY",
+      "stars": 1032,
+      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0-beta.9.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/playden-ps5-0.14.0-beta.9.zip",
+      "size": 61364793,
+      "installed_size": 141282878,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0-beta.9",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "def825e43bb855b60f2ef680bba9003a7a6b5368f831f51a595c8148c5b8dcda",
+      "author": "leolobato",
+      "stars": 1185,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-14.0.3.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip",
+      "size": 19923273,
+      "installed_size": 52054606,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.3",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "baaebf78d63a836a400284fb67efa3a9a3b975fd272ce793c3cc1470184ef068",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1925,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "pulse",
+      "name": "pulse",
+      "kind": "app",
+      "title_id": "PPSA99993",
+      "filename": "Pulse-01.000.004.zip",
+      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.004/Pulse-01.000.004.zip",
+      "size": 12928733,
+      "installed_size": 44583524,
+      "source": "https://github.com/shwan-ps5/pulse/releases",
+      "description": "Beat Saber-style rhythm game for PS VR2 and Sense controllers on a jailbroken PS5: any MP3 becomes note maps",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.004",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "dc109a81b38c3daf7cda82b3951584a13b9b8106649cb4316b3b8f2f5247e162",
+      "author": "shwan-ps5",
+      "stars": 2,
+      "icon_key": "6ab869d6419557bf0995d5de2773ceaa0e7758adecc1680d6da4408916f52369"
+    },
     {
       "id": "orion-media-center",
       "name": "Orion-Media-Center",
@@ -30,7 +129,7 @@
       "sha256": "c5df8f74ceeac6f3c8ed79778b532b935f9e86aae9333ef9c85a42a8e160b7c8",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 54,
+      "stars": 55,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -81,7 +180,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 659,
+      "stars": 663,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -107,7 +206,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 134,
+      "stars": 136,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -176,7 +275,7 @@
       "sha256": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 24,
+      "stars": 25,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -204,50 +303,6 @@
       "port": 8081,
       "stars": 947,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.2.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/PS5Upload-Play-FAKE99261-14.0.2.zip",
-      "size": 19923273,
-      "installed_size": 52054606,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.2",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "729bca9453a3f29606ced630675b57afcd6c7980151a9cea1941c2f5e653c03b",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1915,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "pulse",
-      "name": "pulse",
-      "kind": "app",
-      "title_id": "PPSA99993",
-      "filename": "Pulse-01.000.003.zip",
-      "url": "https://github.com/shwan-ps5/pulse/releases/download/01.000.003/Pulse-01.000.003.zip",
-      "size": 12928698,
-      "installed_size": 44583092,
-      "source": "https://github.com/shwan-ps5/pulse/releases",
-      "description": "Beat Saber-style rhythm game for PS VR2 and Sense controllers on a jailbroken PS5: any MP3 becomes note maps",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.003",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "e7ee597c1bd37b690f8710c219af1799b6007b6b4b6b10b29e665fe6ea1961f2",
-      "author": "shwan-ps5",
-      "stars": 2,
-      "icon_key": "6ab869d6419557bf0995d5de2773ceaa0e7758adecc1680d6da4408916f52369"
     },
     {
       "id": "swanstationps5",
@@ -419,27 +474,6 @@
       "icon_key": "5653d8c8fd3cdcbd9ff9c591f13486992cd9f97879db8b6301bbb651e514ea07"
     },
     {
-      "id": "mega-man-battle-network-cyberworld-endless",
-      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
-      "kind": "app",
-      "title_id": "CWEN00001",
-      "filename": "cyberworld-endless-ps5.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless-ps5.zip",
-      "size": 7924627,
-      "installed_size": 18587304,
-      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
-      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.29.2",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "0664e4bd5fd880f94be937e64c955db302136671f7fe86c6a492c11cdff9bc4f",
-      "author": "saschb2b",
-      "stars": 65,
-      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
-    },
-    {
       "id": "nuvio-maxd-releases",
       "name": "Nuvio-maxd-releases",
       "kind": "app",
@@ -487,34 +521,8 @@
       "group": "Emulators",
       "sha256": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
       "author": "bornaradusin",
-      "stars": 256,
+      "stars": 257,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.8.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.8/playden-ps5-0.14.0-beta.8.zip",
-      "size": 61358250,
-      "installed_size": 141271958,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.8",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "82606cc5a2b5a46f3aa8e0cd419050f73d933e0f10674b4bd865dcc0fbdb6053",
-      "author": "leolobato",
-      "stars": 1179,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "fbneo-ps5",
@@ -760,7 +768,7 @@
       "sha256": "a0434d4f46ee270d9669e1ee75150cd62f509c22b7662778e96e103ec8414d22",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 52,
+      "stars": 53,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -787,35 +795,6 @@
       "author": "Press5elect",
       "stars": 45,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
-      "id": "blackbox",
-      "name": "blackbox",
-      "kind": "app",
-      "title_id": "PPSA11453",
-      "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/PPSA11453.zip",
-      "size": 62252414,
-      "installed_size": 137687209,
-      "elfs": [
-        "PPSA11453/browser-capture.elf",
-        "PPSA11453/lapy.elf",
-        "PPSA11453/link-receiver.elf",
-        "PPSA11453/pkg-installer.elf",
-        "PPSA11453/rar-extract.elf",
-        "PPSA11453/relauncher.elf"
-      ],
-      "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "Package installer for PS5",
-      "last_update": "2026-12-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.1.7",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "a699cab5a934f46edceb8eee4bb228977941325e230609550cc5bde0c4d52007",
-      "author": "D3ATHLY",
-      "stars": 1015,
-      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
       "id": "crux2",
@@ -889,7 +868,7 @@
       "category": "Utilities & Tools",
       "sha256": "fd8e4ca927354433e2b967d0c5841b985e1f1d9c28db69dbde241539b796b6b5",
       "author": "abhi245y",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -985,7 +964,7 @@
       "group": "Video players",
       "sha256": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "author": "02dnot",
-      "stars": 68,
+      "stars": 69,
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
@@ -1030,7 +1009,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 152,
+      "stars": 153,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1135,7 +1114,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 173,
+      "stars": 174,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1158,7 +1137,7 @@
       "category": "Games",
       "sha256": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "author": "thelinkin3000",
-      "stars": 105,
+      "stars": 106,
       "icon_key": "027200bd38ff3257014d4c74a84782902617d1bc7d0c85eb2a5f67195a7c575f"
     },
     {
@@ -1207,7 +1186,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 432,
+      "stars": 433,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1228,7 +1207,7 @@
       "group": "Video players",
       "sha256": "8533c184883656aab5b29584161b79c958218512ea07dc1769eee5a790fdc3ae",
       "author": "bornaradusin",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -1341,7 +1320,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 490,
+      "stars": 491,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1489,7 +1468,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 482,
+      "stars": 483,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1820,7 +1799,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 344,
+      "stars": 346,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -1956,27 +1935,6 @@
       "author": "youss17x",
       "stars": 1,
       "icon_key": "318a7f5aac6cb43f72e959e20c8acb390a3372fd98bfcb9a835fad856e5ea6f7"
-    },
-    {
-      "id": "pixel-museum",
-      "name": "Pixel-Museum",
-      "kind": "app",
-      "title_id": "PPSA70421",
-      "filename": "PPSA70421.zip",
-      "url": "https://github.com/LoZazaMastro/Pixel-Museum/releases/download/v0.1.8/PPSA70421.zip",
-      "size": 531786523,
-      "installed_size": 741543504,
-      "source": "https://github.com/LoZazaMastro/Pixel-Museum/releases",
-      "description": "The games we played. The world we grew up in. An independent, interactive museum for PS5.",
-      "last_update": "2026-11-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.1.8",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "53e5966f70d2c3173c3c566850695985408c5921f064675817d33158b46f6d19",
-      "author": "LoZazaMastro",
-      "stars": 16,
-      "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
       "id": "ps5-forever",
@@ -2116,7 +2074,7 @@
       "group": "Recomp ports",
       "sha256": "d2e9b34eb8f292ae77f62562fbaec10fe9d36bd43d8028aa88fb12cdb1011db2",
       "author": "bystritskiy",
-      "stars": 6,
+      "stars": 7,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
@@ -2787,7 +2745,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 52,
+      "stars": 53,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3153,7 +3111,7 @@
       "group": "Recomp ports",
       "sha256": "6135bf8983f5d6138052f965632c5380f4a167a2898cb4256aba3ac909be4398",
       "author": "7tg",
-      "stars": 13,
+      "stars": 14,
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {

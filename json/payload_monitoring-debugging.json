@@ -78,7 +78,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 276,
+      "stars": 279,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -113,7 +113,7 @@
       "group": "Overlays",
       "checksum": "9b647d6f38d395beaf613c1311d41bda72216cfc381fb17ec62ed4b6943eef5a",
       "author": "porhe911",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
     },
     {
@@ -342,7 +342,7 @@
       "group": "Utilities",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
-      "stars": 18,
+      "stars": 19,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
