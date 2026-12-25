@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-25T13:13:55Z",
+  "updated": "2026-12-25T19:36:58Z",
   "packages": [
     {
       "id": "blackbox",
@@ -29,8 +29,33 @@
       "group": "Free shops",
       "sha256": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
       "author": "D3ATHLY",
-      "stars": 1032,
+      "stars": 1043,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "kind": "app",
+      "title_id": "PPSA92878",
+      "filename": "PPSA92878.zip",
+      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/PPSA92878.zip",
+      "size": 3470332,
+      "installed_size": 20767184,
+      "elfs": [
+        "PPSA92878/assets/breeze.elf"
+      ],
+      "source": "https://github.com/MiladRTX/Breeze/releases",
+      "description": "Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-hour history and presets.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.9.2",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
+      "author": "MiladRTX",
+      "port": 2878,
+      "stars": 69,
+      "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
       "id": "playden-ps5",
@@ -55,30 +80,120 @@
       "group": "Emulators",
       "sha256": "def825e43bb855b60f2ef680bba9003a7a6b5368f831f51a595c8148c5b8dcda",
       "author": "leolobato",
-      "stars": 1185,
+      "stars": 1188,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "prosperothemes",
+      "name": "ProsperoThemes",
+      "kind": "app",
+      "title_id": "PPSA90210",
+      "filename": "PPSA90210.zip",
+      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.045/PPSA90210.zip",
+      "size": 9384069,
+      "installed_size": 18197488,
+      "elfs": [
+        "PPSA90210/sce_sys/prospero-themes/ThemeHelper.elf"
+      ],
+      "source": "https://github.com/Darkatek7/ProsperoThemes/releases",
+      "description": "Theme manager for the PS5 home screen (homebrew app, FW 13.00): community themes, apply and restore, USB import",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.045",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "sha256": "dc0650051dea67c5ee1f606ed10364a943f296f404a0dd87a0c1d5f4db5c4702",
+      "author": "Darkatek7",
+      "stars": 23,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86921",
+      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
+      "kind": "app",
+      "title_id": "FAKE86921",
+      "filename": "FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86921.zip",
+      "size": 87817477,
+      "installed_size": 87801175,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.4",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "e9a4ce33afa19b666b4a4b965467b101fe82bfe731765243ead24cfeca2bad4b",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 29,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86922",
+      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
+      "kind": "app",
+      "title_id": "FAKE86922",
+      "filename": "FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86922.zip",
+      "size": 48240415,
+      "installed_size": 48239371,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.4",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "1a4bf1635f98d6b3753fd4a60709f5dcb0cfd505df3148904fe0f973593821be",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 29,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "kind": "app",
+      "title_id": "PPSA86920",
+      "filename": "PPSA86920.zip",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/PPSA86920.zip",
+      "size": 5721123,
+      "installed_size": 10570007,
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.42) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.87",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "146b213efff5ade612b25f344635d91f924b57c150162d128fb0362bc7fd5232",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.3.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip",
-      "size": 19923273,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.4.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-Play-FAKE99261-14.0.4.zip",
+      "size": 19923261,
       "installed_size": 52054606,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-25",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.3",
+      "version": "v14.0.4",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "baaebf78d63a836a400284fb67efa3a9a3b975fd272ce793c3cc1470184ef068",
+      "sha256": "85165184cc33af935e53b218b6a3c8d64647d76f1d4c581c4c4c01bd2a3aeb43",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1925,
+      "stars": 1944,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -180,7 +295,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 663,
+      "stars": 666,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -206,52 +321,8 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 136,
+      "stars": 138,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86921",
-      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
-      "kind": "app",
-      "title_id": "FAKE86921",
-      "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86921.zip",
-      "size": 87817477,
-      "installed_size": 87801175,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.3",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "37c28eb08d644dbfa85ce6ff6e1ff06ec0e3442825dca3386623a4c1c8806dc5",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 28,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86922",
-      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
-      "kind": "app",
-      "title_id": "FAKE86922",
-      "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86922.zip",
-      "size": 48240415,
-      "installed_size": 48239371,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.3",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "57cc02b7dc7019b6998fc87a844df4633885de6e995c0cb515b139349187f0c8",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 28,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5homescreenmanager",
@@ -275,7 +346,7 @@
       "sha256": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 25,
+      "stars": 26,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -301,7 +372,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 947,
+      "stars": 948,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -373,30 +444,8 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 207,
+      "stars": 208,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "kind": "app",
-      "title_id": "PPSA86920",
-      "filename": "PPSA86920.zip",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip",
-      "size": 5721130,
-      "installed_size": 10570007,
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-23",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.86",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "3b1a0f8c0c7645b39ee54733cad6e7c141060e944fae3f2c9d370b73c2b2939a",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "psswanstation",
@@ -722,7 +771,7 @@
       "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 101,
+      "stars": 102,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -868,7 +917,7 @@
       "category": "Utilities & Tools",
       "sha256": "fd8e4ca927354433e2b967d0c5841b985e1f1d9c28db69dbde241539b796b6b5",
       "author": "abhi245y",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -1009,7 +1058,7 @@
       "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
       "author": "s0liton",
       "port": 8780,
-      "stars": 153,
+      "stars": 154,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1186,7 +1235,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 433,
+      "stars": 432,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1320,7 +1369,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 491,
+      "stars": 492,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1417,7 +1466,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1520,
+      "stars": 1521,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1533,30 +1582,6 @@
       "author": "axotk1k1",
       "stars": 7,
       "icon_key": "beffa206e2a00e41a74c2fef49d4d13cb849b991dca2e2597a871866a671feba"
-    },
-    {
-      "id": "prosperothemes",
-      "name": "ProsperoThemes",
-      "kind": "app",
-      "title_id": "PPSA90210",
-      "filename": "PPSA90210.zip",
-      "url": "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip",
-      "size": 9328474,
-      "installed_size": 17983630,
-      "elfs": [
-        "PPSA90210/sce_sys/prospero-themes/ThemeHelper.elf"
-      ],
-      "source": "https://github.com/Darkatek7/ProsperoThemes/releases",
-      "description": "Theme manager for the PS5 home screen (homebrew app, FW 13.00): community themes, apply and restore, USB import",
-      "last_update": "2026-11-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.043",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "sha256": "72411848fec3bc22fce4e0958b4083a447fd21da0af7ee1842129967966945fe",
-      "author": "Darkatek7",
-      "stars": 23,
-      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
       "id": "xpsemu-ppsa97358-evox",
@@ -1680,30 +1705,6 @@
       "icon_key": "dcfe05bc971012c590a7c25da574a9254500e9c4965707c103de0d69fda36bd7"
     },
     {
-      "id": "xbox-cloud-gaming-ps5",
-      "name": "xbox-cloud-gaming-ps5",
-      "kind": "app",
-      "title_id": "PPSA99810",
-      "filename": "PPSA99810.zip",
-      "url": "https://github.com/RafaelNGP/xbox-cloud-gaming-ps5/releases/download/v1.6.9/PPSA99810.zip",
-      "size": 20728324,
-      "installed_size": 63403491,
-      "elfs": [
-        "PPSA99810/assets/PSBox_Trophies.elf"
-      ],
-      "source": "https://github.com/RafaelNGP/xbox-cloud-gaming-ps5/releases",
-      "description": "TEMPORARY update bridge for PSBox Cloud Gaming v1.6.3 and older. Official repository: github.com/RafaelNGP/psbox-cloud-gaming",
-      "last_update": "2026-11-11",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.6.9",
-      "category": "Networking & Servers",
-      "group": "Cloud gaming",
-      "sha256": "5e45ba026bc2fd1168e096036db70a19b41bb73e87c5ea1d3465489da9d52a34",
-      "author": "RafaelNGP",
-      "stars": 7,
-      "icon_key": "b9b43c6c015910c4b1a2971517f047bf49db290d303ff0321955ecdc9326d9e2"
-    },
-    {
       "id": "eglantine-ps5",
       "name": "Eglantine-PS5-",
       "kind": "app",
@@ -1799,7 +1800,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 346,
+      "stars": 347,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -1845,7 +1846,7 @@
       "group": "Recomp ports",
       "sha256": "1599e55076afe4cee55a364325df769ae304b3770f49d68e4c60df34a7fcc382",
       "author": "lavavex",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "5da3f09ee2f02bb600f826d49764513a6bf412df50f0c737d5a062f47e250e47"
     },
     {
@@ -2008,7 +2009,7 @@
       "group": "Video players",
       "sha256": "3f7a8833e724f0a9d6bd2ad95f94f38c18e57c9e6e6deb3f356a470f4abb5f0f",
       "author": "HandshakeHackin",
-      "stars": 6,
+      "stars": 7,
       "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
     },
     {
@@ -2721,7 +2722,7 @@
       "group": "Emulators",
       "sha256": "b17c5daf19e5053edfbc1ce2588db403ae553592cced39ca92a337bfe1f8eb41",
       "author": "mpereiraesaa",
-      "stars": 272,
+      "stars": 271,
       "icon_key": "65b8968c673d871e5f1b02871cf43c4f4269ab07fbbd797e439d39d503abe14c"
     },
     {
@@ -2792,31 +2793,6 @@
       "author": "damiantw",
       "stars": 5,
       "icon_key": "b1cffc717f7b64eee730a82d4902692d925a5e3fd3986ce012330b0e7068cd07"
-    },
-    {
-      "id": "breeze",
-      "name": "Breeze",
-      "kind": "app",
-      "title_id": "PPSA92878",
-      "filename": "PPSA92878.zip",
-      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip",
-      "size": 3471185,
-      "installed_size": 20767080,
-      "elfs": [
-        "PPSA92878/assets/breeze.elf"
-      ],
-      "source": "https://github.com/MiladRTX/Breeze/releases",
-      "description": "Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-hour history and presets.",
-      "last_update": "2026-10-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.9.1",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "1feb0321a4b79c965b86e8ebd3b7b6a7294a19ef311df5ba831a642dd4dd527e",
-      "author": "MiladRTX",
-      "port": 2878,
-      "stars": 67,
-      "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
       "id": "trophy",

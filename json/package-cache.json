@@ -211,10 +211,10 @@
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.043/PPSA90210.zip": {
+ "https://github.com/Darkatek7/ProsperoThemes/releases/download/01.000.045/PPSA90210.zip": {
   "kind": "app",
   "title_id": "PPSA90210",
-  "installed_size": 17983630,
+  "installed_size": 18197488,
   "elfs": [
    "PPSA90210/sce_sys/prospero-themes/ThemeHelper.elf"
   ]
@@ -529,10 +529,10 @@
   "v": 2
  },
  "https://github.com/Michele-M-Media/HYPERHEN/releases/download/HYPERHEN_V0_9_5/HyperHEN-v0.9.5-source.zip": null,
- "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/PPSA92878.zip": {
+ "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/PPSA92878.zip": {
   "kind": "app",
   "title_id": "PPSA92878",
-  "installed_size": 20767080,
+  "installed_size": 20767184,
   "elfs": [
    "PPSA92878/assets/breeze.elf"
   ]
@@ -683,14 +683,6 @@
   "installed_size": 4861740,
   "elfs": [
    "PPSA99808/sandbox-elevator.elf"
-  ]
- },
- "https://github.com/RafaelNGP/xbox-cloud-gaming-ps5/releases/download/v1.6.9/PPSA99810.zip": {
-  "kind": "app",
-  "title_id": "PPSA99810",
-  "installed_size": 63403491,
-  "elfs": [
-   "PPSA99810/assets/PSBox_Trophies.elf"
   ]
  },
  "https://github.com/RobbedColek/PKGMerge/releases/download/v0.1.0/PKGMerge-v0.1.0-win-x64.zip": null,
@@ -1862,11 +1854,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-14.0.3-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-14.0.3-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-14.0.3-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-14.0.3-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/PS5Upload-Play-FAKE99261-14.0.3.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-Play-FAKE99261-14.0.4.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054606,
@@ -2111,19 +2103,19 @@
  },
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
   "installed_size": 87801175,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
   "installed_size": 48239371,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/PPSA86920.zip": {
+ "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/PPSA86920.zip": {
   "kind": "app",
   "title_id": "PPSA86920",
   "installed_size": 10570007,

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-25T13:13:55Z",
+  "updated": "2026-12-25T19:36:58Z",
   "payloads": [
     {
       "id": "elf-launcher",
@@ -38,7 +38,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 333,
+      "stars": 336,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -96,6 +96,27 @@
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
+      "id": "ps5-usb-formatierer",
+      "name": "ps5-usb-formatierer",
+      "filename": "usb_format.elf",
+      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/usb_format.elf",
+      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/usb_format.elf",
+      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.42) – web UI, app tile and programs for Windows and Linux",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6.87",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "c2e8e4a83eb39c642d662bbc571819600e1f0433e816b4be8def603738e5d9c5",
+      "author": "strongt1me",
+      "port": 8090,
+      "stars": 17,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
       "id": "ps5homescreenmanager",
       "name": "PS5HomeScreenManager",
       "filename": "HomeScreenManager.elf",
@@ -111,7 +132,7 @@
       "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 25,
+      "stars": 26,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -130,31 +151,10 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 207,
+      "stars": 208,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
-      "id": "ps5-usb-formatierer",
-      "name": "ps5-usb-formatierer",
-      "filename": "usb_format.elf",
-      "url": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
-      "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
-      "description": "Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.40) – web UI, app tile and programs for Windows and Linux",
-      "last_update": "2026-12-23",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.6.86",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "627d40cbf0eff773978e191b3dcaedd1f61da1fde9a96047487131f12237fc7a",
-      "author": "strongt1me",
-      "port": 8090,
-      "stars": 17,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "mediaplayerclassicps5",
@@ -392,7 +392,7 @@
       "category": "Utilities & Tools",
       "checksum": "e7d4007c200a4b1f4aa1ba1c7d645eef00444ee9bf4adc52b997c99a8cc02071",
       "author": "abhi245y",
-      "stars": 47,
+      "stars": 48,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -573,7 +573,7 @@
       "group": "Themes & avatars",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 235,
+      "stars": 236,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -591,7 +591,7 @@
       "group": "Themes & avatars",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 235,
+      "stars": 236,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
