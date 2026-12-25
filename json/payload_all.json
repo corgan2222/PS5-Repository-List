@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-25T19:36:58Z",
+  "updated": "2026-12-25T23:44:59Z",
   "payloads": [
     {
       "id": "autokstuff",
@@ -37,7 +37,7 @@
       "checksum": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 69,
+      "stars": 71,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -75,7 +75,7 @@
       "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 355,
+      "stars": 356,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -130,7 +130,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 336,
+      "stars": 338,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -148,7 +148,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1188,
+      "stars": 1190,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -263,7 +263,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 305,
+      "stars": 310,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -286,21 +286,21 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.4.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
+      "filename": "ps5upload-14.0.5.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-25",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.4",
+      "version": "v14.0.5",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "33ee581e70d5c66420b87cdd4cd9a20df0e2a7106e25e5201e390e0bd0047c27",
+      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1944,
+      "stars": 1958,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -311,6 +311,42 @@
           "protocol": "tcp"
         }
       ]
+    },
+    {
+      "id": "rommps-romm-sync",
+      "name": "RommPS (romm-sync.elf)",
+      "filename": "romm-sync.elf",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/romm-sync.elf",
+      "source": "https://github.com/s0liton/RommPS/releases",
+      "source_direct": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/romm-sync.elf",
+      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.1",
+      "category": "Networking & Servers",
+      "checksum": "1a37e8e80080f229e6ecc09223c694360a8e50e42466163a49452486105d3108",
+      "author": "s0liton",
+      "port": 8780,
+      "stars": 156,
+      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
+    },
+    {
+      "id": "rommps-romm-sync-ps4",
+      "name": "RommPS (romm-sync-ps4.elf)",
+      "filename": "romm-sync-ps4.elf",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/romm-sync-ps4.elf",
+      "source": "https://github.com/s0liton/RommPS/releases",
+      "source_direct": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/romm-sync-ps4.elf",
+      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.1",
+      "category": "Networking & Servers",
+      "checksum": "8d5fe51fbe5b039ba6d34025af42ff875adcf74d09d397f813dbe003603c3996",
+      "author": "s0liton",
+      "port": 8780,
+      "stars": 156,
+      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "vicetuner",
@@ -326,7 +362,7 @@
       "category": "PPSA38500",
       "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
       "author": "HSgod",
-      "stars": 940,
+      "stars": 946,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -343,7 +379,7 @@
       "category": "Loaders",
       "checksum": "609bfaeeab4185ddd430e18400df4f2291f257b3ca7a49ec1587d63eda82b5a7",
       "author": "X-F1REBALL-X",
-      "stars": 53,
+      "stars": 56,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -360,7 +396,7 @@
       "category": "Loaders",
       "checksum": "0acead7b00b1b66df2c0de684c84a8d74ac096fd4033b388067eb0042c9bc172",
       "author": "X-F1REBALL-X",
-      "stars": 53,
+      "stars": 56,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -377,8 +413,88 @@
       "category": "Loaders",
       "checksum": "23bf9d4840b1fd84ad5af77ed988e6107dfcfb07d391737476885f20d7cf87b0",
       "author": "X-F1REBALL-X",
-      "stars": 53,
+      "stars": 56,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
+    },
+    {
+      "id": "zftpd-zftpd-ps4-v1-7-3",
+      "name": "zftpd (zftpd-ps4-v1.7.3.elf)",
+      "filename": "zftpd-ps4-v1.7.3.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-v1.7.3.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-v1.7.3.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-25",
+      "added": "2026-12-25T23:44:59Z",
+      "version": "v1.7.3",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "0e2454dc53a6f6faa5340d70bec7f1b79589550ec39a813ab2c1c7ffb8a7d6b4",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps4-zhttp-v1-7-3",
+      "name": "zftpd (zftpd-ps4-zhttp-v1.7.3.elf)",
+      "filename": "zftpd-ps4-zhttp-v1.7.3.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-zhttp-v1.7.3.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-zhttp-v1.7.3.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-25",
+      "added": "2026-12-25T23:44:59Z",
+      "version": "v1.7.3",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "c8f25d4915815907b28a220b23e22db620b71e20e969dad8ee4c20b4f210505c",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps5-v1-7-3",
+      "name": "zftpd (zftpd-ps5-v1.7.3.elf)",
+      "filename": "zftpd-ps5-v1.7.3.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-v1.7.3.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-v1.7.3.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-25",
+      "added": "2026-12-25T23:44:59Z",
+      "version": "v1.7.3",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps5-zhttp-v1-7-3",
+      "name": "zftpd (zftpd-ps5-zhttp-v1.7.3.elf)",
+      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-25",
+      "added": "2026-12-25T23:44:59Z",
+      "version": "v1.7.3",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "ftpsrv-ftpsrv-ps4",
@@ -397,7 +513,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 197,
+      "stars": 198,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -417,7 +533,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 197,
+      "stars": 198,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -437,7 +553,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 809,
+      "stars": 816,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -459,7 +575,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 809,
+      "stars": 816,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -478,7 +594,7 @@
       "category": "Loaders",
       "checksum": "92f69d5a3575c1da17841c511b452a078765310c2f6f14502ffb1f1d7384dfed",
       "author": "abrocoma",
-      "stars": 130,
+      "stars": 131,
       "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
     },
     {
@@ -539,86 +655,6 @@
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
-      "id": "zftpd-zftpd-ps4-v1-7-2",
-      "name": "zftpd (zftpd-ps4-v1.7.2.elf)",
-      "filename": "zftpd-ps4-v1.7.2.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-24",
-      "added": "2026-12-24T23:57:29Z",
-      "version": "1.7.2",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "39aa08abece8d46cd9129af33de56a3aa59699f11016a9c72a4f28ee77e4adf4",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 165,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps4-zhttp-v1-7-2",
-      "name": "zftpd (zftpd-ps4-zhttp-v1.7.2.elf)",
-      "filename": "zftpd-ps4-zhttp-v1.7.2.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-zhttp-v1.7.2.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-zhttp-v1.7.2.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-24",
-      "added": "2026-12-24T23:57:29Z",
-      "version": "1.7.2",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "20c92bdc638a52d52929f3ab34b0d2f246a34b0dec971a9b299b20292ce9a3c3",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 165,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps5-v1-7-2",
-      "name": "zftpd (zftpd-ps5-v1.7.2.elf)",
-      "filename": "zftpd-ps5-v1.7.2.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-24",
-      "added": "2026-12-24T23:57:29Z",
-      "version": "1.7.2",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 165,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps5-zhttp-v1-7-2",
-      "name": "zftpd (zftpd-ps5-zhttp-v1.7.2.elf)",
-      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-24",
-      "added": "2026-12-24T23:57:29Z",
-      "version": "1.7.2",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 165,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
       "id": "ps5-bazzite-deck",
       "name": "ps5-bazzite-deck",
       "filename": "bazzite-bootc-loader-v3.5.21.elf",
@@ -633,7 +669,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 713,
+      "stars": 715,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -652,7 +688,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 208,
+      "stars": 210,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -692,7 +728,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1904,
+      "stars": 1910,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -732,7 +768,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 496,
+      "stars": 499,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -751,7 +787,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 496,
+      "stars": 499,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -825,7 +861,7 @@
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 502,
+      "stars": 504,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -947,7 +983,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 964,
+      "stars": 970,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -964,7 +1000,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 964,
+      "stars": 970,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1022,7 +1058,7 @@
       "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 53,
+      "stars": 55,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -1042,7 +1078,7 @@
       "checksum": "0906ffa677cc9a0e634b9d79d7dd517e46c3a56a56e06b5bbc8f4b0f48fc5689",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 53,
+      "stars": 55,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -1063,7 +1099,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 287,
+      "stars": 289,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1081,7 +1117,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1778,
+      "stars": 1784,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -1100,7 +1136,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 688,
+      "stars": 690,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -1120,7 +1156,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 287,
+      "stars": 289,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1140,7 +1176,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 287,
+      "stars": 289,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1353,7 +1389,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2149,
+      "stars": 2150,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -1447,7 +1483,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1424,
+      "stars": 1425,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1484,7 +1520,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1112,
+      "stars": 1115,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1504,42 +1540,6 @@
       "author": "MisterTemaki",
       "stars": 68,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "rommps-romm-sync",
-      "name": "RommPS (romm-sync.elf)",
-      "filename": "romm-sync.elf",
-      "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync.elf",
-      "source": "https://github.com/s0liton/RommPS/releases",
-      "source_direct": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync.elf",
-      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "dev-build",
-      "category": "Networking & Servers",
-      "checksum": "b139b8701847643caef7a21a486b083804cab5da5423019b3397e5987a12d630",
-      "author": "s0liton",
-      "port": 8780,
-      "stars": 154,
-      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
-    },
-    {
-      "id": "rommps-romm-sync-ps4",
-      "name": "RommPS (romm-sync-ps4.elf)",
-      "filename": "romm-sync-ps4.elf",
-      "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync-ps4.elf",
-      "source": "https://github.com/s0liton/RommPS/releases",
-      "source_direct": "https://github.com/s0liton/RommPS/releases/download/dev-build/romm-sync-ps4.elf",
-      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "dev-build",
-      "category": "Networking & Servers",
-      "checksum": "093a4db5ce63739359c6b536116c1f691411ff041453b84d81a832a86b87f53d",
-      "author": "s0liton",
-      "port": 8780,
-      "stars": 154,
-      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "solanum",
@@ -1792,7 +1792,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1521,
+      "stars": 1525,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2072,7 +2072,7 @@
       "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 440,
+      "stars": 441,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -2192,7 +2192,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 123,
+      "stars": 124,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -2458,7 +2458,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 358,
+      "stars": 359,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -2533,7 +2533,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 258,
+      "stars": 257,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -3159,7 +3159,7 @@
       "group": "Utilities",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
-      "stars": 19,
+      "stars": 20,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -3784,7 +3784,7 @@
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 323,
+      "stars": 324,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -3898,7 +3898,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 275,
+      "stars": 276,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -3917,7 +3917,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 231,
+      "stars": 233,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4099,7 +4099,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1075,
+      "stars": 1076,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4903,7 +4903,7 @@
       "group": "Game dumps",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "author": "BestPig",
-      "stars": 309,
+      "stars": 311,
       "fw_max": 1200,
       "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },

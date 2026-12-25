@@ -19,7 +19,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 305,
+      "stars": 310,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -342,7 +342,7 @@
       "group": "Utilities",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
-      "stars": 19,
+      "stars": 20,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {

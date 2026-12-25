@@ -44,10 +44,10 @@
   ]
  },
  "https://github.com/BRGZ3/PS5-Log-Collector/releases/download/v.0.7.0/PS5LogCollector-0.7.0-mac-arm64.zip": null,
- "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip": {
+ "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
-  "installed_size": 128027739,
+  "installed_size": 129891964,
   "elfs": [
    "PPSA99002/lapy.elf",
    "PPSA99002/ps5-hid-service.elf",
@@ -649,20 +649,20 @@
   "installed_size": 70083624,
   "elfs": []
  },
- "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip": {
+ "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip": {
   "kind": "app",
   "title_id": "PPSA99249",
-  "installed_size": 125317324,
+  "installed_size": 125747261,
   "elfs": [
    "PPSA99249/notify-relay.elf",
    "PPSA99249/sandbox-elevator.elf",
    "PPSA99249/write-broker.elf"
   ]
  },
- "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip": {
+ "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip": {
   "kind": "app",
   "title_id": "PPSA99247",
-  "installed_size": 74988047,
+  "installed_size": 75616130,
   "elfs": [
    "PPSA99247/notify-relay.elf",
    "PPSA99247/sandbox-elevator.elf"
@@ -1110,19 +1110,21 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test1/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 18441986,
-  "elfs": []
- },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip": {
-  "kind": "app",
-  "title_id": "PPSA11018",
-  "installed_size": 923901472,
+  "installed_size": 924090023,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
+  ]
+ },
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test1/PPSA11018-update.zip": {
+  "kind": "app",
+  "title_id": "PPSA11018",
+  "installed_size": 36283794,
+  "elfs": [
+   "PPSA11018/lapy.elf"
   ]
  },
  "https://github.com/bps2414/lineup/releases/download/v2.0.1/Lineup-2.0.1.zip": {
@@ -1854,14 +1856,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-14.0.4-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-Play-FAKE99261-14.0.4.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/PS5Upload-14.0.5-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/PS5Upload-14.0.5-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/PS5Upload-14.0.5-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/PS5Upload-14.0.5-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/PS5Upload-Play-FAKE99261-14.0.5.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 52054606,
+  "installed_size": 52054652,
   "elfs": []
  },
  "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.zip": {
@@ -2044,10 +2046,10 @@
   "elfs": []
  },
  "https://github.com/rpf16rj/flycast-ps5-libretro-core/releases/download/v2026.10.06-run14/flycast-ps5-2026.10.06.zip": null,
- "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip": {
+ "https://github.com/s0liton/RommPS/releases/download/v1.5.1/PPSA76677.zip": {
   "kind": "app",
   "title_id": "PPSA76677",
-  "installed_size": 88835315,
+  "installed_size": 89152035,
   "elfs": [
    "PPSA76677/assets/rommps/romm-sync.elf"
   ]
@@ -2078,9 +2080,23 @@
   "installed_size": 75093386,
   "elfs": []
  },
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-portmaster.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-web.zip": null,
- "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/nightly/cyberworld-endless-nightly-windows-x64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-macos.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-portmaster.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-ps5.zip": {
+  "kind": "app",
+  "title_id": "CWEN00001",
+  "installed_size": 19961736,
+  "elfs": []
+ },
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-psp.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-website.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-windows-x64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-server-linux-arm64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-server-linux-x86_64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-server-macos-arm64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-server-macos-x86_64.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-server-python.zip": null,
+ "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-server-windows-x64.zip": null,
  "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-macos.app.zip": null,
  "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-macos.zip": null,
  "https://github.com/seregonwar/MemDBG/releases/download/nightly-20261112-g6e31144/MemDBG-frontend-windows.zip": null,

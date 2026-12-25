@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-25T19:36:58Z",
+  "updated": "2026-12-25T23:44:59Z",
   "packages": [
     {
       "id": "blackbox",
@@ -29,7 +29,7 @@
       "group": "Free shops",
       "sha256": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
       "author": "D3ATHLY",
-      "stars": 1043,
+      "stars": 1054,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -54,8 +54,80 @@
       "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 69,
+      "stars": 71,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
+    },
+    {
+      "id": "crux2",
+      "name": "Crux2",
+      "kind": "app",
+      "title_id": "PPSA99249",
+      "filename": "Crux2-v1.0.29.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip",
+      "size": 49554419,
+      "installed_size": 125747261,
+      "elfs": [
+        "PPSA99249/notify-relay.elf",
+        "PPSA99249/sandbox-elevator.elf",
+        "PPSA99249/write-broker.elf"
+      ],
+      "source": "https://github.com/Press5elect/Crux2/releases",
+      "description": "Port of PCSX2 for PS5",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.29",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "6d947390ced435607feb96689a40974f25deb004247b9ee50566e7af4b954522",
+      "author": "Press5elect",
+      "stars": 32,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
+    },
+    {
+      "id": "mega-man-battle-network-cyberworld-endless",
+      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "kind": "app",
+      "title_id": "CWEN00001",
+      "filename": "cyberworld-endless-ps5.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.0/cyberworld-endless-ps5.zip",
+      "size": 8612537,
+      "installed_size": 19961736,
+      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.30.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "9cb6cf9e2921a737527c59c1c01c229c0281a1e2b794892f30a1d81ace96bfe8",
+      "author": "saschb2b",
+      "stars": 65,
+      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test1/PPSA11018-test.zip",
+      "size": 321437264,
+      "installed_size": 924090023,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v2.7.3-test1",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "0d8f1d303bc80b4342ee1597d2546f947a5d246518039ce937a5e786a6813a09",
+      "author": "bornaradusin",
+      "stars": 258,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -80,8 +152,33 @@
       "group": "Emulators",
       "sha256": "def825e43bb855b60f2ef680bba9003a7a6b5368f831f51a595c8148c5b8dcda",
       "author": "leolobato",
-      "stars": 1188,
+      "stars": 1190,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "prosperolight",
+      "name": "ProsperoLight",
+      "kind": "app",
+      "title_id": "PPSA99002",
+      "filename": "PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.420/PPSA99002.zip",
+      "size": 45222784,
+      "installed_size": 129891964,
+      "elfs": [
+        "PPSA99002/lapy.elf",
+        "PPSA99002/ps5-hid-service.elf",
+        "PPSA99002/self-updater.elf"
+      ],
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
+      "description": "An unofficial Moonlight port (game streaming) for PS5",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.000.420",
+      "category": "Networking & Servers",
+      "sha256": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
+      "author": "LedyBacer",
+      "stars": 185,
+      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
       "id": "prosperothemes",
@@ -104,7 +201,7 @@
       "group": "Themes & avatars",
       "sha256": "dc0650051dea67c5ee1f606ed10364a943f296f404a0dd87a0c1d5f4db5c4702",
       "author": "Darkatek7",
-      "stars": 23,
+      "stars": 24,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -178,23 +275,48 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.4.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/PS5Upload-Play-FAKE99261-14.0.4.zip",
-      "size": 19923261,
-      "installed_size": 52054606,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.5.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/PS5Upload-Play-FAKE99261-14.0.5.zip",
+      "size": 19923284,
+      "installed_size": 52054652,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-25",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.4",
+      "version": "v14.0.5",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "85165184cc33af935e53b218b6a3c8d64647d76f1d4c581c4c4c01bd2a3aeb43",
+      "sha256": "fd911689c8d756200cc9954a1287afdc1cf0960781a52816c2bab169901d7497",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1944,
+      "stars": 1958,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "psflycast",
+      "name": "PSFlycast",
+      "kind": "app",
+      "title_id": "PPSA99247",
+      "filename": "PSFlyCast-v1.4.6.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip",
+      "size": 22899244,
+      "installed_size": 75616130,
+      "elfs": [
+        "PPSA99247/notify-relay.elf",
+        "PPSA99247/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSFlycast/releases",
+      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.4.6",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "c5c6e5304c05d2ad093760c5ecd08bcd39211270bc12d34986cb665213cbf351",
+      "author": "Press5elect",
+      "stars": 45,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "pulse",
@@ -216,6 +338,30 @@
       "author": "shwan-ps5",
       "stars": 2,
       "icon_key": "6ab869d6419557bf0995d5de2773ceaa0e7758adecc1680d6da4408916f52369"
+    },
+    {
+      "id": "rommps",
+      "name": "RommPS",
+      "kind": "app",
+      "title_id": "PPSA76677",
+      "filename": "PPSA76677.zip",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/PPSA76677.zip",
+      "size": 47434379,
+      "installed_size": 89152035,
+      "elfs": [
+        "PPSA76677/assets/rommps/romm-sync.elf"
+      ],
+      "source": "https://github.com/s0liton/RommPS/releases",
+      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
+      "last_update": "2026-12-25",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.1",
+      "category": "Networking & Servers",
+      "sha256": "85eb23d88873cddf241b3eda089b3bb92ccc0cb081ad7583a5c70fd1ea816251",
+      "author": "s0liton",
+      "port": 8780,
+      "stars": 156,
+      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "orion-media-center",
@@ -248,31 +394,6 @@
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
-      "id": "prosperolight",
-      "name": "ProsperoLight",
-      "kind": "app",
-      "title_id": "PPSA99002",
-      "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.400/PPSA99002.zip",
-      "size": 44520076,
-      "installed_size": 128027739,
-      "elfs": [
-        "PPSA99002/lapy.elf",
-        "PPSA99002/ps5-hid-service.elf",
-        "PPSA99002/self-updater.elf"
-      ],
-      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
-      "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.000.400",
-      "category": "Networking & Servers",
-      "sha256": "443962ed7268f931622216b78c68fe3282506ce5c0d2ba141d08f79db891d71e",
-      "author": "LedyBacer",
-      "stars": 185,
-      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
-    },
-    {
       "id": "prosperostore",
       "name": "ProsperoStore",
       "kind": "app",
@@ -295,7 +416,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 666,
+      "stars": 667,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -321,7 +442,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 138,
+      "stars": 140,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -444,7 +565,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 208,
+      "stars": 210,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -547,31 +668,6 @@
       "author": "HandshakeHackin",
       "stars": 19,
       "icon_key": "bcc920583b12d3823501f108a919ca6c1bc6acefedfa08444a2550f359cf30c1"
-    },
-    {
-      "id": "pc5-ppsa11018",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip",
-      "size": 321381571,
-      "installed_size": 923901472,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.2",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
-      "author": "bornaradusin",
-      "stars": 257,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "fbneo-ps5",
@@ -817,59 +913,8 @@
       "sha256": "a0434d4f46ee270d9669e1ee75150cd62f509c22b7662778e96e103ec8414d22",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 53,
+      "stars": 55,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
-      "id": "psflycast",
-      "name": "PSFlycast",
-      "kind": "app",
-      "title_id": "PPSA99247",
-      "filename": "PSFlyCast-v1.4.5.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip",
-      "size": 22727543,
-      "installed_size": 74988047,
-      "elfs": [
-        "PPSA99247/notify-relay.elf",
-        "PPSA99247/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSFlycast/releases",
-      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.4.5",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
-      "author": "Press5elect",
-      "stars": 45,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
-      "id": "crux2",
-      "name": "Crux2",
-      "kind": "app",
-      "title_id": "PPSA99249",
-      "filename": "Crux2-v1.0.28.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip",
-      "size": 49328370,
-      "installed_size": 125317324,
-      "elfs": [
-        "PPSA99249/notify-relay.elf",
-        "PPSA99249/sandbox-elevator.elf",
-        "PPSA99249/write-broker.elf"
-      ],
-      "source": "https://github.com/Press5elect/Crux2/releases",
-      "description": "Port of PCSX2 for PS5",
-      "last_update": "2026-12-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.28",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
-      "author": "Press5elect",
-      "stars": 32,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "lostodysseyrecompps5",
@@ -1036,30 +1081,6 @@
       "author": "MisterTemaki",
       "stars": 68,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "rommps",
-      "name": "RommPS",
-      "kind": "app",
-      "title_id": "PPSA76677",
-      "filename": "PPSA76677-dev.zip",
-      "url": "https://github.com/s0liton/RommPS/releases/download/dev-build/PPSA76677-dev.zip",
-      "size": 47284643,
-      "installed_size": 88835315,
-      "elfs": [
-        "PPSA76677/assets/rommps/romm-sync.elf"
-      ],
-      "source": "https://github.com/s0liton/RommPS/releases",
-      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
-      "last_update": "2026-12-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "dev-build",
-      "category": "Networking & Servers",
-      "sha256": "c39a44ff98d50fb00189c5037a2b4139f5ba27c327d925f0f603e26a773ad0ff",
-      "author": "s0liton",
-      "port": 8780,
-      "stars": 154,
-      "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
       "id": "solanum-ppsa76526",
@@ -1466,7 +1487,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1521,
+      "stars": 1525,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1800,7 +1821,7 @@
       "group": "Free shops",
       "sha256": "ab83246c6cc810979b9573e9d7caab667e8c93564de6d8291bf8cddbc00b692e",
       "author": "JVK3R",
-      "stars": 347,
+      "stars": 348,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -3603,7 +3624,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 536,
+      "stars": 537,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -4067,7 +4088,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 845,
+      "stars": 844,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4109,7 +4130,7 @@
       "group": "Recomp ports",
       "sha256": "86e763fac842e90c48e54ddb4915ef517c5c17f37d4506574848e4e0a8aa51f5",
       "author": "kvaps",
-      "stars": 3,
+      "stars": 4,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -4876,7 +4897,7 @@
       "group": "Game dumps",
       "sha256": "0ffc4af70b23f7a3c6e943732fab76a7b353f03048958df7699b40e2ec539b1d",
       "author": "EchoStretch",
-      "stars": 119,
+      "stars": 120,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     }
   ]
