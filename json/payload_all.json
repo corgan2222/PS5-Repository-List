@@ -1,8 +1,192 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-25T23:44:59Z",
+  "updated": "2026-12-26T04:55:38Z",
   "payloads": [
+    {
+      "id": "poords4-poords4",
+      "name": "PoorDS4 (PoorDS4.elf)",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.1-beta.2",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "16d928f99d5912fa50c22a944a49f882da084fae09299297b30892001b903ed6",
+      "author": "ItsBlurf",
+      "stars": 176,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
+    {
+      "id": "poords4-poords4-status",
+      "name": "PoorDS4 (PoorDS4-status.elf)",
+      "filename": "PoorDS4-status.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.1-beta.2",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "1231a5bb9f61bbe745677c0264e621bea5ee4a0b210892513dbd6e6ef0b73172",
+      "author": "ItsBlurf",
+      "stars": 176,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
+    {
+      "id": "poords4-poords4-stop",
+      "name": "PoorDS4 (PoorDS4-stop.elf)",
+      "filename": "PoorDS4-stop.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.1-beta.2",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08",
+      "author": "ItsBlurf",
+      "stars": 176,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro",
+      "name": "ps5-cooling-system-center-pro",
+      "filename": "PS5_Cooling_System_Center_v2.17.5.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.5",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "checksum": "b0013cf1623edf717b60ceda86843268a5b570c2a84f39d088d08663c76d46af",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 29,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-14.0.6.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.6",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 1979,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "id": "zftpd-zftpd-ps4-v1-8-0",
+      "name": "zftpd (zftpd-ps4-v1.8.0.elf)",
+      "filename": "zftpd-ps4-v1.8.0.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-26",
+      "added": "2026-12-26T04:55:38Z",
+      "version": "v1.8.0",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "646c09dcd32163215408d51c7e51d2c02a1ea80165b097e0187c5c1c03cddb6e",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps4-zhttp-v1-8-0",
+      "name": "zftpd (zftpd-ps4-zhttp-v1.8.0.elf)",
+      "filename": "zftpd-ps4-zhttp-v1.8.0.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-zhttp-v1.8.0.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-zhttp-v1.8.0.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-26",
+      "added": "2026-12-26T04:55:38Z",
+      "version": "v1.8.0",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "691cc72c79b67fc04248ec7b4c8a002ba774059353e6e7f4b832a6bd89be8e64",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps5-v1-8-0",
+      "name": "zftpd (zftpd-ps5-v1.8.0.elf)",
+      "filename": "zftpd-ps5-v1.8.0.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-26",
+      "added": "2026-12-26T04:55:38Z",
+      "version": "v1.8.0",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps5-zhttp-v1-8-0",
+      "name": "zftpd (zftpd-ps5-zhttp-v1.8.0.elf)",
+      "filename": "zftpd-ps5-zhttp-v1.8.0.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-26",
+      "added": "2026-12-26T04:55:38Z",
+      "version": "v1.8.0",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 166,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
     {
       "id": "autokstuff",
       "name": "autokstuff",
@@ -75,7 +259,7 @@
       "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 356,
+      "stars": 357,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -130,7 +314,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 338,
+      "stars": 339,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -148,29 +332,8 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1190,
+      "stars": 1191,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro",
-      "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.4",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 29,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5-mcp-avcap",
@@ -263,7 +426,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 310,
+      "stars": 314,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -280,35 +443,6 @@
           "port": 1010,
           "name": "udp broadcast",
           "protocol": "udp"
-        }
-      ]
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-14.0.5.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.5",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 1958,
-      "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
         }
       ]
     },
@@ -362,7 +496,7 @@
       "category": "PPSA38500",
       "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
       "author": "HSgod",
-      "stars": 946,
+      "stars": 949,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -379,7 +513,7 @@
       "category": "Loaders",
       "checksum": "609bfaeeab4185ddd430e18400df4f2291f257b3ca7a49ec1587d63eda82b5a7",
       "author": "X-F1REBALL-X",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -396,7 +530,7 @@
       "category": "Loaders",
       "checksum": "0acead7b00b1b66df2c0de684c84a8d74ac096fd4033b388067eb0042c9bc172",
       "author": "X-F1REBALL-X",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -413,88 +547,8 @@
       "category": "Loaders",
       "checksum": "23bf9d4840b1fd84ad5af77ed988e6107dfcfb07d391737476885f20d7cf87b0",
       "author": "X-F1REBALL-X",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "zftpd-zftpd-ps4-v1-7-3",
-      "name": "zftpd (zftpd-ps4-v1.7.3.elf)",
-      "filename": "zftpd-ps4-v1.7.3.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-v1.7.3.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-v1.7.3.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-25",
-      "added": "2026-12-25T23:44:59Z",
-      "version": "v1.7.3",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "0e2454dc53a6f6faa5340d70bec7f1b79589550ec39a813ab2c1c7ffb8a7d6b4",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 166,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps4-zhttp-v1-7-3",
-      "name": "zftpd (zftpd-ps4-zhttp-v1.7.3.elf)",
-      "filename": "zftpd-ps4-zhttp-v1.7.3.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-zhttp-v1.7.3.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps4-zhttp-v1.7.3.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-25",
-      "added": "2026-12-25T23:44:59Z",
-      "version": "v1.7.3",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "c8f25d4915815907b28a220b23e22db620b71e20e969dad8ee4c20b4f210505c",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 166,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps5-v1-7-3",
-      "name": "zftpd (zftpd-ps5-v1.7.3.elf)",
-      "filename": "zftpd-ps5-v1.7.3.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-v1.7.3.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-v1.7.3.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-25",
-      "added": "2026-12-25T23:44:59Z",
-      "version": "v1.7.3",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 166,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps5-zhttp-v1-7-3",
-      "name": "zftpd (zftpd-ps5-zhttp-v1.7.3.elf)",
-      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-25",
-      "added": "2026-12-25T23:44:59Z",
-      "version": "v1.7.3",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 166,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
       "id": "ftpsrv-ftpsrv-ps4",
@@ -513,7 +567,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 198,
+      "stars": 199,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -533,7 +587,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 198,
+      "stars": 199,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -553,7 +607,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 816,
+      "stars": 828,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -575,27 +629,10 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 816,
+      "stars": 828,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "ps5-cachyos",
-      "name": "PS5-CachyOS",
-      "filename": "m2loader.elf",
-      "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/m2linux-starter-pc8fe5/m2loader.elf",
-      "source": "https://github.com/abrocoma/PS5-CachyOS/releases",
-      "source_direct": "https://github.com/abrocoma/PS5-CachyOS/releases/download/m2linux-starter-pc8fe5/m2loader.elf",
-      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "m2linux-starter-pc8fe5",
-      "category": "Loaders",
-      "checksum": "92f69d5a3575c1da17841c511b452a078765310c2f6f14502ffb1f1d7384dfed",
-      "author": "abrocoma",
-      "stars": 131,
-      "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
     },
     {
       "id": "ps5-ezremote-client",
@@ -669,7 +706,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 715,
+      "stars": 716,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -688,7 +725,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 210,
+      "stars": 211,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -709,7 +746,7 @@
       "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
       "author": "quer3q",
       "port": 8095,
-      "stars": 726,
+      "stars": 727,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -728,7 +765,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1910,
+      "stars": 1920,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -768,7 +805,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 499,
+      "stars": 500,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -787,7 +824,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 499,
+      "stars": 500,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -861,7 +898,7 @@
       "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 504,
+      "stars": 505,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -898,60 +935,6 @@
       ]
     },
     {
-      "id": "poords4-poords4",
-      "name": "PoorDS4 (PoorDS4.elf)",
-      "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
-      "author": "ItsBlurf",
-      "stars": 176,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
-    },
-    {
-      "id": "poords4-poords4-status",
-      "name": "PoorDS4 (PoorDS4-status.elf)",
-      "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "cb20534d803606af93516169217a027048d191e18f8eff584bda97f0215cbe42",
-      "author": "ItsBlurf",
-      "stars": 176,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
-    },
-    {
-      "id": "poords4-poords4-stop",
-      "name": "PoorDS4 (PoorDS4-stop.elf)",
-      "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
-      "author": "ItsBlurf",
-      "stars": 176,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
-    },
-    {
       "id": "aniketoshen",
       "name": "AniketosHEN",
       "filename": "AniketosHEN.elf",
@@ -983,7 +966,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 970,
+      "stars": 974,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1000,7 +983,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 970,
+      "stars": 974,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1099,7 +1082,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 289,
+      "stars": 291,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1117,7 +1100,7 @@
       "group": "kstuff",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "author": "EchoStretch",
-      "stars": 1784,
+      "stars": 1791,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -1136,7 +1119,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 690,
+      "stars": 691,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -1156,7 +1139,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 289,
+      "stars": 291,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1176,7 +1159,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 289,
+      "stars": 291,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1389,7 +1372,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2150,
+      "stars": 2152,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -1483,7 +1466,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1425,
+      "stars": 1429,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1520,7 +1503,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1115,
+      "stars": 1119,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1628,7 +1611,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1768,
+      "stars": 1770,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1646,7 +1629,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1768,
+      "stars": 1770,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1664,7 +1647,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1768,
+      "stars": 1770,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1792,7 +1775,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1525,
+      "stars": 1528,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1927,7 +1910,7 @@
       "author": "ps5-payload-dev",
       "port": 9021,
       "port_protocol": "tcp",
-      "stars": 229,
+      "stars": 230,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -2090,7 +2073,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 82,
+      "stars": 83,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -2248,7 +2231,7 @@
       "group": "Themes & avatars",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 236,
+      "stars": 237,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -2266,7 +2249,7 @@
       "group": "Themes & avatars",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 236,
+      "stars": 237,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -2325,7 +2308,7 @@
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 87,
+      "stars": 88,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2458,7 +2441,7 @@
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 359,
+      "stars": 361,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -3195,7 +3178,7 @@
       "group": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 436,
+      "stars": 437,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3635,7 +3618,7 @@
       "group": "Free shops",
       "checksum": "556ae30754a97a6380eba97dc876820f2cb9115c612587befacf1e2ef6ba18ee",
       "author": "ps5xploit",
-      "stars": 51,
+      "stars": 52,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "14a92757ec19ff3bf05036beb055fc3293657d2ee8a8344fb16a2bf3bd478f3b"
@@ -3803,7 +3786,7 @@
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
       "port": 8080,
-      "stars": 236,
+      "stars": 237,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
@@ -3898,7 +3881,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 276,
+      "stars": 277,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -3917,7 +3900,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 233,
+      "stars": 235,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4082,7 +4065,7 @@
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
       "stars": 19,
-      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
+      "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -4120,7 +4103,7 @@
       "checksum": "55195ccb02fbdbfa002e9188b0eff72d7d2e6de6c7a1c91666f88c6c9ff0d6c0",
       "author": "FGGstore",
       "stars": 16,
-      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
+      "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {
       "id": "fgg-unpack",
@@ -4138,7 +4121,7 @@
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff",
       "author": "FGGstore",
       "stars": 2,
-      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
+      "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {
       "id": "ps5-linux-loader",
@@ -4282,7 +4265,7 @@
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
       "author": "tsuramatsu1",
       "port": 6971,
-      "stars": 126,
+      "stars": 127,
       "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {
@@ -4338,7 +4321,7 @@
       "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b",
       "author": "juma-sayeh",
       "port": 5910,
-      "stars": 301,
+      "stars": 302,
       "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
     },
     {

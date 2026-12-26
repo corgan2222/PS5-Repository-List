@@ -504,14 +504,18 @@
   "payload/zftpd-zftpd-ps4-v1-7-1": "2026-12-01T00:00:00Z",
   "payload/zftpd-zftpd-ps4-v1-7-2": "2026-12-24T23:57:29Z",
   "payload/zftpd-zftpd-ps4-v1-7-3": "2026-12-25T23:44:59Z",
+  "payload/zftpd-zftpd-ps4-v1-8-0": "2026-12-26T04:55:38Z",
   "payload/zftpd-zftpd-ps4-zhttp-v1-7-1": "2026-12-01T00:00:00Z",
   "payload/zftpd-zftpd-ps4-zhttp-v1-7-2": "2026-12-24T23:57:29Z",
   "payload/zftpd-zftpd-ps4-zhttp-v1-7-3": "2026-12-25T23:44:59Z",
+  "payload/zftpd-zftpd-ps4-zhttp-v1-8-0": "2026-12-26T04:55:38Z",
   "payload/zftpd-zftpd-ps5-v1-7-1": "2026-12-01T00:00:00Z",
   "payload/zftpd-zftpd-ps5-v1-7-2": "2026-12-24T23:57:29Z",
   "payload/zftpd-zftpd-ps5-v1-7-3": "2026-12-25T23:44:59Z",
+  "payload/zftpd-zftpd-ps5-v1-8-0": "2026-12-26T04:55:38Z",
   "payload/zftpd-zftpd-ps5-zhttp-v1-7-1": "2026-12-01T00:00:00Z",
   "payload/zftpd-zftpd-ps5-zhttp-v1-7-2": "2026-12-24T23:57:29Z",
   "payload/zftpd-zftpd-ps5-zhttp-v1-7-3": "2026-12-25T23:44:59Z",
+  "payload/zftpd-zftpd-ps5-zhttp-v1-8-0": "2026-12-26T04:55:38Z",
   "payload/zsshd": "2026-12-12T00:29:17Z"
 }

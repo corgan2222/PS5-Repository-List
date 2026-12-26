@@ -1,8 +1,62 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-25T19:36:58Z",
+  "updated": "2026-12-26T04:55:38Z",
   "payloads": [
+    {
+      "id": "poords4-poords4",
+      "name": "PoorDS4 (PoorDS4.elf)",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.1-beta.2",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "16d928f99d5912fa50c22a944a49f882da084fae09299297b30892001b903ed6",
+      "author": "ItsBlurf",
+      "stars": 176,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
+    {
+      "id": "poords4-poords4-status",
+      "name": "PoorDS4 (PoorDS4-status.elf)",
+      "filename": "PoorDS4-status.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.1-beta.2",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "1231a5bb9f61bbe745677c0264e621bea5ee4a0b210892513dbd6e6ef0b73172",
+      "author": "ItsBlurf",
+      "stars": 176,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
+    {
+      "id": "poords4-poords4-stop",
+      "name": "PoorDS4 (PoorDS4-stop.elf)",
+      "filename": "PoorDS4-stop.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.1-beta.2",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08",
+      "author": "ItsBlurf",
+      "stars": 176,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
     {
       "id": "elf-launcher",
       "name": "elf-launcher",
@@ -38,7 +92,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 338,
+      "stars": 339,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -151,7 +205,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 210,
+      "stars": 211,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -204,60 +258,6 @@
           "protocol": "tcp"
         }
       ]
-    },
-    {
-      "id": "poords4-poords4",
-      "name": "PoorDS4 (PoorDS4.elf)",
-      "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
-      "author": "ItsBlurf",
-      "stars": 176,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
-    },
-    {
-      "id": "poords4-poords4-status",
-      "name": "PoorDS4 (PoorDS4-status.elf)",
-      "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "cb20534d803606af93516169217a027048d191e18f8eff584bda97f0215cbe42",
-      "author": "ItsBlurf",
-      "stars": 176,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
-    },
-    {
-      "id": "poords4-poords4-stop",
-      "name": "PoorDS4 (PoorDS4-stop.elf)",
-      "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
-      "author": "ItsBlurf",
-      "stars": 176,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
       "id": "ps5-theme-ps5-theme",
@@ -573,7 +573,7 @@
       "group": "Themes & avatars",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 236,
+      "stars": 237,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -591,7 +591,7 @@
       "group": "Themes & avatars",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 236,
+      "stars": 237,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -650,7 +650,7 @@
       "checksum": "31c8a3479937e310f758d36d87c937c91ae942921fa4645473b3d228a7d88959",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 87,
+      "stars": 88,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1340,7 +1340,7 @@
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
       "stars": 19,
-      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
+      "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {
       "id": "fgg-xsense",
@@ -1358,7 +1358,7 @@
       "checksum": "55195ccb02fbdbfa002e9188b0eff72d7d2e6de6c7a1c91666f88c6c9ff0d6c0",
       "author": "FGGstore",
       "stars": 16,
-      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
+      "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {
       "id": "fgg-unpack",
@@ -1376,7 +1376,7 @@
       "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff",
       "author": "FGGstore",
       "stars": 2,
-      "icon_key": "2790c4f97101ef6633f97d1efbf4588381185895061be37907e51ac089b6f8c5"
+      "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {
       "id": "svtplay",
