@@ -169,20 +169,21 @@
   "v": 2
  },
  "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-macOS.zip": null,
- "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip": {
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/PPSA11453.zip": {
   "kind": "app",
   "title_id": "PPSA11453",
-  "installed_size": 140279625,
+  "installed_size": 151429986,
   "elfs": [
    "PPSA11453/browser-capture.elf",
    "PPSA11453/lapy.elf",
    "PPSA11453/link-receiver.elf",
+   "PPSA11453/pkg-helper.elf",
    "PPSA11453/pkg-installer.elf",
    "PPSA11453/rar-extract.elf",
    "PPSA11453/relauncher.elf"
   ]
  },
- "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/update.zip": null,
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/update.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-Linux.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-macOS.zip": null,
  "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip": {
@@ -322,7 +323,7 @@
   "elfs": []
  },
  "https://github.com/Iswebro/console-shelf-ps5/releases/download/v0.1.1/isShelf-v0.1.1-Source-and-Relink.zip": null,
- "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/BFpilot-0.5.1-source.zip": null,
+ "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/BFpilot-0.5.2-source.zip": null,
  "https://github.com/ItsBlurf/BFplayer/releases/download/v0.1.0-alpha.44/BFplayer-standalone.zip": {
   "kind": "payloads",
   "installed_size": 17984632,
@@ -339,14 +340,14 @@
   ],
   "v": 2
  },
- "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-v0.3.1-beta.2-source.zip": null,
- "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-v0.3.1-beta.2.zip": {
+ "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-v0.3.1-beta.4-source.zip": null,
+ "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-v0.3.1-beta.4.zip": {
   "kind": "payloads",
-  "installed_size": 686161,
+  "installed_size": 707671,
   "elfs": [
-   "PoorDS4-v0.3.1-beta.2/PoorDS4-status.elf",
-   "PoorDS4-v0.3.1-beta.2/PoorDS4-stop.elf",
-   "PoorDS4-v0.3.1-beta.2/PoorDS4.elf"
+   "PoorDS4-v0.3.1-beta.4/PoorDS4-status.elf",
+   "PoorDS4-v0.3.1-beta.4/PoorDS4-stop.elf",
+   "PoorDS4-v0.3.1-beta.4/PoorDS4.elf"
   ],
   "v": 2
  },
@@ -1701,10 +1702,10 @@
   "installed_size": 65872530,
   "elfs": []
  },
- "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0-beta.5/Mortalfin-1.0.0-beta.5.zip": {
+ "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip": {
   "kind": "app",
   "title_id": "PPSA99141",
-  "installed_size": 88356415,
+  "installed_size": 88785739,
   "elfs": []
  },
  "https://github.com/mpereiraesaa/prospero-win/releases/download/v0.3.0/prospero-win-v0.3.0.zip": {
@@ -1856,11 +1857,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-14.0.8-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-14.0.8-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-14.0.8-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-14.0.8-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-FAKE99261-14.0.8.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054652,

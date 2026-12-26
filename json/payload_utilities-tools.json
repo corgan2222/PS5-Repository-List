@@ -1,22 +1,22 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-26T11:29:47Z",
+  "updated": "2026-12-26T17:26:41Z",
   "payloads": [
     {
       "id": "poords4-poords4",
       "name": "PoorDS4 (PoorDS4.elf)",
       "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4.elf",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.1-beta.2",
+      "version": "v0.3.1-beta.4",
       "category": "Utilities & Tools",
       "group": "Controllers",
-      "checksum": "16d928f99d5912fa50c22a944a49f882da084fae09299297b30892001b903ed6",
+      "checksum": "96a71fca6727bab691b8dddbf01a4cc3fabb2d53c772c6e8fb50a8e2667a0e27",
       "author": "ItsBlurf",
       "stars": 177,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
@@ -25,16 +25,16 @@
       "id": "poords4-poords4-status",
       "name": "PoorDS4 (PoorDS4-status.elf)",
       "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-status.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-status.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-status.elf",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.1-beta.2",
+      "version": "v0.3.1-beta.4",
       "category": "Utilities & Tools",
       "group": "Controllers",
-      "checksum": "1231a5bb9f61bbe745677c0264e621bea5ee4a0b210892513dbd6e6ef0b73172",
+      "checksum": "d2517051f0c742bb8da617ce7b9d7b35219483fba3ff342fc37c287cb84361e0",
       "author": "ItsBlurf",
       "stars": 177,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
@@ -43,13 +43,13 @@
       "id": "poords4-poords4-stop",
       "name": "PoorDS4 (PoorDS4-stop.elf)",
       "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-stop.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.2/PoorDS4-stop.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-stop.elf",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.1-beta.2",
+      "version": "v0.3.1-beta.4",
       "category": "Utilities & Tools",
       "group": "Controllers",
       "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08",
@@ -92,7 +92,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 341,
+      "stars": 343,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -186,7 +186,7 @@
       "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 27,
+      "stars": 28,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -205,7 +205,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 213,
+      "stars": 214,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -314,7 +314,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 55,
+      "stars": 56,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -332,7 +332,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 55,
+      "stars": 56,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -392,7 +392,7 @@
       "category": "Utilities & Tools",
       "checksum": "e7d4007c200a4b1f4aa1ba1c7d645eef00444ee9bf4adc52b997c99a8cc02071",
       "author": "abhi245y",
-      "stars": 48,
+      "stars": 50,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -669,7 +669,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 68,
+      "stars": 69,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {

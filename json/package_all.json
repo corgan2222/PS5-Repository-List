@@ -1,8 +1,38 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-26T11:29:47Z",
+  "updated": "2026-12-26T17:26:41Z",
   "packages": [
+    {
+      "id": "blackbox",
+      "name": "blackbox",
+      "kind": "app",
+      "title_id": "PPSA11453",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/PPSA11453.zip",
+      "size": 68857369,
+      "installed_size": 151429986,
+      "elfs": [
+        "PPSA11453/browser-capture.elf",
+        "PPSA11453/lapy.elf",
+        "PPSA11453/link-receiver.elf",
+        "PPSA11453/pkg-helper.elf",
+        "PPSA11453/pkg-installer.elf",
+        "PPSA11453/rar-extract.elf",
+        "PPSA11453/relauncher.elf"
+      ],
+      "source": "https://github.com/D3ATHLY/blackbox/releases",
+      "description": "Homebrew Game & App Package installer for PS5",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.1.9",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "c3a63713aab19c4bb222164d8ae98be4619aed5657eb4f22067602ed65e2dfea",
+      "author": "D3ATHLY",
+      "stars": 1078,
+      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
     {
       "id": "jobeeslair",
       "name": "JobeesLair",
@@ -31,7 +61,7 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 352,
+      "stars": 359,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -54,6 +84,27 @@
       "author": "saschb2b",
       "stars": 65,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "mortalfin",
+      "name": "mortalfin",
+      "kind": "app",
+      "title_id": "PPSA99141",
+      "filename": "Mortalfin-1.0.1.zip",
+      "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip",
+      "size": 41813518,
+      "installed_size": 88785739,
+      "source": "https://github.com/mortaljinx/mortalfin/releases",
+      "description": "Native Jellyfin client for jailbroken PS5 consoles",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.0.1",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "e7e21553d01d8d3fdf256b506f157fdd43a2ea6efa4f0e5f9cc2b527a14ce226",
+      "author": "mortaljinx",
+      "stars": 4,
+      "icon_key": "64cc59af9b64fee46b901a8d1c6aa6226bbc50f26a88933e3faa04104742a73d"
     },
     {
       "id": "pc5-ppsa11018-test",
@@ -179,52 +230,23 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.8.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/PS5Upload-Play-FAKE99261-14.0.8.zip",
-      "size": 19923281,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.10.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip",
+      "size": 19923276,
       "installed_size": 52054652,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.8",
+      "version": "v14.0.10",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "963ecd6c17ade57454fe5554bad2849b101d2087018ed475d7a0bb57b041fcee",
+      "sha256": "912db16c85a6afe89d84c7b55b039a3896ee277c8cf3ba155a440039e02f9bd1",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 1996,
+      "stars": 2014,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
-      "id": "blackbox",
-      "name": "blackbox",
-      "kind": "app",
-      "title_id": "PPSA11453",
-      "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/PPSA11453.zip",
-      "size": 62977584,
-      "installed_size": 140279625,
-      "elfs": [
-        "PPSA11453/browser-capture.elf",
-        "PPSA11453/lapy.elf",
-        "PPSA11453/link-receiver.elf",
-        "PPSA11453/pkg-installer.elf",
-        "PPSA11453/rar-extract.elf",
-        "PPSA11453/relauncher.elf"
-      ],
-      "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "Homebrew Game & App Package installer for PS5",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.1.8",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "adba07d97c3690bf3ce1aa7a9b2da2aa7c67ebe14108d5cbf3f2c8c4047a4306",
-      "author": "D3ATHLY",
-      "stars": 1070,
-      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
       "id": "breeze",
@@ -248,7 +270,7 @@
       "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 71,
+      "stars": 72,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -300,7 +322,7 @@
       "group": "Emulators",
       "sha256": "def825e43bb855b60f2ef680bba9003a7a6b5368f831f51a595c8148c5b8dcda",
       "author": "leolobato",
-      "stars": 1195,
+      "stars": 1199,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -325,7 +347,7 @@
       "category": "Networking & Servers",
       "sha256": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
       "author": "LedyBacer",
-      "stars": 187,
+      "stars": 188,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -417,7 +439,7 @@
       "sha256": "85eb23d88873cddf241b3eda089b3bb92ccc0cb081ad7583a5c70fd1ea816251",
       "author": "s0liton",
       "port": 8780,
-      "stars": 156,
+      "stars": 157,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -473,7 +495,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 674,
+      "stars": 683,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -498,7 +520,7 @@
       "sha256": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 27,
+      "stars": 28,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -524,7 +546,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 949,
+      "stars": 950,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -548,7 +570,7 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 128,
+      "stars": 129,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -596,7 +618,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 213,
+      "stars": 214,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -898,7 +920,7 @@
       "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 102,
+      "stars": 103,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -993,7 +1015,7 @@
       "category": "Utilities & Tools",
       "sha256": "fd8e4ca927354433e2b967d0c5841b985e1f1d9c28db69dbde241539b796b6b5",
       "author": "abhi245y",
-      "stars": 48,
+      "stars": 50,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -1287,7 +1309,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 432,
+      "stars": 433,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1518,7 +1540,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1528,
+      "stars": 1529,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1569,7 +1591,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 484,
+      "stars": 486,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -2301,7 +2323,7 @@
       "group": "Video players",
       "sha256": "dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
       "author": "LoZazaMastro",
-      "stars": 14,
+      "stars": 15,
       "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
@@ -2677,7 +2699,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 80,
+      "stars": 81,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2767,7 +2789,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 53,
+      "stars": 55,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3691,27 +3713,6 @@
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
-      "id": "mortalfin",
-      "name": "mortalfin",
-      "kind": "app",
-      "title_id": "PPSA99141",
-      "filename": "Mortalfin-1.0.0-beta.5.zip",
-      "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.0-beta.5/Mortalfin-1.0.0-beta.5.zip",
-      "size": 41632638,
-      "installed_size": 88356415,
-      "source": "https://github.com/mortaljinx/mortalfin/releases",
-      "description": "Native Jellyfin client for jailbroken PS5 consoles",
-      "last_update": "2026-10-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.0.0-beta.5",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "acaba3bb0d14acbff26a8a66982e1c2727e2fe342d8078e36ecdb69c1e49abfe",
-      "author": "mortaljinx",
-      "stars": 4,
-      "icon_key": "64cc59af9b64fee46b901a8d1c6aa6226bbc50f26a88933e3faa04104742a73d"
-    },
-    {
       "id": "rush2-ps5",
       "name": "rush2-ps5",
       "kind": "app",
@@ -4088,7 +4089,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 843,
+      "stars": 844,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4825,7 +4826,7 @@
       "group": "Fan & cooling",
       "sha256": "6006a16f6862829d2c0a6dcf686e593c717fe3792d838ad79d298aa58d4b3c75",
       "author": "drakmor",
-      "stars": 96,
+      "stars": 97,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
