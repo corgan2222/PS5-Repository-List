@@ -1,8 +1,29 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-25T13:13:55Z",
+  "updated": "2026-12-26T11:29:47Z",
   "payloads": [
+    {
+      "id": "ps5-patchdl",
+      "name": "ps5-patchdl",
+      "filename": "patchdl_0.3.19.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.19",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
+      "author": "knutwurst",
+      "port": 12880,
+      "stars": 507,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
+    },
     {
       "id": "playden-ps5",
       "name": "playden-ps5",
@@ -18,7 +39,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1191,
+      "stars": 1195,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -55,7 +76,7 @@
       "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
       "author": "quer3q",
       "port": 8095,
-      "stars": 727,
+      "stars": 728,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -74,7 +95,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1920,
+      "stars": 1928,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -93,7 +114,7 @@
       "checksum": "1b9074893cf3d2c08d8338946d2dd10f2f5f13f1711cdaa4d20aa53f2fbf304e",
       "author": "gasb07",
       "port": 8765,
-      "stars": 289,
+      "stars": 290,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -115,27 +136,6 @@
       "author": "MisterTemaki",
       "stars": 22,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "ps5-patchdl",
-      "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.18.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "last_update": "2026-12-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.18",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
-      "author": "knutwurst",
-      "port": 12880,
-      "stars": 505,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
     },
     {
       "id": "alembic",
@@ -208,7 +208,7 @@
       "group": "Emulators",
       "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
       "author": "MisterTemaki",
-      "stars": 68,
+      "stars": 69,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -244,7 +244,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 41,
+      "stars": 42,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -262,7 +262,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1770,
+      "stars": 1774,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -280,7 +280,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1770,
+      "stars": 1774,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -298,7 +298,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1770,
+      "stars": 1774,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -693,7 +693,7 @@
       "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
       "author": "Loopayeh",
       "port": 12800,
-      "stars": 277,
+      "stars": 278,
       "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
@@ -712,7 +712,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 235,
+      "stars": 236,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },

@@ -1,8 +1,25 @@
 {
   "name": "PS5 Payloads - Loaders",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-26T04:55:38Z",
+  "updated": "2026-12-26T11:29:47Z",
   "payloads": [
+    {
+      "id": "ps5-cachyos",
+      "name": "PS5-CachyOS",
+      "filename": "ps5-linux-loader-badfe48.elf",
+      "url": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-26/ps5-linux-loader-badfe48.elf",
+      "source": "https://github.com/abrocoma/PS5-CachyOS/releases",
+      "source_direct": "https://github.com/abrocoma/PS5-CachyOS/releases/download/image-2026-12-26/ps5-linux-loader-badfe48.elf",
+      "description": "Ready-to-flash CachyOS image for jailbroken PS5: SteamOS-style Gaming Mode, 1440p 144 Hz, HDR, FreeSync",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "image-2026-12-26",
+      "category": "Loaders",
+      "checksum": "779b341d3697526db6efb2ddc78212daa04d86694096eb86b9855f9b732c4ee3",
+      "author": "abrocoma",
+      "stars": 131,
+      "icon_key": "0d1104152e323fafacca123beb7bcc68eb4d3f667037a80c66b5e94837246ed4"
+    },
     {
       "id": "wk-store-wk-autoloader-v1-2-8",
       "name": "wk-store (WK_Autoloader_V1.2.8.elf)",
@@ -17,7 +34,7 @@
       "category": "Loaders",
       "checksum": "609bfaeeab4185ddd430e18400df4f2291f257b3ca7a49ec1587d63eda82b5a7",
       "author": "X-F1REBALL-X",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -34,7 +51,7 @@
       "category": "Loaders",
       "checksum": "0acead7b00b1b66df2c0de684c84a8d74ac096fd4033b388067eb0042c9bc172",
       "author": "X-F1REBALL-X",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -51,7 +68,7 @@
       "category": "Loaders",
       "checksum": "23bf9d4840b1fd84ad5af77ed988e6107dfcfb07d391737476885f20d7cf87b0",
       "author": "X-F1REBALL-X",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -87,7 +104,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2152,
+      "stars": 2154,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
