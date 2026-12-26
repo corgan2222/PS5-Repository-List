@@ -340,17 +340,6 @@
   ],
   "v": 2
  },
- "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-v0.3.1-beta.4-source.zip": null,
- "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-v0.3.1-beta.4.zip": {
-  "kind": "payloads",
-  "installed_size": 707671,
-  "elfs": [
-   "PoorDS4-v0.3.1-beta.4/PoorDS4-status.elf",
-   "PoorDS4-v0.3.1-beta.4/PoorDS4-stop.elf",
-   "PoorDS4-v0.3.1-beta.4/PoorDS4.elf"
-  ],
-  "v": 2
- },
  "https://github.com/JVK3R/JobeesLair/releases/download/v1.0.0/update.zip": {
   "kind": "app",
   "title_id": "PPSA99471",
@@ -695,17 +684,20 @@
   "installed_size": 177531759,
   "elfs": []
  },
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-macos-universal.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-ps5-PPSA99020.zip": {
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-macos-universal.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip": {
   "kind": "app",
   "title_id": "PPSA99020",
-  "installed_size": 258969441,
+  "installed_size": 485095939,
   "elfs": [
    "PPSA99020/disc-helper.elf"
   ]
  },
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-tool-windows-x86_64.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-windows-x86_64.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-tool-windows-x86_64.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64-older-cpus.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64-v3.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64-v4.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64.zip": null,
  "https://github.com/Shabbypenguin/PokeMMO-Prospero/releases/download/v1.0.7/PPSA98001.zip": {
   "kind": "app",
   "title_id": "PPSA98001",
@@ -1032,19 +1024,6 @@
    "PPSA99581/payloads/ps5-exporter.elf"
   ]
  },
- "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip": {
-  "kind": "app",
-  "title_id": "PPSA99072",
-  "installed_size": 90027346,
-  "elfs": [
-   "PPSA99072/assets/controller-audio.elf",
-   "PPSA99072/assets/dcord-capture.elf",
-   "PPSA99072/assets/dcord-overlay-restart.elf",
-   "PPSA99072/assets/dcord-overlay.elf",
-   "PPSA99072/assets/dcord.elf",
-   "PPSA99072/assets/ps5-discord.elf"
-  ]
- },
  "https://github.com/abhi245y/spot5/releases/download/v1.1.0/PPSA99061.zip": {
   "kind": "app",
   "title_id": "PPSA99061",
@@ -1111,19 +1090,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 924103991,
+  "installed_size": 924422440,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 36297762,
+  "installed_size": 101121764,
   "elfs": [
    "PPSA11018/lapy.elf"
   ]
@@ -1639,12 +1618,12 @@
   "installed_size": 102364229,
   "elfs": []
  },
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/PS5Suite-Linux-ARM32.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/PS5Suite-Linux-ARM64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/PS5Suite-Linux-x64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/PS5Suite-Windows-ARM64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/PS5Suite-macOS-ARM64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/PS5Suite-macOS-x64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-Linux-ARM32.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-Linux-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-Linux-x64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-Windows-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-macOS-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-macOS-x64.zip": null,
  "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip": {
   "kind": "app",
   "title_id": "PPSA99874",

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-26T17:26:41Z",
+  "updated": "2026-12-26T21:29:28Z",
   "packages": [
     {
       "id": "blackbox",
@@ -30,7 +30,7 @@
       "group": "Free shops",
       "sha256": "c3a63713aab19c4bb222164d8ae98be4619aed5657eb4f22067602ed65e2dfea",
       "author": "D3ATHLY",
-      "stars": 1078,
+      "stars": 1091,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -61,7 +61,7 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 359,
+      "stars": 361,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -112,9 +112,9 @@
       "kind": "app",
       "title_id": "PPSA11018",
       "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test2/PPSA11018-test.zip",
-      "size": 321445062,
-      "installed_size": 924103991,
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-test.zip",
+      "size": 321520491,
+      "installed_size": 924422440,
       "elfs": [
         "PPSA11018/lapy.elf",
         "PPSA11018/pc5child.elf"
@@ -123,10 +123,10 @@
       "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
       "last_update": "2026-12-26",
       "added": "2026-12-13T12:03:24Z",
-      "version": "v2.7.3-test2",
+      "version": "v2.7.3-test5",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "a9235418778cf910329166a4a421b5b17d0e17f9c335c97f4bfa771ecd44d021",
+      "sha256": "b2942f131645bf39d6f244e5e086e73271ad58481904589030fa857bdd0261d3",
       "author": "bornaradusin",
       "stars": 257,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
@@ -154,7 +154,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 141,
+      "stars": 143,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -178,7 +178,7 @@
       "group": "Themes & avatars",
       "sha256": "6b2a10075582147f9480f3c333cebdf9207184560459138d02ca980198fc0dfc",
       "author": "Darkatek7",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -245,8 +245,32 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2014,
+      "stars": 2027,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "second-coat-london",
+      "name": "second-coat-london",
+      "kind": "app",
+      "title_id": "PPSA99020",
+      "filename": "getaway-ps5-PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip",
+      "size": 382289106,
+      "installed_size": 485095939,
+      "elfs": [
+        "PPSA99020/disc-helper.elf"
+      ],
+      "source": "https://github.com/SecondCoat/second-coat-london/releases",
+      "description": "A new and free engine for the game The Getaway (PS2)",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.7.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
+      "author": "SecondCoat",
+      "stars": 58,
+      "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
       "id": "breeze",
@@ -322,7 +346,7 @@
       "group": "Emulators",
       "sha256": "def825e43bb855b60f2ef680bba9003a7a6b5368f831f51a595c8148c5b8dcda",
       "author": "leolobato",
-      "stars": 1199,
+      "stars": 1201,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -495,7 +519,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 683,
+      "stars": 697,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -593,7 +617,7 @@
       "category": "Games",
       "sha256": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
       "author": "elripalda",
-      "stars": 272,
+      "stars": 273,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -618,7 +642,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 214,
+      "stars": 215,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -643,7 +667,7 @@
       "group": "Emulators",
       "sha256": "1f7fa07ca78808962f6c92f7d419f2c9bb85f5d96dd99785b26c0f3821706305",
       "author": "Press5elect",
-      "stars": 43,
+      "stars": 44,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -851,7 +875,7 @@
       "sha256": "5d1e401f0f5f16a6959396b14f1155701a572f3d653f060a4e47fb0a1c895abf",
       "author": "ThatGuyKalvin",
       "port": 8888,
-      "stars": 92,
+      "stars": 93,
       "icon_key": "7e513b1d1b43d20a2b6b4ea361275f44d238f81e2ebe50e56c8f676793da8ed0"
     },
     {
@@ -920,7 +944,7 @@
       "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 103,
+      "stars": 104,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -989,34 +1013,6 @@
       "author": "dragonscales123",
       "stars": 4,
       "icon_key": "f2681e56af5bc8475a2eafe3384347fc4f71f886d51a5fc66178e2ecf1a01834"
-    },
-    {
-      "id": "dcord",
-      "name": "dcord",
-      "kind": "app",
-      "title_id": "PPSA99072",
-      "filename": "dcord-0.8.3-alpha.zip",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-0.8.3-alpha.zip",
-      "size": 39712095,
-      "installed_size": 90027346,
-      "elfs": [
-        "PPSA99072/assets/controller-audio.elf",
-        "PPSA99072/assets/dcord-capture.elf",
-        "PPSA99072/assets/dcord-overlay-restart.elf",
-        "PPSA99072/assets/dcord-overlay.elf",
-        "PPSA99072/assets/dcord.elf",
-        "PPSA99072/assets/ps5-discord.elf"
-      ],
-      "source": "https://github.com/abhi245y/dcord/releases",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
-      "last_update": "2026-12-10",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.3-alpha",
-      "category": "Utilities & Tools",
-      "sha256": "fd8e4ca927354433e2b967d0c5841b985e1f1d9c28db69dbde241539b796b6b5",
-      "author": "abhi245y",
-      "stars": 50,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "chiral-ftp",
@@ -1160,30 +1156,6 @@
       "author": "Oliv3rmoon",
       "stars": 16,
       "icon_key": "f4d021d4d5ffac61c4085f581399f24896029e53c14fb94c533044870325495e"
-    },
-    {
-      "id": "second-coat-london",
-      "name": "second-coat-london",
-      "kind": "app",
-      "title_id": "PPSA99020",
-      "filename": "getaway-ps5-PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.6.3/getaway-ps5-PPSA99020.zip",
-      "size": 185346444,
-      "installed_size": 258969441,
-      "elfs": [
-        "PPSA99020/disc-helper.elf"
-      ],
-      "source": "https://github.com/SecondCoat/second-coat-london/releases",
-      "description": "A new and free engine for the game The Getaway (PS2)",
-      "last_update": "2026-12-03",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.6.3",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "a23072f726919a178142cb1924dc74afd61e26e4d8f1366f25fa934a9c6f845f",
-      "author": "SecondCoat",
-      "stars": 58,
-      "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
       "id": "onix-hub",
@@ -1443,7 +1415,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 493,
+      "stars": 494,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1540,7 +1512,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1529,
+      "stars": 1530,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1591,7 +1563,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 486,
+      "stars": 488,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1678,7 +1650,7 @@
       "group": "Emulators",
       "sha256": "0e0da671d1d9d41b8e9c2a51ed72ddd9262bac113abaa8eab2585569550e1563",
       "author": "ZiZc3",
-      "stars": 226,
+      "stars": 227,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2699,7 +2671,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 81,
+      "stars": 82,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -3271,7 +3243,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 437,
+      "stars": 441,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -4156,7 +4128,7 @@
       "sha256": "7647ecb8d2bff4694509be97acbedc515e615a3146bc41afd713637fa6204111",
       "author": "rodri0x",
       "port": 6880,
-      "stars": 4,
+      "stars": 5,
       "icon_key": "f06350effc0e0395fccc277ec0781364db6ae65805680384392ca076d457b33a"
     },
     {

@@ -1,61 +1,56 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-26T17:26:41Z",
+  "updated": "2026-12-26T21:29:28Z",
   "payloads": [
     {
-      "id": "poords4-poords4",
-      "name": "PoorDS4 (PoorDS4.elf)",
+      "id": "poords4",
+      "name": "PoorDS4",
       "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
       "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.1-beta.4",
+      "added": "2026-12-26T21:29:28Z",
+      "version": "v0.3.1-beta.6",
       "category": "Utilities & Tools",
       "group": "Controllers",
-      "checksum": "96a71fca6727bab691b8dddbf01a4cc3fabb2d53c772c6e8fb50a8e2667a0e27",
+      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0",
       "author": "ItsBlurf",
-      "stars": 177,
+      "stars": 181,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
-      "id": "poords4-poords4-status",
-      "name": "PoorDS4 (PoorDS4-status.elf)",
-      "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-status.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-status.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
+      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.1-beta.4",
+      "version": "v8.2.2",
       "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "d2517051f0c742bb8da617ce7b9d7b35219483fba3ff342fc37c287cb84361e0",
-      "author": "ItsBlurf",
-      "stars": 177,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
-    },
-    {
-      "id": "poords4-poords4-stop",
-      "name": "PoorDS4 (PoorDS4-stop.elf)",
-      "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-stop.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.4/PoorDS4-stop.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.1-beta.4",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "dae47fcccedc9498b6080c4cb1d5960f4e7a972a0da1caa848cb98433372ec08",
-      "author": "ItsBlurf",
-      "stars": 177,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+      "group": "PC apps",
+      "checksum": "6b6611e9d3c7cbee3e970d413962e83567609d3bdbdcc5ba786f473c31e72afa",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 119,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
     },
     {
       "id": "elf-launcher",
@@ -92,7 +87,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 343,
+      "stars": 345,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -205,7 +200,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 214,
+      "stars": 215,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -227,37 +222,6 @@
       "author": "MisterTemaki",
       "stars": 14,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
-      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
-      "last_update": "2026-12-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.2.0",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "ed8cc3213c2a1ad63c22dcbe65bef69a26fd071d76774a61cdc2f0378bf88ea6",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 119,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "ps5-theme-ps5-theme",
@@ -377,23 +341,6 @@
           "name": "screenshots and videos"
         }
       ]
-    },
-    {
-      "id": "dcord",
-      "name": "dcord",
-      "filename": "dcord-installer.elf",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf",
-      "source": "https://github.com/abhi245y/dcord/releases",
-      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.8.3-alpha/dcord-installer.elf",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
-      "last_update": "2026-12-10",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.3-alpha",
-      "category": "Utilities & Tools",
-      "checksum": "e7d4007c200a4b1f4aa1ba1c7d645eef00444ee9bf4adc52b997c99a8cc02071",
-      "author": "abhi245y",
-      "stars": 50,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "octet-octet-2-2-0",
@@ -573,7 +520,7 @@
       "group": "Themes & avatars",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 237,
+      "stars": 238,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -591,7 +538,7 @@
       "group": "Themes & avatars",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 237,
+      "stars": 238,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
