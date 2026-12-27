@@ -17,7 +17,7 @@
       "category": "Loaders",
       "checksum": "609bfaeeab4185ddd430e18400df4f2291f257b3ca7a49ec1587d63eda82b5a7",
       "author": "X-F1REBALL-X",
-      "stars": 61,
+      "stars": 62,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -34,7 +34,7 @@
       "category": "Loaders",
       "checksum": "0acead7b00b1b66df2c0de684c84a8d74ac096fd4033b388067eb0042c9bc172",
       "author": "X-F1REBALL-X",
-      "stars": 61,
+      "stars": 62,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -51,7 +51,7 @@
       "category": "Loaders",
       "checksum": "23bf9d4840b1fd84ad5af77ed988e6107dfcfb07d391737476885f20d7cf87b0",
       "author": "X-F1REBALL-X",
-      "stars": 61,
+      "stars": 62,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -87,7 +87,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2163,
+      "stars": 2166,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"

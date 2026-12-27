@@ -1,8 +1,28 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-27T01:15:22Z",
+  "updated": "2026-12-27T08:22:11Z",
   "payloads": [
+    {
+      "id": "ps5-ezremote-client",
+      "name": "ps5-ezremote-client",
+      "filename": "ezRemote-Loader-1.04.elf",
+      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.26/ezRemote-Loader-1.04.elf",
+      "source": "https://github.com/cy33hc/ps5-ezremote-client/releases",
+      "source_direct": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.26/ezRemote-Loader-1.04.elf",
+      "description": "",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.26",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3",
+      "author": "cy33hc",
+      "port": 6701,
+      "stars": 90,
+      "fw_max": 1422,
+      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
+    },
     {
       "id": "zftpd-zftpd-ps4-v1-9-0-beta-2",
       "name": "zftpd (zftpd-ps4-v1.9.0-beta.2.elf)",
@@ -20,7 +40,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 168,
+      "stars": 169,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -40,7 +60,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 168,
+      "stars": 169,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -60,7 +80,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 168,
+      "stars": 169,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -80,7 +100,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 168,
+      "stars": 169,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -100,7 +120,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2046,
+      "stars": 2066,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -165,7 +185,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 203,
+      "stars": 204,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -185,7 +205,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 203,
+      "stars": 204,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -205,7 +225,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 857,
+      "stars": 869,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -227,30 +247,10 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 857,
+      "stars": 869,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
-    },
-    {
-      "id": "ps5-ezremote-client",
-      "name": "ps5-ezremote-client",
-      "filename": "ezRemote-Loader-1.04.elf",
-      "url": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.25/ezRemote-Loader-1.04.elf",
-      "source": "https://github.com/cy33hc/ps5-ezremote-client/releases",
-      "source_direct": "https://github.com/cy33hc/ps5-ezremote-client/releases/download/2.25/ezRemote-Loader-1.04.elf",
-      "description": "",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.25",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3",
-      "author": "cy33hc",
-      "port": 6701,
-      "stars": 90,
-      "fw_max": 1422,
-      "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
       "id": "ftpsrv-ftpsrv-ps5-install",
@@ -269,7 +269,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 291,
+      "stars": 294,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -289,7 +289,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 291,
+      "stars": 294,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -309,7 +309,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 291,
+      "stars": 294,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -576,7 +576,7 @@
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
       "port": 8080,
-      "stars": 237,
+      "stars": 238,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {

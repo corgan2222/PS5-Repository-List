@@ -1,8 +1,79 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-27T01:15:22Z",
+  "updated": "2026-12-27T08:22:11Z",
   "packages": [
+    {
+      "id": "dcord",
+      "name": "dcord",
+      "kind": "app",
+      "title_id": "PPSA99072",
+      "filename": "dcord-app-v0.9.1.zip",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-app-v0.9.1.zip",
+      "size": 70152813,
+      "installed_size": 131944218,
+      "elfs": [
+        "PPSA99072/assets/controller-audio.elf",
+        "PPSA99072/assets/dcord-capture.elf",
+        "PPSA99072/assets/dcord-control-center.elf",
+        "PPSA99072/assets/dcord-overlay-restart.elf",
+        "PPSA99072/assets/dcord-overlay.elf",
+        "PPSA99072/assets/dcord.elf",
+        "PPSA99072/assets/ps5-discord.elf"
+      ],
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.1",
+      "category": "Utilities & Tools",
+      "sha256": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
+      "author": "abhi245y",
+      "stars": 52,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
+      "id": "mega-man-battle-network-cyberworld-endless",
+      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "kind": "app",
+      "title_id": "CWEN00001",
+      "filename": "cyberworld-endless-ps5.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.2/cyberworld-endless-ps5.zip",
+      "size": 8620547,
+      "installed_size": 19973880,
+      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.30.2",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "faf7577b5ccd623c6c22d94cf98a7146f4f6c417a09e82ccf48c4469044ff69c",
+      "author": "saschb2b",
+      "stars": 65,
+      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "unofficial-stremio-ps5-port",
+      "name": "unofficial-stremio-ps5-port",
+      "kind": "app",
+      "title_id": "PPSA77711",
+      "filename": "PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip",
+      "size": 31026547,
+      "installed_size": 90019516,
+      "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
+      "description": "Unofficial Stremio client for the PS5",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T08:22:11Z",
+      "version": "v1.3.1",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "dea6602c469fceca4c4a52bc08695312b70a21e73cd5f3bc908a12e4dbbc3a4c",
+      "author": "Sp9nky",
+      "stars": 105,
+      "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
+    },
     {
       "id": "blackbox",
       "name": "blackbox",
@@ -30,37 +101,8 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1105,
+      "stars": 1112,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
-    },
-    {
-      "id": "dcord",
-      "name": "dcord",
-      "kind": "app",
-      "title_id": "PPSA99072",
-      "filename": "dcord-app-v0.9.0-rc.1.zip",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-app-v0.9.0-rc.1.zip",
-      "size": 70144291,
-      "installed_size": 131918911,
-      "elfs": [
-        "PPSA99072/assets/controller-audio.elf",
-        "PPSA99072/assets/dcord-capture.elf",
-        "PPSA99072/assets/dcord-control-center.elf",
-        "PPSA99072/assets/dcord-overlay-restart.elf",
-        "PPSA99072/assets/dcord-overlay.elf",
-        "PPSA99072/assets/dcord.elf",
-        "PPSA99072/assets/ps5-discord.elf"
-      ],
-      "source": "https://github.com/abhi245y/dcord/releases",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9.0-rc.1",
-      "category": "Utilities & Tools",
-      "sha256": "4369b00b18b66437dd27449bc6074b07f63a98abe8ad758acdad112f29fa247e",
-      "author": "abhi245y",
-      "stars": 50,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "jobeeslair",
@@ -90,29 +132,8 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 363,
+      "stars": 368,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
-    },
-    {
-      "id": "mega-man-battle-network-cyberworld-endless",
-      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
-      "kind": "app",
-      "title_id": "CWEN00001",
-      "filename": "cyberworld-endless-ps5.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless-ps5.zip",
-      "size": 8611849,
-      "installed_size": 19964104,
-      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
-      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.30.1",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "872f6759654f8e514f86a71fa9fa5c3330c72353fad782aece6a6b62b1516ef1",
-      "author": "saschb2b",
-      "stars": 65,
-      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
       "id": "mortalfin",
@@ -183,7 +204,7 @@
       "group": "Emulators",
       "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
       "author": "leolobato",
-      "stars": 1203,
+      "stars": 1210,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -209,7 +230,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 143,
+      "stars": 145,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -233,7 +254,7 @@
       "group": "Themes & avatars",
       "sha256": "6b2a10075582147f9480f3c333cebdf9207184560459138d02ca980198fc0dfc",
       "author": "Darkatek7",
-      "stars": 25,
+      "stars": 26,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -300,7 +321,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2046,
+      "stars": 2066,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -324,7 +345,7 @@
       "group": "Recomp ports",
       "sha256": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
       "author": "SecondCoat",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -548,7 +569,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 705,
+      "stars": 723,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -573,7 +594,7 @@
       "sha256": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 28,
+      "stars": 29,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -599,7 +620,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 950,
+      "stars": 951,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -878,7 +899,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 75,
+      "stars": 76,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1067,7 +1088,7 @@
       "author": "Herbrax",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 25,
+      "stars": 24,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
@@ -1238,7 +1259,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 175,
+      "stars": 177,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1541,7 +1562,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1530,
+      "stars": 1531,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1592,7 +1613,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 488,
+      "stars": 490,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1890,7 +1911,7 @@
       "group": "Recomp ports",
       "sha256": "1599e55076afe4cee55a364325df769ae304b3770f49d68e4c60df34a7fcc382",
       "author": "lavavex",
-      "stars": 9,
+      "stars": 8,
       "icon_key": "5da3f09ee2f02bb600f826d49764513a6bf412df50f0c737d5a062f47e250e47"
     },
     {
@@ -2278,7 +2299,7 @@
       "group": "Game dumps",
       "sha256": "79f232e2067d6ff54ffc0a6758608c5220ae559d4b4c708d2ea8ae6a439dccb5",
       "author": "desstannsoftware",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "85f641a52c3efe199bbc4ca36b794b5abbdc663571ed5367a62d14df1f8d51c9"
     },
     {
@@ -2700,7 +2721,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 82,
+      "stars": 83,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -3272,7 +3293,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 441,
+      "stars": 440,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3624,6 +3645,31 @@
       "author": "TheRealRetro",
       "stars": 38,
       "icon_key": "6905cda65f4e545a42f07770f6a8058aaa7c4ade91aaa6c09ce8df74e2f4ddf2"
+    },
+    {
+      "id": "swordpdf-prosperoeden",
+      "name": "ProsperoEden",
+      "kind": "app",
+      "title_id": "PPSA99008",
+      "filename": "ProsperoEden-v1.005.000.zip",
+      "url": "https://github.com/Swordpdf/ProsperoEden/releases/download/v1.005.000/ProsperoEden-v1.005.000.zip",
+      "size": 42651073,
+      "installed_size": 124493925,
+      "elfs": [
+        "PPSA99008/lapy.elf",
+        "PPSA99008/self-updater.elf"
+      ],
+      "source": "https://github.com/Swordpdf/ProsperoEden/releases",
+      "description": "Experimental Eden port for PS5",
+      "last_update": "2026-10-18",
+      "added": "2026-12-27T08:22:11Z",
+      "version": "v1.005.000",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
+      "author": "Swordpdf",
+      "stars": 1,
+      "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
       "id": "ps5lm-plus",
