@@ -1,8 +1,25 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-26T21:29:28Z",
+  "updated": "2026-12-27T01:15:22Z",
   "payloads": [
+    {
+      "id": "dcord",
+      "name": "dcord",
+      "filename": "dcord-installer.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-installer.elf",
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-installer.elf",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.0-rc.1",
+      "category": "Utilities & Tools",
+      "checksum": "948a97df48aecd4e89d1c1868bba4e75b07111404f64a704d9b2bf2fc6d16e82",
+      "author": "abhi245y",
+      "stars": 50,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
     {
       "id": "poords4",
       "name": "PoorDS4",
@@ -18,7 +35,7 @@
       "group": "Controllers",
       "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0",
       "author": "ItsBlurf",
-      "stars": 181,
+      "stars": 182,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -37,7 +54,7 @@
       "checksum": "6b6611e9d3c7cbee3e970d413962e83567609d3bdbdcc5ba786f473c31e72afa",
       "author": "manos555555",
       "port": 17382,
-      "stars": 119,
+      "stars": 120,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
       "ports": [
         {
@@ -838,7 +855,7 @@
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
       "port": 7788,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {

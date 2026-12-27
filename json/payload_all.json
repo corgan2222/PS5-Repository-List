@@ -1,8 +1,88 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-26T21:29:28Z",
+  "updated": "2026-12-27T01:15:22Z",
   "payloads": [
+    {
+      "id": "zftpd-zftpd-ps4-v1-9-0-beta-2",
+      "name": "zftpd (zftpd-ps4-v1.9.0-beta.2.elf)",
+      "filename": "zftpd-ps4-v1.9.0-beta.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps4-v1.9.0-beta.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps4-v1.9.0-beta.2.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T01:15:22Z",
+      "version": "v1.9.0-beta.2",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "231e48651a011476c8133953abc92e76622d52a63c1de6282782443b8cecc956",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 168,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps4-zhttp-v1-9-0-beta-2",
+      "name": "zftpd (zftpd-ps4-zhttp-v1.9.0-beta.2.elf)",
+      "filename": "zftpd-ps4-zhttp-v1.9.0-beta.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps4-zhttp-v1.9.0-beta.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps4-zhttp-v1.9.0-beta.2.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T01:15:22Z",
+      "version": "v1.9.0-beta.2",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "763026b42e909029592be5392f4d712928a34299855b7d6124f4a5b093f05e3f",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 168,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps5-v1-9-0-beta-2",
+      "name": "zftpd (zftpd-ps5-v1.9.0-beta.2.elf)",
+      "filename": "zftpd-ps5-v1.9.0-beta.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-v1.9.0-beta.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-v1.9.0-beta.2.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T01:15:22Z",
+      "version": "v1.9.0-beta.2",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "15d83a5bfad3c1cf54b8cbcf6a22da2c6ddeeb2f2b6a672c720f8cf15243a575",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 168,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
+    {
+      "id": "zftpd-zftpd-ps5-zhttp-v1-9-0-beta-2",
+      "name": "zftpd (zftpd-ps5-zhttp-v1.9.0-beta.2.elf)",
+      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-zhttp-v1.9.0-beta.2.elf",
+      "source": "https://github.com/seregonwar/zftpd/releases",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps5-zhttp-v1.9.0-beta.2.elf",
+      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T01:15:22Z",
+      "version": "v1.9.0-beta.2",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "f8dc639245e8decf95f3e2f625f608a6e0d67f6451bd6361c06a43545025eb41",
+      "author": "seregonwar",
+      "port": 2121,
+      "port_protocol": "ftp",
+      "stars": 168,
+      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+    },
     {
       "id": "bfpilot",
       "name": "BFpilot",
@@ -23,6 +103,77 @@
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
+      "id": "dcord",
+      "name": "dcord",
+      "filename": "dcord-installer.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-installer.elf",
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-installer.elf",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.0-rc.1",
+      "category": "Utilities & Tools",
+      "checksum": "948a97df48aecd4e89d1c1868bba4e75b07111404f64a704d9b2bf2fc6d16e82",
+      "author": "abhi245y",
+      "stars": 50,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
+      "id": "kstuff-ng-kstuff",
+      "name": "kstuff-ng (kstuff.elf)",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "description": "",
+      "last_update": "2026-12-26",
+      "added": "2026-12-27T01:15:22Z",
+      "version": "v1.06",
+      "category": "System & Jailbreak",
+      "group": "kstuff",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "author": "EchoStretch",
+      "stars": 1884,
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
+      "id": "kstuff-ng-kstuff-14xx",
+      "name": "kstuff-ng (kstuff-14xx.elf)",
+      "filename": "kstuff-14xx.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "description": "",
+      "last_update": "2026-12-26",
+      "added": "2026-12-27T01:15:22Z",
+      "version": "v1.06",
+      "category": "System & Jailbreak",
+      "group": "kstuff",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+      "author": "EchoStretch",
+      "stars": 1884,
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-15T16:27:16Z",
+      "version": "v0.14.0",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "stars": 1203,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "poords4",
       "name": "PoorDS4",
       "filename": "PoorDS4.elf",
@@ -37,7 +188,7 @@
       "group": "Controllers",
       "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0",
       "author": "ItsBlurf",
-      "stars": 181,
+      "stars": 182,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -77,7 +228,7 @@
       "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 515,
+      "stars": 517,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -98,7 +249,7 @@
       "checksum": "6b6611e9d3c7cbee3e970d413962e83567609d3bdbdcc5ba786f473c31e72afa",
       "author": "manos555555",
       "port": 17382,
-      "stars": 119,
+      "stars": 120,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
       "ports": [
         {
@@ -130,7 +281,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2027,
+      "stars": 2046,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -143,84 +294,21 @@
       ]
     },
     {
-      "id": "zftpd-zftpd-ps4-v1-9-0-beta",
-      "name": "zftpd (zftpd-ps4-v1.9.0-beta.elf)",
-      "filename": "zftpd-ps4-v1.9.0-beta.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps4-v1.9.0-beta.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps4-v1.9.0-beta.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "last_update": "2026-12-26",
-      "added": "2026-12-26T17:26:41Z",
-      "version": "v1.9.0-beta",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "8f195d570e82db37d896b46dadd3a642fb2f7485688122ee836a580cdb1f9ccb",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 168,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps4-zhttp-v1-9-0-beta",
-      "name": "zftpd (zftpd-ps4-zhttp-v1.9.0-beta.elf)",
-      "filename": "zftpd-ps4-zhttp-v1.9.0-beta.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps4-zhttp-v1.9.0-beta.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps4-zhttp-v1.9.0-beta.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-26",
-      "added": "2026-12-26T17:26:41Z",
-      "version": "v1.9.0-beta",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "b1c803fc0f96f99366f7b76b8cd53bb8c86b5c600f0916b2cef8e42b627722f8",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 168,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps5-v1-9-0-beta",
-      "name": "zftpd (zftpd-ps5-v1.9.0-beta.elf)",
-      "filename": "zftpd-ps5-v1.9.0-beta.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-v1.9.0-beta.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-26",
-      "added": "2026-12-26T17:26:41Z",
-      "version": "v1.9.0-beta",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 168,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-    },
-    {
-      "id": "zftpd-zftpd-ps5-zhttp-v1-9-0-beta",
-      "name": "zftpd (zftpd-ps5-zhttp-v1.9.0-beta.elf)",
-      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "last_update": "2026-12-26",
-      "added": "2026-12-26T17:26:41Z",
-      "version": "v1.9.0-beta",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382",
-      "author": "seregonwar",
-      "port": 2121,
-      "port_protocol": "ftp",
-      "stars": 168,
-      "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.4.4",
+      "category": "PPSA38500",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "author": "HSgod",
+      "stars": 970,
+      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
       "id": "autokstuff",
@@ -294,7 +382,7 @@
       "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 367,
+      "stars": 370,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -351,24 +439,6 @@
       "port": 6767,
       "stars": 345,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-25",
-      "added": "2026-12-15T16:27:16Z",
-      "version": "v0.14.0-beta.9",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1201,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "ps5-mcp-avcap",
@@ -461,7 +531,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 332,
+      "stars": 335,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -518,23 +588,6 @@
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
-      "id": "vicetuner",
-      "name": "ViceTuner",
-      "filename": "ViceTuner_v2.4.3b.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
-      "source": "https://github.com/HSgod/ViceTuner/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
-      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.4.3b",
-      "category": "PPSA38500",
-      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
-      "author": "HSgod",
-      "stars": 971,
-      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
-    },
-    {
       "id": "wk-store-wk-autoloader-v1-2-8",
       "name": "wk-store (WK_Autoloader_V1.2.8.elf)",
       "filename": "WK_Autoloader_V1.2.8.elf",
@@ -548,7 +601,7 @@
       "category": "Loaders",
       "checksum": "609bfaeeab4185ddd430e18400df4f2291f257b3ca7a49ec1587d63eda82b5a7",
       "author": "X-F1REBALL-X",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -565,7 +618,7 @@
       "category": "Loaders",
       "checksum": "0acead7b00b1b66df2c0de684c84a8d74ac096fd4033b388067eb0042c9bc172",
       "author": "X-F1REBALL-X",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -582,7 +635,7 @@
       "category": "Loaders",
       "checksum": "23bf9d4840b1fd84ad5af77ed988e6107dfcfb07d391737476885f20d7cf87b0",
       "author": "X-F1REBALL-X",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -602,7 +655,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 201,
+      "stars": 203,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -622,7 +675,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 201,
+      "stars": 203,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -642,7 +695,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 849,
+      "stars": 857,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -664,7 +717,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 849,
+      "stars": 857,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -741,7 +794,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 715,
+      "stars": 716,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -781,7 +834,7 @@
       "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
       "author": "quer3q",
       "port": 8095,
-      "stars": 730,
+      "stars": 731,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -800,7 +853,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1948,
+      "stars": 1961,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -819,7 +872,7 @@
       "checksum": "1b9074893cf3d2c08d8338946d2dd10f2f5f13f1711cdaa4d20aa53f2fbf304e",
       "author": "gasb07",
       "port": 8765,
-      "stars": 293,
+      "stars": 294,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -840,7 +893,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 504,
+      "stars": 506,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -859,7 +912,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 504,
+      "stars": 506,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -930,7 +983,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 982,
+      "stars": 984,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -947,7 +1000,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 982,
+      "stars": 984,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -985,7 +1038,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 789,
+      "stars": 790,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -1046,26 +1099,8 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 292,
+      "stars": 291,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
-    },
-    {
-      "id": "kstuff-ng",
-      "name": "kstuff-ng",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
-      "description": "",
-      "last_update": "2026-12-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.05",
-      "category": "System & Jailbreak",
-      "group": "kstuff",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "author": "EchoStretch",
-      "stars": 1819,
-      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "lpz-framegen",
@@ -1083,7 +1118,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 697,
+      "stars": 698,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -1103,7 +1138,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 292,
+      "stars": 291,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1123,7 +1158,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 292,
+      "stars": 291,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1319,7 +1354,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2160,
+      "stars": 2163,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -1413,7 +1448,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1436,
+      "stars": 1437,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1450,7 +1485,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1126,
+      "stars": 1131,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1558,7 +1593,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1786,
+      "stars": 1787,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1576,7 +1611,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1786,
+      "stars": 1787,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1594,7 +1629,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1786,
+      "stars": 1787,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1648,7 +1683,7 @@
       "group": "Servers",
       "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
       "author": "J7mbo",
-      "stars": 70,
+      "stars": 71,
       "icon_key": "d3014478152c67236d3038238856e6aee775b4299e975d344cfa75f1f3b83ff8"
     },
     {
@@ -1857,7 +1892,7 @@
       "author": "ps5-payload-dev",
       "port": 9021,
       "port_protocol": "tcp",
-      "stars": 230,
+      "stars": 231,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -2103,7 +2138,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 271,
+      "stars": 274,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -3071,7 +3106,7 @@
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
       "port": 7788,
-      "stars": 23,
+      "stars": 24,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
@@ -3847,7 +3882,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 238,
+      "stars": 239,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4085,7 +4120,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 705,
+      "stars": 706,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -4910,7 +4945,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 421,
+      "stars": 422,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"

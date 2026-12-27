@@ -169,10 +169,10 @@
   "v": 2
  },
  "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-macOS.zip": null,
- "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/PPSA11453.zip": {
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/PPSA11453.zip": {
   "kind": "app",
   "title_id": "PPSA11453",
-  "installed_size": 151429986,
+  "installed_size": 151492446,
   "elfs": [
    "PPSA11453/browser-capture.elf",
    "PPSA11453/lapy.elf",
@@ -183,7 +183,7 @@
    "PPSA11453/relauncher.elf"
   ]
  },
- "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/update.zip": null,
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/update.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-Linux.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-macOS.zip": null,
  "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip": {
@@ -1024,6 +1024,20 @@
    "PPSA99581/payloads/ps5-exporter.elf"
   ]
  },
+ "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-app-v0.9.0-rc.1.zip": {
+  "kind": "app",
+  "title_id": "PPSA99072",
+  "installed_size": 131918911,
+  "elfs": [
+   "PPSA99072/assets/controller-audio.elf",
+   "PPSA99072/assets/dcord-capture.elf",
+   "PPSA99072/assets/dcord-control-center.elf",
+   "PPSA99072/assets/dcord-overlay-restart.elf",
+   "PPSA99072/assets/dcord-overlay.elf",
+   "PPSA99072/assets/dcord.elf",
+   "PPSA99072/assets/ps5-discord.elf"
+  ]
+ },
  "https://github.com/abhi245y/spot5/releases/download/v1.1.0/PPSA99061.zip": {
   "kind": "app",
   "title_id": "PPSA99061",
@@ -1594,12 +1608,12 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/playden-kit-0.51.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/playden-ps5-0.14.0-beta.9.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/Playden-USB-Studio-win-x64.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-kit-0.51.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-ps5-0.14.0.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141282878,
+  "installed_size": 141290987,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",

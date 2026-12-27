@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-26T21:29:28Z",
+  "updated": "2026-12-27T01:15:22Z",
   "packages": [
     {
       "id": "blackbox",
@@ -9,9 +9,9 @@
       "kind": "app",
       "title_id": "PPSA11453",
       "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/PPSA11453.zip",
-      "size": 68857369,
-      "installed_size": 151429986,
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/PPSA11453.zip",
+      "size": 69086924,
+      "installed_size": 151492446,
       "elfs": [
         "PPSA11453/browser-capture.elf",
         "PPSA11453/lapy.elf",
@@ -25,13 +25,42 @@
       "description": "Homebrew Game & App Package installer for PS5",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
-      "version": "2.1.9",
+      "version": "2.2.0",
       "category": "Games",
       "group": "Free shops",
-      "sha256": "c3a63713aab19c4bb222164d8ae98be4619aed5657eb4f22067602ed65e2dfea",
+      "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1091,
+      "stars": 1105,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
+    {
+      "id": "dcord",
+      "name": "dcord",
+      "kind": "app",
+      "title_id": "PPSA99072",
+      "filename": "dcord-app-v0.9.0-rc.1.zip",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.0-rc.1/dcord-app-v0.9.0-rc.1.zip",
+      "size": 70144291,
+      "installed_size": 131918911,
+      "elfs": [
+        "PPSA99072/assets/controller-audio.elf",
+        "PPSA99072/assets/dcord-capture.elf",
+        "PPSA99072/assets/dcord-control-center.elf",
+        "PPSA99072/assets/dcord-overlay-restart.elf",
+        "PPSA99072/assets/dcord-overlay.elf",
+        "PPSA99072/assets/dcord.elf",
+        "PPSA99072/assets/ps5-discord.elf"
+      ],
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.0-rc.1",
+      "category": "Utilities & Tools",
+      "sha256": "4369b00b18b66437dd27449bc6074b07f63a98abe8ad758acdad112f29fa247e",
+      "author": "abhi245y",
+      "stars": 50,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "jobeeslair",
@@ -61,7 +90,7 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 361,
+      "stars": 363,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -130,6 +159,32 @@
       "author": "bornaradusin",
       "stars": 257,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.14.0.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-ps5-0.14.0.zip",
+      "size": 61366821,
+      "installed_size": 141290987,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-26",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.14.0",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
+      "author": "leolobato",
+      "stars": 1203,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "prosperosunshine-ppsa47989",
@@ -245,7 +300,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2027,
+      "stars": 2046,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -322,32 +377,6 @@
       "author": "Press5elect",
       "stars": 32,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0-beta.9.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0-beta.9/playden-ps5-0.14.0-beta.9.zip",
-      "size": 61364793,
-      "installed_size": 141282878,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0-beta.9",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "def825e43bb855b60f2ef680bba9003a7a6b5368f831f51a595c8148c5b8dcda",
-      "author": "leolobato",
-      "stars": 1201,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "prosperolight",
@@ -519,7 +548,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 697,
+      "stars": 705,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1836,7 +1865,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 55,
+      "stars": 54,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2415,7 +2444,7 @@
       "group": "Recomp ports",
       "sha256": "9b7308cf93096d03b0192bce28791d790754886a29d962729a0cf5cb217f5f20",
       "author": "ChaosTheory1075",
-      "stars": 22,
+      "stars": 21,
       "icon_key": "6b03b395640550350646e090dc5ea03d2990350769aecc9f951062d9f2d9f65a"
     },
     {
@@ -2761,7 +2790,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 55,
+      "stars": 56,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3618,7 +3647,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 537,
+      "stars": 538,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -3879,7 +3908,7 @@
       "group": "Recomp ports",
       "sha256": "de3b3ef792973c89556a56f3cce19e5a24b098fb4c1e33e168a526453433b60d",
       "author": "mshivam019",
-      "stars": 1,
+      "stars": 2,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
@@ -4798,7 +4827,7 @@
       "group": "Fan & cooling",
       "sha256": "6006a16f6862829d2c0a6dcf686e593c717fe3792d838ad79d298aa58d4b3c75",
       "author": "drakmor",
-      "stars": 97,
+      "stars": 98,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {
