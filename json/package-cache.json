@@ -1402,16 +1402,16 @@
   "installed_size": 1375214,
   "elfs": []
  },
- "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.zip": {
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.zip": {
   "kind": "app",
   "title_id": "PPSA99594",
-  "installed_size": 106132834,
+  "installed_size": 106150250,
   "elfs": [
    "PPSA99594/assets/alembic.elf"
   ]
  },
- "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-v0.8.5-windows-x64.zip": null,
- "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-v0.8.5.zip": null,
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-v0.8.6-windows-x64.zip": null,
+ "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-v0.8.6.zip": null,
  "https://github.com/futurepr0n/PSteroid5/releases/download/01.004.002/PPSA77305.zip": {
   "kind": "app",
   "title_id": "PPSA77305",
@@ -1710,7 +1710,7 @@
   "installed_size": 65872530,
   "elfs": []
  },
- "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip": {
+ "https://github.com/mortaljinx/mortalfin/releases/download/1.0.2/Mortalfin-1.0.2.zip": {
   "kind": "app",
   "title_id": "PPSA99141",
   "installed_size": 88785739,
@@ -1865,14 +1865,14 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-14.0.10-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-FAKE99261-14.0.11.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
-  "installed_size": 52054652,
+  "installed_size": 52054698,
   "elfs": []
  },
  "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.zip": {

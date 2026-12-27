@@ -19,7 +19,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 337,
+      "stars": 341,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -306,7 +306,7 @@
       "group": "SDK & debugging",
       "checksum": "e3bfbb57030ea7a346a039f19e39b033813eebeefe49161caac6c0b1c1acca45",
       "author": "earthonion",
-      "stars": 26,
+      "stars": 27,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -402,7 +402,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 38,
+      "stars": 39,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -422,7 +422,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 38,
+      "stars": 39,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {

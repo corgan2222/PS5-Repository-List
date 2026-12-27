@@ -1,8 +1,33 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-27T08:22:11Z",
+  "updated": "2026-12-27T15:55:22Z",
   "packages": [
+    {
+      "id": "alembic",
+      "name": "Alembic",
+      "kind": "app",
+      "title_id": "PPSA99594",
+      "filename": "alembic-app-v0.8.6.zip",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.zip",
+      "size": 34551284,
+      "installed_size": 106150250,
+      "elfs": [
+        "PPSA99594/assets/alembic.elf"
+      ],
+      "source": "https://github.com/fthdgn-gh/Alembic/releases",
+      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.8.6",
+      "category": "Games",
+      "group": "Game dumps",
+      "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
+      "author": "fthdgn-gh",
+      "port": 5940,
+      "stars": 104,
+      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
+    },
     {
       "id": "dcord",
       "name": "dcord",
@@ -29,7 +54,7 @@
       "category": "Utilities & Tools",
       "sha256": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
       "author": "abhi245y",
-      "stars": 52,
+      "stars": 56,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -50,8 +75,52 @@
       "group": "Recomp ports",
       "sha256": "faf7577b5ccd623c6c22d94cf98a7146f4f6c417a09e82ccf48c4469044ff69c",
       "author": "saschb2b",
-      "stars": 65,
+      "stars": 66,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "mortalfin",
+      "name": "mortalfin",
+      "kind": "app",
+      "title_id": "PPSA99141",
+      "filename": "Mortalfin-1.0.2.zip",
+      "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.2/Mortalfin-1.0.2.zip",
+      "size": 41813325,
+      "installed_size": 88785739,
+      "source": "https://github.com/mortaljinx/mortalfin/releases",
+      "description": "Native Jellyfin client for jailbroken PS5 consoles",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.0.2",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "6d2ce572590da6640144d0ec4fb91f954c1e2e27d1cd8f96c56c1865173ff190",
+      "author": "mortaljinx",
+      "stars": 4,
+      "icon_key": "64cc59af9b64fee46b901a8d1c6aa6226bbc50f26a88933e3faa04104742a73d"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-14.0.11.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-FAKE99261-14.0.11.zip",
+      "size": 19923292,
+      "installed_size": 52054698,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.11",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "eacabc7f0ea2dfeb71dc0f473340f468272e3275eed41fd7c43fd279b78e2a27",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 2084,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "unofficial-stremio-ps5-port",
@@ -71,7 +140,7 @@
       "group": "Video players",
       "sha256": "dea6602c469fceca4c4a52bc08695312b70a21e73cd5f3bc908a12e4dbbc3a4c",
       "author": "Sp9nky",
-      "stars": 105,
+      "stars": 106,
       "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
     },
     {
@@ -101,7 +170,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1112,
+      "stars": 1120,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -132,29 +201,8 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 368,
+      "stars": 373,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
-    },
-    {
-      "id": "mortalfin",
-      "name": "mortalfin",
-      "kind": "app",
-      "title_id": "PPSA99141",
-      "filename": "Mortalfin-1.0.1.zip",
-      "url": "https://github.com/mortaljinx/mortalfin/releases/download/1.0.1/Mortalfin-1.0.1.zip",
-      "size": 41813518,
-      "installed_size": 88785739,
-      "source": "https://github.com/mortaljinx/mortalfin/releases",
-      "description": "Native Jellyfin client for jailbroken PS5 consoles",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.0.1",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "e7e21553d01d8d3fdf256b506f157fdd43a2ea6efa4f0e5f9cc2b527a14ce226",
-      "author": "mortaljinx",
-      "stars": 4,
-      "icon_key": "64cc59af9b64fee46b901a8d1c6aa6226bbc50f26a88933e3faa04104742a73d"
     },
     {
       "id": "pc5-ppsa11018-test",
@@ -178,7 +226,7 @@
       "group": "Emulators",
       "sha256": "b2942f131645bf39d6f244e5e086e73271ad58481904589030fa857bdd0261d3",
       "author": "bornaradusin",
-      "stars": 257,
+      "stars": 259,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -204,7 +252,7 @@
       "group": "Emulators",
       "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
       "author": "leolobato",
-      "stars": 1210,
+      "stars": 1214,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -230,7 +278,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 145,
+      "stars": 147,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -302,29 +350,6 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.10.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/PS5Upload-Play-FAKE99261-14.0.10.zip",
-      "size": 19923276,
-      "installed_size": 52054652,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.10",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "912db16c85a6afe89d84c7b55b039a3896ee277c8cf3ba155a440039e02f9bd1",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 2066,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
-    },
-    {
       "id": "second-coat-london",
       "name": "second-coat-london",
       "kind": "app",
@@ -345,7 +370,7 @@
       "group": "Recomp ports",
       "sha256": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
       "author": "SecondCoat",
-      "stars": 59,
+      "stars": 61,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -421,7 +446,7 @@
       "category": "Networking & Servers",
       "sha256": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
       "author": "LedyBacer",
-      "stars": 188,
+      "stars": 189,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -513,7 +538,7 @@
       "sha256": "85eb23d88873cddf241b3eda089b3bb92ccc0cb081ad7583a5c70fd1ea816251",
       "author": "s0liton",
       "port": 8780,
-      "stars": 157,
+      "stars": 158,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -569,7 +594,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 723,
+      "stars": 733,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -620,7 +645,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 951,
+      "stars": 953,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -644,7 +669,7 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 129,
+      "stars": 130,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -692,7 +717,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 215,
+      "stars": 218,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -973,31 +998,6 @@
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
-      "id": "alembic",
-      "name": "Alembic",
-      "kind": "app",
-      "title_id": "PPSA99594",
-      "filename": "alembic-app-v0.8.5.zip",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-app-v0.8.5.zip",
-      "size": 34548938,
-      "installed_size": 106132834,
-      "elfs": [
-        "PPSA99594/assets/alembic.elf"
-      ],
-      "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "description": "Converts PS5 and PS4 packages and game dumps between FPKG, exFAT, FFPKG, FFPFS and FFPFSC images, on the console or with a PC.",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.5",
-      "category": "Games",
-      "group": "Game dumps",
-      "sha256": "4a1231e53b9b300962b9bb1b322db12b0ac392ff7f58717b6ea852cbb478eccb",
-      "author": "fthdgn-gh",
-      "port": 5940,
-      "stars": 104,
-      "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
-    },
-    {
       "id": "parasite-eve-ps5",
       "name": "parasite-eve-ps5",
       "kind": "app",
@@ -1178,7 +1178,7 @@
       "group": "Emulators",
       "sha256": "45c99600a3988c54ef8b8ef42d0b81b347916655aad2793efc91245e10e6845c",
       "author": "MisterTemaki",
-      "stars": 69,
+      "stars": 70,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -1259,7 +1259,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1514,7 +1514,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1562,7 +1562,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1531,
+      "stars": 1533,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2049,7 +2049,7 @@
       "group": "Recomp ports",
       "sha256": "81b10bef7062b85194ceed1556c1dd7a01e84f7c4fca568c9237ab6d2da17f00",
       "author": "bizkut",
-      "stars": 23,
+      "stars": 24,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -3668,7 +3668,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 1,
+      "stars": 2,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -4087,7 +4087,7 @@
       "group": "Audio",
       "sha256": "af10d43f274db036ba2835dbc5f429cab416c028a6247023c8f6bd7076600c6c",
       "author": "abhi245y",
-      "stars": 28,
+      "stars": 29,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -4311,7 +4311,7 @@
       "group": "Controllers",
       "sha256": "06fa838c0747ea25075876e28df9c684d17988938b82707c9592f1d2c217c86c",
       "author": "felipemelchior",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "b31cc25b2ec0e253dfef6b834716c75e8970aa2dd46bee3082677ef86ff2e2c0"
     },
     {
