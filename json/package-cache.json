@@ -714,10 +714,10 @@
    "PPSA75837/jc-scan.elf"
   ]
  },
- "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip": {
+ "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip": {
   "kind": "app",
   "title_id": "PPSA77711",
-  "installed_size": 90019516,
+  "installed_size": 90084970,
   "elfs": []
  },
  "https://github.com/StonedModder/PShare/releases/download/1.0/PPSA99773.zip": {
@@ -1119,19 +1119,19 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-test.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 924422440,
+  "installed_size": 924469475,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
   ]
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 101121764,
+  "installed_size": 101168799,
   "elfs": [
    "PPSA11018/lapy.elf"
   ]
@@ -1371,15 +1371,16 @@
   ],
   "v": 2
  },
- "https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip": {
+ "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip": {
   "kind": "app",
   "title_id": "PPSA99764",
-  "installed_size": 89011620,
+  "installed_size": 86342328,
   "elfs": [
-   "PPSA99764/assets/forwarder/home-launcher.elf"
+   "PPSA99764/assets/forwarder/home-launcher.elf",
+   "PPSA99764/assets/forwarder/tile-helper.elf"
   ]
  },
- "https://github.com/elripalda/Porpoise/releases/download/v5.1/Source-Code-Porpoise-5.1.zip": null,
+ "https://github.com/elripalda/Porpoise/releases/download/v5.5/Source-Code-Porpoise-5.5.zip": null,
  "https://github.com/exFAT2AMPR/exfat2ampr/releases/download/v1.104/PPSA99272-folder.zip": {
   "kind": "app",
   "title_id": "PPSA99272",
@@ -1564,9 +1565,9 @@
  "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test9/PS5BackportGUI-0.3.6-test9-macos-arm64.zip": null,
  "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test9/PS5BackportGUI-0.3.6-test9-macos-x86_64.zip": null,
  "https://github.com/kerrdec97/PS5-Backport-GUI/releases/download/testing-0.3.6-test9/licenses.zip": null,
- "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-5.3.2-win64-folder.zip": null,
- "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-arm64.zip": null,
- "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.3.2/exFAT-Image-Builder-macos-x86_64.zip": null,
+ "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.5.0/exFAT-Image-Builder-5.5.0-win64-folder.zip": null,
+ "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.5.0/exFAT-Image-Builder-macos-arm64.zip": null,
+ "https://github.com/kerrdec97/ps5-exfat-builder/releases/download/v5.5.0/exFAT-Image-Builder-macos-x86_64.zip": null,
  "https://github.com/khalifa007/CapyMobile/releases/download/v0.5.0/CapyMobile-00.005.000.zip": {
   "kind": "app",
   "title_id": "PPSA92280",
@@ -1653,13 +1654,13 @@
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-Windows-ARM64.zip": null,
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-macOS-ARM64.zip": null,
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/PS5Suite-macOS-x64.zip": null,
- "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip": {
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip": {
   "kind": "app",
   "title_id": "PPSA99874",
-  "installed_size": 419624839,
+  "installed_size": 419663553,
   "elfs": []
  },
- "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/client330-openal-source-relink.zip": null,
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/client339-openal-source-relink.zip": null,
  "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/FGG-PlayPods-GUI-homebrew-v0.1.5.zip": {
   "kind": "payloads",
   "installed_size": 339930,
@@ -1865,11 +1866,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-14.0.11-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-FAKE99261-14.0.11.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054698,

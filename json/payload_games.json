@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-27T15:55:22Z",
+  "updated": "2026-12-27T20:26:39Z",
   "payloads": [
     {
       "id": "alembic",
@@ -42,6 +42,62 @@
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.8.1",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "author": "gasb07",
+      "port": 8765,
+      "stars": 297,
+      "fw_min": 400,
+      "fw_max": 1360,
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
+      "id": "pc5",
+      "name": "PC5",
+      "filename": "uw-patcher_v3.5.elf",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/uw-patcher_v3.5.elf",
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "source_direct": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/uw-patcher_v3.5.elf",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T20:26:39Z",
+      "version": "v2.7.3-test6",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "a92f80565f03c4b8229eecc95452bc7f944848418cb48862d7813ad37899e92d",
+      "author": "bornaradusin",
+      "stars": 259,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "porpoise",
+      "name": "Porpoise",
+      "filename": "Porpoise-5.5-Installer.elf",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf",
+      "source": "https://github.com/elripalda/Porpoise/releases",
+      "source_direct": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf",
+      "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T20:26:39Z",
+      "version": "v5.5",
+      "category": "Games",
+      "checksum": "c549051b8eb8a253f4ad97008ae792c0ddd54cda74bad4524d5cfa9c74d783ed",
+      "author": "elripalda",
+      "stars": 273,
+      "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
+    },
+    {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
       "filename": "ps5-dump-forge-0.7.3-ps5.elf",
@@ -75,7 +131,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1214,
+      "stars": 1216,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -94,7 +150,7 @@
       "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 522,
+      "stars": 527,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -133,29 +189,8 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1979,
+      "stars": 1986,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "id": "neoenabler",
-      "name": "NeoEnabler",
-      "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9.0-experimental",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "1b9074893cf3d2c08d8338946d2dd10f2f5f13f1711cdaa4d20aa53f2fbf304e",
-      "author": "gasb07",
-      "port": 8765,
-      "stars": 296,
-      "fw_min": 400,
-      "fw_max": 1360,
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "fbneo-ps5",
@@ -263,7 +298,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 42,
+      "stars": 43,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -470,7 +505,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 273,
+      "stars": 274,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {

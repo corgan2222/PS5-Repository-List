@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-27T15:55:22Z",
+  "updated": "2026-12-27T20:26:39Z",
   "packages": [
     {
       "id": "alembic",
@@ -54,7 +54,7 @@
       "category": "Utilities & Tools",
       "sha256": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
       "author": "abhi245y",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -100,26 +100,96 @@
       "icon_key": "64cc59af9b64fee46b901a8d1c6aa6226bbc50f26a88933e3faa04104742a73d"
     },
     {
+      "id": "pc5-ppsa11018-test",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-test.zip",
+      "size": 321537772,
+      "installed_size": 924469475,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v2.7.3-test6",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "e79843cdc8dca13f1b13a34c4533d834ca277dba1a00fa72bcd43fc405766c5f",
+      "author": "bornaradusin",
+      "stars": 259,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "porpoise",
+      "name": "Porpoise",
+      "kind": "app",
+      "title_id": "PPSA99764",
+      "filename": "Porpoise-5.5.zip",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5.zip",
+      "size": 30222060,
+      "installed_size": 86342328,
+      "elfs": [
+        "PPSA99764/assets/forwarder/home-launcher.elf",
+        "PPSA99764/assets/forwarder/tile-helper.elf"
+      ],
+      "source": "https://github.com/elripalda/Porpoise/releases",
+      "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-24T13:25:41Z",
+      "version": "v5.5",
+      "category": "Games",
+      "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
+      "author": "elripalda",
+      "stars": 273,
+      "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
+    },
+    {
+      "id": "prosperocraft",
+      "name": "ProsperoCraft",
+      "kind": "app",
+      "title_id": "PPSA99874",
+      "filename": "PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip",
+      "size": 197251894,
+      "installed_size": 419663553,
+      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
+      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.339",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "c932312abc07fbb45e5b9e2369f6459dedcdfda4cacc6ae40a386f1fd3a64ec0",
+      "author": "mateo-cogeanu",
+      "stars": 70,
+      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.11.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/PS5Upload-Play-FAKE99261-14.0.11.zip",
-      "size": 19923292,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.12.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip",
+      "size": 19923285,
       "installed_size": 52054698,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-27",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.11",
+      "version": "v14.0.12",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "eacabc7f0ea2dfeb71dc0f473340f468272e3275eed41fd7c43fd279b78e2a27",
+      "sha256": "22a5b03c9d5ab82a31720bdb880065e37c1664a1cd1558f5bdfa43a7b1b08f91",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2084,
+      "stars": 2094,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -128,19 +198,19 @@
       "kind": "app",
       "title_id": "PPSA77711",
       "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.3.1/PPSA77711.zip",
-      "size": 31026547,
-      "installed_size": 90019516,
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip",
+      "size": 31055637,
+      "installed_size": 90084970,
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
       "description": "Unofficial Stremio client for the PS5",
       "last_update": "2026-12-27",
       "added": "2026-12-27T08:22:11Z",
-      "version": "v1.3.1",
+      "version": "v1.4",
       "category": "Utilities & Tools",
       "group": "Video players",
-      "sha256": "dea6602c469fceca4c4a52bc08695312b70a21e73cd5f3bc908a12e4dbbc3a4c",
+      "sha256": "a24c0c7869f9e4a41eaf1ea852611e2a581d9a72f91706e840213e9b14731368",
       "author": "Sp9nky",
-      "stars": 106,
+      "stars": 107,
       "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
     },
     {
@@ -170,7 +240,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1120,
+      "stars": 1125,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -201,33 +271,8 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 373,
+      "stars": 379,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
-    },
-    {
-      "id": "pc5-ppsa11018-test",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test5/PPSA11018-test.zip",
-      "size": 321520491,
-      "installed_size": 924422440,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v2.7.3-test5",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "b2942f131645bf39d6f244e5e086e73271ad58481904589030fa857bdd0261d3",
-      "author": "bornaradusin",
-      "stars": 259,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -252,7 +297,7 @@
       "group": "Emulators",
       "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
       "author": "leolobato",
-      "stars": 1214,
+      "stars": 1216,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -446,7 +491,7 @@
       "category": "Networking & Servers",
       "sha256": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
       "author": "LedyBacer",
-      "stars": 189,
+      "stars": 190,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -594,7 +639,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 733,
+      "stars": 739,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -673,29 +718,6 @@
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
-      "id": "porpoise",
-      "name": "Porpoise",
-      "kind": "app",
-      "title_id": "PPSA99764",
-      "filename": "Porpoise-5.1.zip",
-      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip",
-      "size": 28678981,
-      "installed_size": 89011620,
-      "elfs": [
-        "PPSA99764/assets/forwarder/home-launcher.elf"
-      ],
-      "source": "https://github.com/elripalda/Porpoise/releases",
-      "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
-      "last_update": "2026-12-23",
-      "added": "2026-12-24T13:25:41Z",
-      "version": "v5.1",
-      "category": "Games",
-      "sha256": "ecf63bc341286e43438ff0e2bd18fa12548da15b1c6959f0cd4dd734d8c0895f",
-      "author": "elripalda",
-      "stars": 273,
-      "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
-    },
-    {
       "id": "ps5-cleanup-ps5cleanup-app-1-9",
       "name": "PS5-Cleanup",
       "kind": "app",
@@ -717,7 +739,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 218,
+      "stars": 220,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -864,27 +886,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "prosperocraft",
-      "name": "ProsperoCraft",
-      "kind": "app",
-      "title_id": "PPSA99874",
-      "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.330/PPSA99874.zip",
-      "size": 197229996,
-      "installed_size": 419624839,
-      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
-      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
-      "last_update": "2026-12-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.330",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "3d075484a0f536e0f4eaf02574593202582c969cc4c29a122798335b8c390e4f",
-      "author": "mateo-cogeanu",
-      "stars": 70,
-      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
-    },
-    {
       "id": "xerenge-ps5",
       "name": "xerenge-ps5",
       "kind": "app",
@@ -924,7 +925,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 76,
+      "stars": 77,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1234,7 +1235,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 42,
+      "stars": 43,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1331,7 +1332,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 433,
+      "stars": 435,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1886,7 +1887,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2787,7 +2788,7 @@
       "group": "Emulators",
       "sha256": "b17c5daf19e5053edfbc1ce2588db403ae553592cced39ca92a337bfe1f8eb41",
       "author": "mpereiraesaa",
-      "stars": 271,
+      "stars": 272,
       "icon_key": "65b8968c673d871e5f1b02871cf43c4f4269ab07fbbd797e439d39d503abe14c"
     },
     {
@@ -2811,7 +2812,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 56,
+      "stars": 57,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3668,7 +3669,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 2,
+      "stars": 3,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -3693,7 +3694,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 538,
+      "stars": 537,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -4136,7 +4137,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 844,
+      "stars": 843,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-27T15:55:22Z",
+  "updated": "2026-12-27T20:26:39Z",
   "payloads": [
     {
       "id": "alembic",
@@ -55,7 +55,7 @@
       "category": "Utilities & Tools",
       "checksum": "948a97df48aecd4e89d1c1868bba4e75b07111404f64a704d9b2bf2fc6d16e82",
       "author": "abhi245y",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -72,7 +72,7 @@
       "category": "Utilities & Tools",
       "checksum": "fb93756e7607d35857cad3e47aa1e4685c030141d4672b32af9ce83a5bb8b184",
       "author": "abhi245y",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -89,8 +89,118 @@
       "category": "Utilities & Tools",
       "checksum": "3a17d65ffc1aa59abb982db23844a643a83d7e0f649bf3ca5960d9249499e929",
       "author": "abhi245y",
-      "stars": 56,
+      "stars": 58,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps4",
+      "name": "garlic-worker (garlic-worker-ps4.elf)",
+      "filename": "garlic-worker-ps4.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps4.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps4.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.15",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "9cb0dfb126b118aa9f5cc4988eb53d6d93521e65cdf04a8681bac261eca3a245",
+      "author": "earthonion",
+      "stars": 40,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "garlic-worker-garlic-worker-ps5",
+      "name": "garlic-worker (garlic-worker-ps5.elf)",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps5.elf",
+      "source": "https://github.com/earthonion/garlic-worker/releases",
+      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps5.elf",
+      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.7.15",
+      "category": "Files & Saves",
+      "group": "Saves",
+      "checksum": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a",
+      "author": "earthonion",
+      "stars": 40,
+      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
+    },
+    {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.8.1",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "author": "gasb07",
+      "port": 8765,
+      "stars": 297,
+      "fw_min": 400,
+      "fw_max": 1360,
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
+      "id": "pc5",
+      "name": "PC5",
+      "filename": "uw-patcher_v3.5.elf",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/uw-patcher_v3.5.elf",
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "source_direct": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/uw-patcher_v3.5.elf",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T20:26:39Z",
+      "version": "v2.7.3-test6",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "a92f80565f03c4b8229eecc95452bc7f944848418cb48862d7813ad37899e92d",
+      "author": "bornaradusin",
+      "stars": 259,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "poords4",
+      "name": "PoorDS4",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
+      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.7/PoorDS4.elf",
+      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-26T21:29:28Z",
+      "version": "v0.3.1-beta.7",
+      "category": "Utilities & Tools",
+      "group": "Controllers",
+      "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
+      "author": "ItsBlurf",
+      "stars": 184,
+      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
+    },
+    {
+      "id": "porpoise",
+      "name": "Porpoise",
+      "filename": "Porpoise-5.5-Installer.elf",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf",
+      "source": "https://github.com/elripalda/Porpoise/releases",
+      "source_direct": "https://github.com/elripalda/Porpoise/releases/download/v5.5/Porpoise-5.5-Installer.elf",
+      "description": "A native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin. Cover-flow library, box art, memory cards, original music.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-27T20:26:39Z",
+      "version": "v5.5",
+      "category": "Games",
+      "checksum": "c549051b8eb8a253f4ad97008ae792c0ddd54cda74bad4524d5cfa9c74d783ed",
+      "author": "elripalda",
+      "stars": 273,
+      "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
       "id": "prosperomgr",
@@ -108,8 +218,80 @@
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 460,
+      "stars": 465,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
+    },
+    {
+      "id": "ps5-bar-tool-ps5-bar-tool-dump-all",
+      "name": "ps5-bar-tool (ps5-bar-tool_dump_all.elf)",
+      "filename": "ps5-bar-tool_dump_all.elf",
+      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_dump_all.elf",
+      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
+      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_dump_all.elf",
+      "description": "PS5 utility to parse and dump Backup and Restore files",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "4ce822485989ae07220f62f16ce7419323780ab9e13d8061d9f2e665d192fd1d",
+      "author": "c0w-ar",
+      "stars": 48,
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
+    },
+    {
+      "id": "ps5-bar-tool-ps5-bar-tool-dump-main-segments",
+      "name": "ps5-bar-tool (ps5-bar-tool_dump_main_segments.elf)",
+      "filename": "ps5-bar-tool_dump_main_segments.elf",
+      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_dump_main_segments.elf",
+      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
+      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_dump_main_segments.elf",
+      "description": "PS5 utility to parse and dump Backup and Restore files",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "bbc3c6afaea54d2b896d54be407be23d2efcbd0a4819f3fcbb63ec445656af02",
+      "author": "c0w-ar",
+      "stars": 48,
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
+    },
+    {
+      "id": "ps5-bar-tool-ps5-bar-tool-info",
+      "name": "ps5-bar-tool (ps5-bar-tool_info.elf)",
+      "filename": "ps5-bar-tool_info.elf",
+      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_info.elf",
+      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
+      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_info.elf",
+      "description": "PS5 utility to parse and dump Backup and Restore files",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "7b89c47c596d7b1d9c85d827ab2840ac43e85165c4df748da1aa2a410cbd37f5",
+      "author": "c0w-ar",
+      "stars": 48,
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
+    },
+    {
+      "id": "ps5-bar-tool-ps5-bar-tool-savedata",
+      "name": "ps5-bar-tool (ps5-bar-tool_savedata.elf)",
+      "filename": "ps5-bar-tool_savedata.elf",
+      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_savedata.elf",
+      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
+      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.5/ps5-bar-tool_savedata.elf",
+      "description": "PS5 utility to parse and dump Backup and Restore files",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.5",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "c5523bc95be449ce7833906e64e18e009be59555cca3830b1b69454a1234b52c",
+      "author": "c0w-ar",
+      "stars": 48,
+      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
       "id": "ps5-dump-forge",
@@ -146,7 +328,7 @@
       "checksum": "2ffcd67553caff030fe8121fce23e7c2ade6cffedea969765a9208d5028ca7a3",
       "author": "cy33hc",
       "port": 6701,
-      "stars": 90,
+      "stars": 91,
       "fw_max": 1422,
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
@@ -187,23 +369,59 @@
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
+      "id": "ps5debug-ng",
+      "name": "ps5debug-NG",
+      "filename": "ps5debug-NG_v1.3.5.elf",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
+      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
+      "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
+      "last_update": "2026-12-27",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.3.5",
+      "category": "Monitoring & Debugging",
+      "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
+      "author": "OpenSourcereR-dev",
+      "port": 744,
+      "port_protocol": "tcp",
+      "stars": 346,
+      "fw_min": 300,
+      "fw_max": 1360,
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
+      "ports": [
+        {
+          "port": 755,
+          "name": "debug async"
+        },
+        {
+          "port": 3232,
+          "name": "klog forward"
+        },
+        {
+          "port": 1010,
+          "name": "udp broadcast",
+          "protocol": "udp"
+        }
+      ]
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.11.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+      "filename": "ps5upload-14.0.12.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-27",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.11",
+      "version": "v14.0.12",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
+      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2084,
+      "stars": 2094,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -311,7 +529,7 @@
       "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
       "author": "ItsBlurf",
       "port": 5905,
-      "stars": 81,
+      "stars": 82,
       "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
@@ -329,7 +547,7 @@
       "group": "kstuff",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "author": "EchoStretch",
-      "stars": 1998,
+      "stars": 2022,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -347,7 +565,7 @@
       "group": "kstuff",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "author": "EchoStretch",
-      "stars": 1998,
+      "stars": 2022,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -365,26 +583,8 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1214,
+      "stars": 1216,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "poords4",
-      "name": "PoorDS4",
-      "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
-      "source": "https://github.com/ItsBlurf/PoorDS4/releases",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.6/PoorDS4.elf",
-      "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-26T21:29:28Z",
-      "version": "v0.3.1-beta.6",
-      "category": "Utilities & Tools",
-      "group": "Controllers",
-      "checksum": "56ea9425c8c23f1a5f72b6b93522150c755b50bb899e73f7cc85e3c4d65026c0",
-      "author": "ItsBlurf",
-      "stars": 183,
-      "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
       "id": "ps5-cooling-system-center-pro",
@@ -423,7 +623,7 @@
       "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 522,
+      "stars": 527,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -473,7 +673,7 @@
       "category": "PPSA38500",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "author": "HSgod",
-      "stars": 979,
+      "stars": 988,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -548,44 +748,8 @@
       "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
       "author": "earthonion",
       "port": 8082,
-      "stars": 375,
+      "stars": 379,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps4",
-      "name": "garlic-worker (garlic-worker-ps4.elf)",
-      "filename": "garlic-worker-ps4.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps4.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps4.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.13",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "feb4515553f6e6083ddf624695179916f017a932c2ff2ed83a457c377d6d421f",
-      "author": "earthonion",
-      "stars": 40,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
-    },
-    {
-      "id": "garlic-worker-garlic-worker-ps5",
-      "name": "garlic-worker (garlic-worker-ps5.elf)",
-      "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf",
-      "source": "https://github.com/earthonion/garlic-worker/releases",
-      "source_direct": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf",
-      "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.7.13",
-      "category": "Files & Saves",
-      "group": "Saves",
-      "checksum": "c3f4c3f4a29ddfa9dbb93cd6e925becfa2ee9d69ab606f790e673e7424c928a1",
-      "author": "earthonion",
-      "stars": 40,
-      "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
       "id": "hearbridge-ps5",
@@ -603,7 +767,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 347,
+      "stars": 346,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -621,7 +785,7 @@
       "group": "AI",
       "checksum": "4e52424adc6c9468db8a5178d4666031227222b199997e8510642d8acb3368b6",
       "author": "Darkatek7",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -639,7 +803,7 @@
       "group": "AI",
       "checksum": "d8f232704a6a2cf145266d1dc024a675e2c02df391e6ed597e9ad4f25500e95f",
       "author": "Darkatek7",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -657,7 +821,7 @@
       "group": "AI",
       "checksum": "a5dad06350bb95d55651fe6a6283d7caee575c3db147a577637d2cb629a8dd25",
       "author": "Darkatek7",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -680,42 +844,6 @@
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5debug-ng",
-      "name": "ps5debug-NG",
-      "filename": "ps5debug-NG_v1.3.4.elf",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
-      "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
-      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
-      "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.3.4",
-      "category": "Monitoring & Debugging",
-      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
-      "author": "OpenSourcereR-dev",
-      "port": 744,
-      "port_protocol": "tcp",
-      "stars": 341,
-      "fw_min": 300,
-      "fw_max": 1360,
-      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
-      "ports": [
-        {
-          "port": 755,
-          "name": "debug async"
-        },
-        {
-          "port": 3232,
-          "name": "klog forward"
-        },
-        {
-          "port": 1010,
-          "name": "udp broadcast",
-          "protocol": "udp"
-        }
-      ]
     },
     {
       "id": "rommps-romm-sync",
@@ -821,7 +949,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 204,
+      "stars": 205,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -841,7 +969,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 204,
+      "stars": 205,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -861,7 +989,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 881,
+      "stars": 885,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -883,7 +1011,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 881,
+      "stars": 885,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -940,7 +1068,7 @@
       "group": "Linux",
       "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99",
       "author": "VivaLaVent",
-      "stars": 716,
+      "stars": 717,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -959,7 +1087,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 218,
+      "stars": 220,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -980,29 +1108,8 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 1979,
+      "stars": 1986,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "id": "neoenabler",
-      "name": "NeoEnabler",
-      "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-22",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9.0-experimental",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "1b9074893cf3d2c08d8338946d2dd10f2f5f13f1711cdaa4d20aa53f2fbf304e",
-      "author": "gasb07",
-      "port": 8765,
-      "stars": 296,
-      "fw_min": 400,
-      "fw_max": 1360,
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "ps5-web-file-manager-web-file-mgr-v1-18",
@@ -1020,7 +1127,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 509,
+      "stars": 511,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -1039,7 +1146,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 509,
+      "stars": 511,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -1110,7 +1217,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 991,
+      "stars": 995,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1127,7 +1234,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 991,
+      "stars": 995,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1207,7 +1314,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 295,
+      "stars": 296,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1226,7 +1333,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 700,
+      "stars": 702,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -1246,7 +1353,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 295,
+      "stars": 296,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1266,7 +1373,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 295,
+      "stars": 296,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1462,7 +1569,7 @@
       "group": "WebKit autoloaders",
       "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
       "author": "itsPLK",
-      "stars": 2169,
+      "stars": 2172,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -1520,7 +1627,7 @@
       "group": "HEN loaders",
       "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1",
       "author": "itsPLK",
-      "stars": 55,
+      "stars": 56,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1556,7 +1663,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1440,
+      "stars": 1444,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1593,7 +1700,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1141,
+      "stars": 1144,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -1683,7 +1790,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 42,
+      "stars": 43,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -2227,7 +2334,7 @@
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "port": 8770,
-      "stars": 273,
+      "stars": 274,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -2358,7 +2465,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 69,
+      "stars": 68,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -2528,7 +2635,7 @@
       "checksum": "dbdecc6187bd43a1f3e84c47874c50c8546673accc969918340c7522a3bb299e",
       "author": "Michele-M-Media",
       "port": 12800,
-      "stars": 257,
+      "stars": 256,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
@@ -3440,7 +3547,7 @@
       "group": "PC apps",
       "checksum": "5b8c58b48646839e81238874274bd2e0c3017494caddcb5482b9c83fa8bdc910",
       "author": "deepkicks",
-      "stars": 9,
+      "stars": 10,
       "icon_key": "5d963100e6158c8d94354dd839ccb78d64b4bad6784daaf657d653c4c3296ab0"
     },
     {
@@ -3972,78 +4079,6 @@
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
-      "id": "ps5-bar-tool-ps5-bar-tool-dump-all",
-      "name": "ps5-bar-tool (ps5-bar-tool_dump_all.elf)",
-      "filename": "ps5-bar-tool_dump_all.elf",
-      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_all.elf",
-      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
-      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_all.elf",
-      "description": "PS5 utility to parse and dump Backup and Restore files",
-      "last_update": "2026-10-01",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.4",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "c85a14c7305ab696fccc4e09ce8e8aca92d3f213bc8bebf9eadee16a70f37319",
-      "author": "c0w-ar",
-      "stars": 48,
-      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
-    },
-    {
-      "id": "ps5-bar-tool-ps5-bar-tool-dump-main-segments",
-      "name": "ps5-bar-tool (ps5-bar-tool_dump_main_segments.elf)",
-      "filename": "ps5-bar-tool_dump_main_segments.elf",
-      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_main_segments.elf",
-      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
-      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_main_segments.elf",
-      "description": "PS5 utility to parse and dump Backup and Restore files",
-      "last_update": "2026-10-01",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.4",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "9edce448b42906d6943650f6d223a714f1af3220e20a1b0aac28e2832b82db90",
-      "author": "c0w-ar",
-      "stars": 48,
-      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
-    },
-    {
-      "id": "ps5-bar-tool-ps5-bar-tool-info",
-      "name": "ps5-bar-tool (ps5-bar-tool_info.elf)",
-      "filename": "ps5-bar-tool_info.elf",
-      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_info.elf",
-      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
-      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_info.elf",
-      "description": "PS5 utility to parse and dump Backup and Restore files",
-      "last_update": "2026-10-01",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.4",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "3980798f45e03332cbf4db01964c183b459f7c836b65757b7a30eec1b642c1ea",
-      "author": "c0w-ar",
-      "stars": 48,
-      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
-    },
-    {
-      "id": "ps5-bar-tool-ps5-bar-tool-savedata",
-      "name": "ps5-bar-tool (ps5-bar-tool_savedata.elf)",
-      "filename": "ps5-bar-tool_savedata.elf",
-      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_savedata.elf",
-      "source": "https://github.com/c0w-ar/ps5-bar-tool/releases",
-      "source_direct": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_savedata.elf",
-      "description": "PS5 utility to parse and dump Backup and Restore files",
-      "last_update": "2026-10-01",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.4",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "92047accc186e47af0c9d685d86ec3ec080c37a2cfccddf5e43c20ebd8c1e0bf",
-      "author": "c0w-ar",
-      "stars": 48,
-      "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
-    },
-    {
       "id": "kstuff-a53",
       "name": "kstuff-a53",
       "filename": "kstuff-1.4.2beta.elf",
@@ -4094,7 +4129,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1081,
+      "stars": 1079,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4150,7 +4185,7 @@
       "group": "Linux",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "author": "ps5-linux",
-      "stars": 706,
+      "stars": 707,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -4975,7 +5010,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 424,
+      "stars": 426,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
