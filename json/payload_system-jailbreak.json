@@ -19,7 +19,7 @@
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 468,
+      "stars": 472,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -37,7 +37,7 @@
       "group": "kstuff",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "author": "EchoStretch",
-      "stars": 2078,
+      "stars": 2130,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -55,7 +55,7 @@
       "group": "kstuff",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "author": "EchoStretch",
-      "stars": 2078,
+      "stars": 2130,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -131,7 +131,7 @@
       "group": "HEN loaders",
       "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
       "author": "xS3Cx",
-      "stars": 29,
+      "stars": 30,
       "icon_key": "0bd438b9e58f030653e1f3b64727182587ccc9466a2cf07a0880019dd26cbc74"
     },
     {
@@ -150,7 +150,7 @@
       "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 791,
+      "stars": 792,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -187,7 +187,7 @@
       "group": "HEN loaders",
       "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
       "author": "itsPLK",
-      "stars": 1145,
+      "stars": 1147,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -395,7 +395,7 @@
       "group": "kstuff",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 250,
+      "stars": 252,
       "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },

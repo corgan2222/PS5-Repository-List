@@ -24,10 +24,10 @@
    "PPSA99405/store-worker.elf"
   ]
  },
- "https://github.com/7tg/sahin/releases/download/01.008.000/PPSA99404.zip": {
+ "https://github.com/7tg/sahin/releases/download/01.009.000/PPSA99404.zip": {
   "kind": "app",
   "title_id": "PPSA99404",
-  "installed_size": 676970515,
+  "installed_size": 676977312,
   "elfs": [
    "PPSA99404/lapy.elf",
    "PPSA99404/store-worker.elf"
@@ -541,13 +541,13 @@
   "elfs": []
  },
  "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/pce-ps5-v1.1.1-src.zip": null,
- "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6-PPSA99924.zip": {
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.7/FBNeoPS5-v2.7-PPSA99924.zip": {
   "kind": "app",
   "title_id": "PPSA99924",
-  "installed_size": 92238180,
+  "installed_size": 98476836,
   "elfs": []
  },
- "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/fbneo-ps5-v2.6-src.zip": null,
+ "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.7/fbneo-ps5-v2.7-src.zip": null,
  "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2-PPSA99013.zip": {
   "kind": "app",
   "title_id": "PPSA99013",
@@ -639,10 +639,10 @@
   "installed_size": 70083624,
   "elfs": []
  },
- "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip": {
+ "https://github.com/Press5elect/Crux2/releases/download/v1.0.30/Crux2-v1.0.30.zip": {
   "kind": "app",
   "title_id": "PPSA99249",
-  "installed_size": 125747261,
+  "installed_size": 125755947,
   "elfs": [
    "PPSA99249/notify-relay.elf",
    "PPSA99249/sandbox-elevator.elf",
@@ -658,10 +658,10 @@
    "PPSA99247/sandbox-elevator.elf"
   ]
  },
- "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip": {
+ "https://github.com/Press5elect/PSSwanStation/releases/download/build34/PSSwanStation-PS5-PPSA99248-build34.zip": {
   "kind": "app",
   "title_id": "PPSA99248",
-  "installed_size": 89581350,
+  "installed_size": 89603294,
   "elfs": [
    "PPSA99248/notify-relay.elf",
    "PPSA99248/sandbox-elevator.elf"
@@ -745,10 +745,10 @@
   ]
  },
  "https://github.com/SynoPiia/PSXS5/releases/download/v2.2.0/PSXS5-v2.2.0.zip": null,
- "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.130/PPSA99003.zip": {
+ "https://github.com/ThatGuyKalvin/ProsperoTV/releases/download/01.000.140/PPSA99003.zip": {
   "kind": "app",
   "title_id": "PPSA99003",
-  "installed_size": 134017444,
+  "installed_size": 134057748,
   "elfs": [
    "PPSA99003/lapy.elf",
    "PPSA99003/self-updater.elf"
@@ -847,10 +847,10 @@
  },
  "https://github.com/Warhead500metalmonster/ps-stream/releases/download/v2.1.2/PS-Stream-v2.1.2-windows-x64.zip": null,
  "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire-v0.3.0-beta.3-source.zip": null,
- "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.300.000/PPSA99062.zip": {
+ "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.400.000/PPSA99062.zip": {
   "kind": "app",
   "title_id": "PPSA99062",
-  "installed_size": 87850829,
+  "installed_size": 101741385,
   "elfs": [
    "PPSA99062/assets/payloads/orion-autostart.elf",
    "PPSA99062/assets/payloads/orion-launcher.elf",
@@ -1533,7 +1533,7 @@
   "installed_size": 2873069,
   "elfs": []
  },
- "https://github.com/jstrdev/ps5directo/releases/download/v3.0.2/PS5Directo-3.0.2-Windows.zip": null,
+ "https://github.com/jstrdev/ps5directo/releases/download/v3.0.3/PS5Directo-3.0.3-Windows.zip": null,
  "https://github.com/kaizerfcm/iwbtg-remastered-tribute-edition/releases/download/v1.6.6.6-tribute-ps5/IWBTGR-TributeEdition-PS5-PPSA99616.zip": {
   "kind": "app",
   "title_id": "PPSA99616",
@@ -1575,9 +1575,9 @@
  },
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Source.zip": null,
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Windows-x64.zip": null,
- "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/PatchDL_v0.3.19.zip": {
+ "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/PatchDL_v0.3.20.zip": {
   "kind": "payloads",
-  "installed_size": 10528909,
+  "installed_size": 10547417,
   "elfs": [
    "patchdl-ps5.elf"
   ],
