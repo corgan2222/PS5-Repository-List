@@ -1,8 +1,29 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-27T20:26:39Z",
+  "updated": "2026-12-28T00:41:52Z",
   "packages": [
+    {
+      "id": "unofficial-stremio-ps5-port",
+      "name": "unofficial-stremio-ps5-port",
+      "kind": "app",
+      "title_id": "PPSA77711",
+      "filename": "PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip",
+      "size": 31099410,
+      "installed_size": 90173135,
+      "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
+      "description": "Unofficial Stremio client for the PS5",
+      "last_update": "2026-12-28",
+      "added": "2026-12-27T08:22:11Z",
+      "version": "v1.5.2",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "60c467e335bced073e060b4de20244b0ad638ba49036110076677a22e2c2c691",
+      "author": "Sp9nky",
+      "stars": 108,
+      "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
+    },
     {
       "id": "alembic",
       "name": "Alembic",
@@ -174,44 +195,47 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.12.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip",
-      "size": 19923285,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.13.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip",
+      "size": 19923292,
       "installed_size": 52054698,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-27",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.12",
+      "version": "v14.0.13",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "22a5b03c9d5ab82a31720bdb880065e37c1664a1cd1558f5bdfa43a7b1b08f91",
+      "sha256": "2dce1ea6ff6c2c85bb19739e503c466302a38d3e36a5af8b0907f2548e577da9",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2094,
+      "stars": 2100,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
-      "id": "unofficial-stremio-ps5-port",
-      "name": "unofficial-stremio-ps5-port",
+      "id": "second-coat-london",
+      "name": "second-coat-london",
       "kind": "app",
-      "title_id": "PPSA77711",
-      "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip",
-      "size": 31055637,
-      "installed_size": 90084970,
-      "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
-      "description": "Unofficial Stremio client for the PS5",
+      "title_id": "PPSA99020",
+      "filename": "getaway-ps5-PPSA99020.zip",
+      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-ps5-PPSA99020.zip",
+      "size": 382997140,
+      "installed_size": 486433887,
+      "elfs": [
+        "PPSA99020/disc-helper.elf"
+      ],
+      "source": "https://github.com/SecondCoat/second-coat-london/releases",
+      "description": "A new and free engine for the game The Getaway (PS2)",
       "last_update": "2026-12-27",
-      "added": "2026-12-27T08:22:11Z",
-      "version": "v1.4",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "a24c0c7869f9e4a41eaf1ea852611e2a581d9a72f91706e840213e9b14731368",
-      "author": "Sp9nky",
-      "stars": 107,
-      "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.7.1",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "69ce583bfdff7bb087beb712e9ffbddb81c1cb46f056814f509c35e6dba9034b",
+      "author": "SecondCoat",
+      "stars": 61,
+      "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
       "id": "blackbox",
@@ -240,7 +264,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1125,
+      "stars": 1131,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -271,7 +295,7 @@
       "group": "Free shops",
       "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
       "author": "JVK3R",
-      "stars": 379,
+      "stars": 383,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -297,7 +321,7 @@
       "group": "Emulators",
       "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
       "author": "leolobato",
-      "stars": 1216,
+      "stars": 1220,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -369,7 +393,7 @@
       "sha256": "359eeb365129cffbd4e30785d5fb0d3e0badee73a4ba7a8783f10c11da735290",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 29,
+      "stars": 30,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
@@ -391,32 +415,8 @@
       "sha256": "dadd51bc80ee0b5b364c851d61787213252b4960151350177d12660944ab535b",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 29,
+      "stars": 30,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "second-coat-london",
-      "name": "second-coat-london",
-      "kind": "app",
-      "title_id": "PPSA99020",
-      "filename": "getaway-ps5-PPSA99020.zip",
-      "url": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip",
-      "size": 382289106,
-      "installed_size": 485095939,
-      "elfs": [
-        "PPSA99020/disc-helper.elf"
-      ],
-      "source": "https://github.com/SecondCoat/second-coat-london/releases",
-      "description": "A new and free engine for the game The Getaway (PS2)",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.7.0",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "e05dd621fe7aad0a9916ffe5369a005f4047315523b2fad70c64f9db37ba5372",
-      "author": "SecondCoat",
-      "stars": 61,
-      "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
       "id": "breeze",
@@ -639,7 +639,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 739,
+      "stars": 747,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -739,7 +739,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 220,
+      "stars": 221,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1260,7 +1260,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 178,
+      "stars": 179,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1563,7 +1563,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1533,
+      "stars": 1532,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2812,7 +2812,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 57,
+      "stars": 58,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3153,7 +3153,7 @@
       "group": "Recomp ports",
       "sha256": "6135bf8983f5d6138052f965632c5380f4a167a2898cb4256aba3ac909be4398",
       "author": "7tg",
-      "stars": 15,
+      "stars": 14,
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
@@ -3294,7 +3294,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 440,
+      "stars": 441,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -4137,7 +4137,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 843,
+      "stars": 846,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {

@@ -684,20 +684,18 @@
   "installed_size": 177531759,
   "elfs": []
  },
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-macos-universal.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-ps5-PPSA99020.zip": {
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-ps5-PPSA99020.zip": {
   "kind": "app",
   "title_id": "PPSA99020",
-  "installed_size": 485095939,
+  "installed_size": 486433887,
   "elfs": [
    "PPSA99020/disc-helper.elf"
   ]
  },
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-tool-windows-x86_64.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64-older-cpus.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64-v3.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64-v4.zip": null,
- "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.0/getaway-windows-x86_64.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-windows-x86_64-older-cpus.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-windows-x86_64-v3.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-windows-x86_64-v4.zip": null,
+ "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-windows-x86_64.zip": null,
  "https://github.com/Shabbypenguin/PokeMMO-Prospero/releases/download/v1.0.7/PPSA98001.zip": {
   "kind": "app",
   "title_id": "PPSA98001",
@@ -714,10 +712,10 @@
    "PPSA75837/jc-scan.elf"
   ]
  },
- "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.4/PPSA77711.zip": {
+ "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip": {
   "kind": "app",
   "title_id": "PPSA77711",
-  "installed_size": 90084970,
+  "installed_size": 90173135,
   "elfs": []
  },
  "https://github.com/StonedModder/PShare/releases/download/1.0/PPSA99773.zip": {
@@ -1866,11 +1864,11 @@
  },
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta-redump-keys.zip": null,
  "https://github.com/owenksmith24-tech/RPCS3-PS5-Port-Build-/releases/download/Release-1.2.2-Beta/RPCS3-5-v1.2.2-beta.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-linux-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-linux-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-win-arm64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-14.0.12-win-x64.zip": null,
- "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/PS5Upload-Play-FAKE99261-14.0.12.zip": {
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-win-arm64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-win-x64.zip": null,
+ "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip": {
   "kind": "app",
   "title_id": "FAKE99261",
   "installed_size": 52054698,
