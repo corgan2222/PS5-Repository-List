@@ -1,8 +1,37 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-28T00:41:52Z",
+  "updated": "2026-12-28T07:48:53Z",
   "payloads": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-14.0.14.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.14",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 2120,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "ps5-ezremote-client",
       "name": "ps5-ezremote-client",
@@ -24,35 +53,6 @@
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-14.0.13.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-27",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.13",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 2100,
-      "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
-        }
-      ]
-    },
-    {
       "id": "zftpd-zftpd-ps4-v1-9-0-beta-3",
       "name": "zftpd (zftpd-ps4-v1.9.0-beta.3.elf)",
       "filename": "zftpd-ps4-v1.9.0-beta.3.elf",
@@ -69,7 +69,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 170,
+      "stars": 171,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -89,7 +89,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 170,
+      "stars": 171,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -109,7 +109,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 170,
+      "stars": 171,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -129,7 +129,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 170,
+      "stars": 171,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -225,7 +225,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 889,
+      "stars": 895,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -247,7 +247,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 889,
+      "stars": 895,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"

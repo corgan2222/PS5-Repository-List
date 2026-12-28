@@ -1,8 +1,83 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-28T00:41:52Z",
+  "updated": "2026-12-28T07:48:53Z",
   "packages": [
+    {
+      "id": "jobeeslair",
+      "name": "JobeesLair",
+      "kind": "app",
+      "title_id": "PPSA99471",
+      "filename": "update.zip",
+      "url": "https://github.com/JVK3R/JobeesLair/releases/download/v1.0.1/update.zip",
+      "size": 43150620,
+      "installed_size": 91123215,
+      "elfs": [
+        "PPSA99471/browser-capture.elf",
+        "PPSA99471/companion-daemon.elf",
+        "PPSA99471/lapy.elf",
+        "PPSA99471/pkg-installer.elf",
+        "PPSA99471/rar-extract.elf",
+        "PPSA99471/relauncher.elf",
+        "PPSA99471/sandbox-sweeper.elf",
+        "PPSA99471/updater.elf"
+      ],
+      "source": "https://github.com/JVK3R/JobeesLair/releases",
+      "description": "Standalone, content-neutral PS5 homebrew indexer and media framework. Proudly built alongside AI by JVK3R.",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.1",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
+      "author": "JVK3R",
+      "stars": 388,
+      "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
+    },
+    {
+      "id": "mega-man-battle-network-cyberworld-endless",
+      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+      "kind": "app",
+      "title_id": "CWEN00001",
+      "filename": "cyberworld-endless-ps5.zip",
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.3/cyberworld-endless-ps5.zip",
+      "size": 8642083,
+      "installed_size": 20015080,
+      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
+      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.30.3",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "5df22a1856295f23b83a76b7a2b59e7de1e13c91aa770b5f6db3e6405872f9bb",
+      "author": "saschb2b",
+      "stars": 66,
+      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-14.0.14.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/PS5Upload-Play-FAKE99261-14.0.14.zip",
+      "size": 19923294,
+      "installed_size": 52054698,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.14",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "af5bd9344a46129231e860bfd671ac3f173e6d237468b838e683629f623de987",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 2120,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
     {
       "id": "unofficial-stremio-ps5-port",
       "name": "unofficial-stremio-ps5-port",
@@ -46,7 +121,7 @@
       "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 104,
+      "stars": 105,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -68,36 +143,15 @@
         "PPSA99072/assets/ps5-discord.elf"
       ],
       "source": "https://github.com/abhi245y/dcord/releases",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
       "last_update": "2026-12-27",
       "added": "2026-12-01T00:00:00Z",
       "version": "v0.9.1",
       "category": "Utilities & Tools",
       "sha256": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
       "author": "abhi245y",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
-    },
-    {
-      "id": "mega-man-battle-network-cyberworld-endless",
-      "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
-      "kind": "app",
-      "title_id": "CWEN00001",
-      "filename": "cyberworld-endless-ps5.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.2/cyberworld-endless-ps5.zip",
-      "size": 8620547,
-      "installed_size": 19973880,
-      "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
-      "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
-      "last_update": "2026-12-27",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.30.2",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "faf7577b5ccd623c6c22d94cf98a7146f4f6c417a09e82ccf48c4469044ff69c",
-      "author": "saschb2b",
-      "stars": 66,
-      "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
       "id": "mortalfin",
@@ -142,7 +196,7 @@
       "group": "Emulators",
       "sha256": "e79843cdc8dca13f1b13a34c4533d834ca277dba1a00fa72bcd43fc405766c5f",
       "author": "bornaradusin",
-      "stars": 259,
+      "stars": 260,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -166,7 +220,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 273,
+      "stars": 274,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -189,29 +243,6 @@
       "author": "mateo-cogeanu",
       "stars": 70,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.13.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip",
-      "size": 19923292,
-      "installed_size": 52054698,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-27",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.13",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "2dce1ea6ff6c2c85bb19739e503c466302a38d3e36a5af8b0907f2548e577da9",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 2100,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "second-coat-london",
@@ -264,39 +295,8 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1131,
+      "stars": 1137,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
-    },
-    {
-      "id": "jobeeslair",
-      "name": "JobeesLair",
-      "kind": "app",
-      "title_id": "PPSA99471",
-      "filename": "update.zip",
-      "url": "https://github.com/JVK3R/JobeesLair/releases/download/v1.0.0/update.zip",
-      "size": 42639774,
-      "installed_size": 90485560,
-      "elfs": [
-        "PPSA99471/browser-capture.elf",
-        "PPSA99471/companion-daemon.elf",
-        "PPSA99471/lapy.elf",
-        "PPSA99471/pkg-installer.elf",
-        "PPSA99471/rar-extract.elf",
-        "PPSA99471/relauncher.elf",
-        "PPSA99471/sandbox-sweeper.elf",
-        "PPSA99471/updater.elf"
-      ],
-      "source": "https://github.com/JVK3R/JobeesLair/releases",
-      "description": "Standalone, content-neutral PS5 homebrew indexer and media framework. Proudly built alongside AI by JVK3R.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "5c8d9d451dc10c44891f47c1b91e0852323d599fdfee78810dafa953970cacfb",
-      "author": "JVK3R",
-      "stars": 383,
-      "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
       "id": "playden-ps5",
@@ -321,7 +321,7 @@
       "group": "Emulators",
       "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
       "author": "leolobato",
-      "stars": 1220,
+      "stars": 1224,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -491,7 +491,7 @@
       "category": "Networking & Servers",
       "sha256": "90b5f51909cdec3a898acba2055a30a0474eb011c0f5c64878bbc4b629bb0bfe",
       "author": "LedyBacer",
-      "stars": 190,
+      "stars": 191,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
     },
     {
@@ -613,7 +613,7 @@
       "sha256": "437e85d45e5bae0086fe4abdba7f02b5283237d963f554d5114bc63245daa40c",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 55,
+      "stars": 56,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
@@ -639,7 +639,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 747,
+      "stars": 752,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -739,7 +739,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 221,
+      "stars": 223,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1137,7 +1137,7 @@
       "sha256": "6d0a16219ed98f29f3fadef63ef19b0265ca60ccb3b8ac1483c255dcbc3a48e3",
       "author": "Darkatek7",
       "port": 7860,
-      "stars": 24,
+      "stars": 25,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -1158,7 +1158,7 @@
       "group": "Video players",
       "sha256": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "author": "02dnot",
-      "stars": 69,
+      "stars": 70,
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
@@ -1332,7 +1332,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 435,
+      "stars": 436,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1887,7 +1887,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 55,
+      "stars": 54,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2466,7 +2466,7 @@
       "group": "Recomp ports",
       "sha256": "9b7308cf93096d03b0192bce28791d790754886a29d962729a0cf5cb217f5f20",
       "author": "ChaosTheory1075",
-      "stars": 21,
+      "stars": 22,
       "icon_key": "6b03b395640550350646e090dc5ea03d2990350769aecc9f951062d9f2d9f65a"
     },
     {
@@ -3294,7 +3294,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 441,
+      "stars": 442,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3623,7 +3623,7 @@
       "group": "Audio",
       "sha256": "f8694656731be11b098e28719b8b5b92e660452bab512cbd29f24e83d75a375d",
       "author": "HaydenGriffin",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "956220da4b51a0c78e1ce8be3db460f8a5b9305fb0c3f3a5201b8af80a44f8a9"
     },
     {
@@ -3736,7 +3736,7 @@
       "group": "Audio",
       "sha256": "3c6d57ab42829577ccfde9a7f530ec8e3860e456f1c1244f93a1341d4969e47f",
       "author": "DevvNirvana",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "1b574aafccaa2570a9faa2a12a62e4fa787440942c092445711de98af25637df"
     },
     {

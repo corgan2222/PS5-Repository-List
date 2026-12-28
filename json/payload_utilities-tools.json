@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-27T20:26:39Z",
+  "updated": "2026-12-28T07:48:53Z",
   "payloads": [
     {
       "id": "dcord-dcord-installer",
@@ -10,14 +10,14 @@
       "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer.elf",
       "source": "https://github.com/abhi245y/dcord/releases",
       "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer.elf",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
       "last_update": "2026-12-27",
       "added": "2026-12-27T15:55:22Z",
       "version": "v0.9.1",
       "category": "Utilities & Tools",
       "checksum": "948a97df48aecd4e89d1c1868bba4e75b07111404f64a704d9b2bf2fc6d16e82",
       "author": "abhi245y",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -27,14 +27,14 @@
       "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-offline.elf",
       "source": "https://github.com/abhi245y/dcord/releases",
       "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-offline.elf",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
       "last_update": "2026-12-27",
       "added": "2026-12-27T15:55:22Z",
       "version": "v0.9.1",
       "category": "Utilities & Tools",
       "checksum": "fb93756e7607d35857cad3e47aa1e4685c030141d4672b32af9ce83a5bb8b184",
       "author": "abhi245y",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -44,14 +44,14 @@
       "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-online.elf",
       "source": "https://github.com/abhi245y/dcord/releases",
       "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-online.elf",
-      "description": "Native Unofficial Discord client for Jailbroken PS5",
+      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
       "last_update": "2026-12-27",
       "added": "2026-12-27T15:55:22Z",
       "version": "v0.9.1",
       "category": "Utilities & Tools",
       "checksum": "3a17d65ffc1aa59abb982db23844a643a83d7e0f649bf3ca5960d9249499e929",
       "author": "abhi245y",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -69,7 +69,7 @@
       "group": "Controllers",
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
       "author": "ItsBlurf",
-      "stars": 184,
+      "stars": 185,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -246,7 +246,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 349,
+      "stars": 352,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -359,7 +359,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 221,
+      "stars": 223,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
