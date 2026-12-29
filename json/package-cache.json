@@ -54,11 +54,11 @@
    "PPSA99002/self-updater.elf"
   ]
  },
- "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/PS5ThemesApp-1.10.zip": null,
- "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/Themes-App-1.10-install.zip": {
+ "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/PS5ThemesApp-1.15.zip": null,
+ "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/Themes-App-1.15-install.zip": {
   "kind": "app",
   "title_id": "PPSA97103",
-  "installed_size": 55812809,
+  "installed_size": 56300841,
   "elfs": [
    "PPSA97103/assets/payload/ps5-theme.elf"
   ]
@@ -196,18 +196,18 @@
    "PPSA99576/payloads/ps5sd-fan.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/PPSA47989-debug.zip": {
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/PPSA47989-debug.zip": {
   "kind": "app",
   "title_id": "PPSA47989",
-  "installed_size": 62042330,
+  "installed_size": 62058938,
   "elfs": [
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
  },
- "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/PPSA47989.zip": {
+ "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/PPSA47989.zip": {
   "kind": "app",
   "title_id": "PPSA47989",
-  "installed_size": 62153682,
+  "installed_size": 62153922,
   "elfs": [
    "PPSA47989/payloads/prospero_sunshine.elf"
   ]
@@ -555,20 +555,20 @@
   "elfs": []
  },
  "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.3/fceumm-ps5-v1.3-src.zip": null,
- "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0-PPSA99921.zip": {
+ "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.6.0/GenesisPlusGXPS5-v2.6.0-PPSA99921.zip": {
   "kind": "app",
   "title_id": "PPSA99921",
-  "installed_size": 82164268,
+  "installed_size": 82170124,
   "elfs": []
  },
- "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/genplus-ps5-v2.5.0-src.zip": null,
- "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip": {
+ "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.6.0/genplus-ps5-v2.6.0-src.zip": null,
+ "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.13/Snes9xPS5-v2.13-PPSA99922.zip": {
   "kind": "app",
   "title_id": "PPSA99922",
-  "installed_size": 26643050,
+  "installed_size": 26743658,
   "elfs": []
  },
- "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/snes9x-ps5-v2.12-src.zip": null,
+ "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.13/snes9x-ps5-v2.13-src.zip": null,
  "https://github.com/MisterTemaki/stellaPS5/releases/download/v1.0.2/StellaPS5-v1.0.2-PPSA99927.zip": {
   "kind": "app",
   "title_id": "PPSA99927",
@@ -633,26 +633,28 @@
   "elfs": []
  },
  "https://github.com/Portablelle/Codex-PS5/releases/download/v0.0.5/licenses.zip": null,
- "https://github.com/Portablelle/OpenNOW-PS5/releases/download/0.1/OpenNOW-PS5-0.1.zip": {
+ "https://github.com/Portablelle/OpenNOW-PS5/releases/download/0.4.14-test/OpenNOW-PS5-0.4.14-test.zip": {
   "kind": "app",
   "title_id": "PPSA99082",
-  "installed_size": 70083624,
-  "elfs": []
+  "installed_size": 73854593,
+  "elfs": [
+   "PPSA99082/opennow-tile-installer.elf"
+  ]
  },
- "https://github.com/Press5elect/Crux2/releases/download/v1.0.30/Crux2-v1.0.30.zip": {
+ "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip": {
   "kind": "app",
   "title_id": "PPSA99249",
-  "installed_size": 125755947,
+  "installed_size": 125932687,
   "elfs": [
    "PPSA99249/notify-relay.elf",
    "PPSA99249/sandbox-elevator.elf",
    "PPSA99249/write-broker.elf"
   ]
  },
- "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.7/PSFlyCast-v1.4.7.zip": {
+ "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.8/PSFlyCast-v1.4.8.zip": {
   "kind": "app",
   "title_id": "PPSA99247",
-  "installed_size": 75711992,
+  "installed_size": 79690230,
   "elfs": [
    "PPSA99247/notify-relay.elf",
    "PPSA99247/sandbox-elevator.elf"
@@ -1119,21 +1121,21 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-test.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 924469475,
+  "installed_size": 101168729,
+  "elfs": [
+   "PPSA11018/lapy.elf"
+  ]
+ },
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018.zip": {
+  "kind": "app",
+  "title_id": "PPSA11018",
+  "installed_size": 924469405,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
-  ]
- },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-update.zip": {
-  "kind": "app",
-  "title_id": "PPSA11018",
-  "installed_size": 101168799,
-  "elfs": [
-   "PPSA11018/lapy.elf"
   ]
  },
  "https://github.com/bps2414/lineup/releases/download/v2.0.1/Lineup-2.0.1.zip": {
@@ -1622,12 +1624,11 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/Playden-USB-Studio-win-x64.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-kit-0.51.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-ps5-0.14.0.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-kit-0.52.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-ps5-0.15.0-beta.1.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141290987,
+  "installed_size": 141588775,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",

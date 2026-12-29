@@ -1,8 +1,67 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-29T02:13:22Z",
+  "updated": "2026-12-29T18:35:22Z",
   "payloads": [
+    {
+      "id": "ps5-date-time-sync",
+      "name": "ps5-date-time-sync",
+      "filename": "ps5-date-time-sync.elf",
+      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
+      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+      "description": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.1.0",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
+      "author": "kerrdec97",
+      "stars": 45,
+      "fw_max": 1360,
+      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
+    },
+    {
+      "id": "ps5-theme-ps5-theme",
+      "name": "ps5-theme (ps5-theme.elf)",
+      "filename": "ps5-theme.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.25",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "checksum": "8780699d6b8c1b79a727e42b2bdff201861fb5f6277e4619fcd3f1e906d58c61",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 55,
+      "fw_max": 1360,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
+    {
+      "id": "ps5-theme-ps5-theme-stop",
+      "name": "ps5-theme (ps5-theme-stop.elf)",
+      "filename": "ps5-theme-stop.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.25",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "checksum": "ae13bee324f14d155ed8f20b75af769ebb376a3a06073c591defef11402094c3",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 55,
+      "fw_max": 1360,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
     {
       "id": "dcord-dcord-installer",
       "name": "dcord (dcord-installer.elf)",
@@ -17,7 +76,7 @@
       "category": "Utilities & Tools",
       "checksum": "9cfd5cc59ac66d509630b8248617e284b750f200f3e555eb381b7a6d26f1720c",
       "author": "abhi245y",
-      "stars": 61,
+      "stars": 63,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -34,7 +93,7 @@
       "category": "Utilities & Tools",
       "checksum": "b4b38c99d0d73690708ce42a7c93b31ad88e65a1d25e9fd3dd4a2fa3d15ff27a",
       "author": "abhi245y",
-      "stars": 61,
+      "stars": 63,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -51,7 +110,24 @@
       "category": "Utilities & Tools",
       "checksum": "b8fea69bc39924b323d3cfa947f9be253ebd0dc32a6c2aa35010d0eeee2bb702",
       "author": "abhi245y",
-      "stars": 61,
+      "stars": 63,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
+      "id": "dcord-dcord-installer-online-recovery-v9",
+      "name": "dcord (dcord-installer-online-recovery-v9.elf)",
+      "filename": "dcord-installer-online-recovery-v9.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer-online-recovery-v9.elf",
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer-online-recovery-v9.elf",
+      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
+      "last_update": "2026-12-28",
+      "added": "2026-12-29T18:35:22Z",
+      "version": "v0.9.2",
+      "category": "Utilities & Tools",
+      "checksum": "1b0cbce2806478e896e6f8cdc15ce0b2adfbd89d545c5da3a335c4f20b4443a7",
+      "author": "abhi245y",
+      "stars": 63,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -69,7 +145,7 @@
       "group": "Controllers",
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
       "author": "ItsBlurf",
-      "stars": 185,
+      "stars": 187,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -159,7 +235,7 @@
       "group": "Utilities",
       "checksum": "b48c20a3e616c02bcfbc27a456394ff86ca3c9a3a5318ff4961da21a9601e07b",
       "author": "owendswang",
-      "stars": 35,
+      "stars": 36,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -177,7 +253,7 @@
       "group": "Utilities",
       "checksum": "63fe99b10cdb6868e7a1486d74a8194ecfe0eb16dac9022dba2dd15aa52ccf2c",
       "author": "owendswang",
-      "stars": 35,
+      "stars": 36,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -246,7 +322,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 356,
+      "stars": 359,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -383,46 +459,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "ps5-theme-ps5-theme",
-      "name": "ps5-theme (ps5-theme.elf)",
-      "filename": "ps5-theme.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.05",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 55,
-      "fw_max": 1360,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
-      "id": "ps5-theme-ps5-theme-stop",
-      "name": "ps5-theme (ps5-theme-stop.elf)",
-      "filename": "ps5-theme-stop.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf",
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-12-17",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.05",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "checksum": "0906ffa677cc9a0e634b9d79d7dd517e46c3a56a56e06b5bbc8f4b0f48fc5689",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 55,
-      "fw_max": 1360,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
       "id": "ps5-control-hub-ps5-control-hub-diag-v026",
       "name": "PS5-Control-Hub (ps5-control-hub-diag-v026.elf)",
       "filename": "ps5-control-hub-diag-v026.elf",
@@ -437,7 +473,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 60,
+      "stars": 61,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -455,7 +491,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 60,
+      "stars": 61,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -473,7 +509,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 14,
+      "stars": 15,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -590,7 +626,7 @@
       "author": "ramalhoboss",
       "port": 9076,
       "port_protocol": "tcp",
-      "stars": 44,
+      "stars": 45,
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06",
@@ -809,7 +845,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 47,
+      "stars": 50,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -1407,25 +1443,6 @@
       "author": "ps5-payload-dev",
       "stars": 2,
       "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
-    },
-    {
-      "id": "ps5-date-time-sync",
-      "name": "ps5-date-time-sync",
-      "filename": "ps5-date-time-sync.elf",
-      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
-      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-      "description": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
-      "last_update": "2026-08-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "author": "kerrdec97",
-      "stars": 45,
-      "fw_max": 1360,
-      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
       "id": "ps-play",

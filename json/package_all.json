@@ -1,27 +1,53 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-29T10:31:57Z",
+  "updated": "2026-12-29T18:35:22Z",
   "packages": [
+    {
+      "id": "crux2",
+      "name": "Crux2",
+      "kind": "app",
+      "title_id": "PPSA99249",
+      "filename": "Crux2-v1.0.31.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip",
+      "size": 49636935,
+      "installed_size": 125932687,
+      "elfs": [
+        "PPSA99249/notify-relay.elf",
+        "PPSA99249/sandbox-elevator.elf",
+        "PPSA99249/write-broker.elf"
+      ],
+      "source": "https://github.com/Press5elect/Crux2/releases",
+      "description": "Port of PCSX2 for PS5",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.31",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "99b288861f294955aa6d0f903c155d9ff8ef6140af749278de1d2933743c36ed",
+      "author": "Press5elect",
+      "stars": 35,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
+    },
     {
       "id": "genplusgxps5",
       "name": "genplusgxPS5",
       "kind": "app",
       "title_id": "PPSA99921",
-      "filename": "GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
-      "size": 82165508,
-      "installed_size": 82164268,
+      "filename": "GenesisPlusGXPS5-v2.6.0-PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.6.0/GenesisPlusGXPS5-v2.6.0-PPSA99921.zip",
+      "size": 82171364,
+      "installed_size": 82170124,
       "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
       "description": "Port of Genesis-Plus-GX for PS5: Mega Drive / Genesis, Sega CD, Master System, Game Gear, SG-1000 and 32X (PicoDrive)",
       "last_update": "2026-12-29",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "f88aa980498a11db40c67dc296072e0fb886d51b614f948c5594cf4a91910473",
+      "sha256": "89c876aa3344925e19cc3f3dcf15b1b1f5109fb7d0f676dbdf03e4dd34f0d401",
       "author": "MisterTemaki",
-      "stars": 14,
+      "stars": 15,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -44,6 +70,30 @@
       "author": "saschb2b",
       "stars": 66,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "opennow-ps5",
+      "name": "OpenNOW-PS5",
+      "kind": "app",
+      "title_id": "PPSA99082",
+      "filename": "OpenNOW-PS5-0.4.14-test.zip",
+      "url": "https://github.com/Portablelle/OpenNOW-PS5/releases/download/0.4.14-test/OpenNOW-PS5-0.4.14-test.zip",
+      "size": 28748385,
+      "installed_size": 73854593,
+      "elfs": [
+        "PPSA99082/opennow-tile-installer.elf"
+      ],
+      "source": "https://github.com/Portablelle/OpenNOW-PS5/releases",
+      "description": "Native GeForce NOW client for PS5 (temporary home while the OpenCloudGaming org is unavailable)",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "0.4.14-test",
+      "category": "Networking & Servers",
+      "group": "Cloud gaming",
+      "sha256": "8c8170a47dbe01a837703a74c64d6606910fbeb5af54e599e70865bf5c50c450",
+      "author": "Portablelle",
+      "stars": 10,
+      "icon_key": "94cce40324ab910d2cb64601c8710d3d6319639dc2857b1e7851c07c79516afb"
     },
     {
       "id": "orion-media-center",
@@ -72,8 +122,110 @@
       "sha256": "2b1f66eb7799a2b3dad3ab6f373d3c9213f570a8eb52cc25e9358fa5e90e9590",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 60,
+      "stars": 61,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
+    },
+    {
+      "id": "pc5-ppsa11018",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018.zip",
+      "size": 321537729,
+      "installed_size": 924469405,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.7.3",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "17bc22ce4246418b8bb086a97f713095f67c95f9ffade22d1ecbb3b04f55cae2",
+      "author": "bornaradusin",
+      "stars": 263,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.15.0-beta.1.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-ps5-0.15.0-beta.1.zip",
+      "size": 61466227,
+      "installed_size": 141588775,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.15.0-beta.1",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "cb45fd3658ed1080815bcc4db7942d7798885165de0b4ceca2566f087dd1b770",
+      "author": "leolobato",
+      "stars": 1247,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "prosperosunshine-ppsa47989",
+      "name": "ProsperoSunshine",
+      "kind": "app",
+      "title_id": "PPSA47989",
+      "filename": "PPSA47989.zip",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/PPSA47989.zip",
+      "size": 25933609,
+      "installed_size": 62153922,
+      "elfs": [
+        "PPSA47989/payloads/prospero_sunshine.elf"
+      ],
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.0",
+      "category": "Networking & Servers",
+      "group": "Cloud gaming",
+      "sha256": "d8afae61e03b085d8b868f7baa1dd636c4b5f97e362bd54cd31bc4fcc7f71dbf",
+      "author": "Darkatek7",
+      "port": 47990,
+      "port_protocol": "https",
+      "stars": 152,
+      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
+      "id": "ps5-theme",
+      "name": "ps5-theme",
+      "kind": "app",
+      "title_id": "PPSA97103",
+      "filename": "Themes-App-1.15-install.zip",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/Themes-App-1.15-install.zip",
+      "size": 19560930,
+      "installed_size": 56300841,
+      "elfs": [
+        "PPSA97103/assets/payload/ps5-theme.elf"
+      ],
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-17T06:55:39Z",
+      "version": "v2.25",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "sha256": "d8187efd0c2b46f19a79cba398ddca1f2ee3a9beaba7932a8e0b8b17cfed6f51",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 55,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
       "id": "ps5upload",
@@ -95,8 +247,54 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2171,
+      "stars": 2190,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "psflycast",
+      "name": "PSFlycast",
+      "kind": "app",
+      "title_id": "PPSA99247",
+      "filename": "PSFlyCast-v1.4.8.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.8/PSFlyCast-v1.4.8.zip",
+      "size": 25672943,
+      "installed_size": 79690230,
+      "elfs": [
+        "PPSA99247/notify-relay.elf",
+        "PPSA99247/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSFlycast/releases",
+      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.4.8",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "14ac692dc124ef466acbba31414e9746e3c542866fbd2c33b563d54ce4ceb276",
+      "author": "Press5elect",
+      "stars": 46,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
+    },
+    {
+      "id": "snes9xps5",
+      "name": "snes9xPS5",
+      "kind": "app",
+      "title_id": "PPSA99922",
+      "filename": "Snes9xPS5-v2.13-PPSA99922.zip",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.13/Snes9xPS5-v2.13-PPSA99922.zip",
+      "size": 26744898,
+      "installed_size": 26743658,
+      "source": "https://github.com/MisterTemaki/snes9xPS5/releases",
+      "description": "Port of Snes9x 1.63 for PS5",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.13",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "7529f7b1800d792aa25c1a34d4f8873a1bae7045e8c160e5371c30cff64fe788",
+      "author": "MisterTemaki",
+      "stars": 74,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "unofficial-stremio-ps5-port",
@@ -118,32 +316,6 @@
       "author": "Sp9nky",
       "stars": 112,
       "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
-    },
-    {
-      "id": "crux2",
-      "name": "Crux2",
-      "kind": "app",
-      "title_id": "PPSA99249",
-      "filename": "Crux2-v1.0.30.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.30/Crux2-v1.0.30.zip",
-      "size": 49560905,
-      "installed_size": 125755947,
-      "elfs": [
-        "PPSA99249/notify-relay.elf",
-        "PPSA99249/sandbox-elevator.elf",
-        "PPSA99249/write-broker.elf"
-      ],
-      "source": "https://github.com/Press5elect/Crux2/releases",
-      "description": "Port of PCSX2 for PS5",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.30",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "3879a15b6c4f49074b88b001822b68dd4fe236e483659626e6f3f4ff98f6b34f",
-      "author": "Press5elect",
-      "stars": 34,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "dcord",
@@ -171,7 +343,7 @@
       "category": "Utilities & Tools",
       "sha256": "0de025359e1cc0598179a78afbed2f452b63219a4c69a98e4d2334d190763d27",
       "author": "abhi245y",
-      "stars": 61,
+      "stars": 63,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -244,7 +416,7 @@
       "group": "Free shops",
       "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
       "author": "JVK3R",
-      "stars": 396,
+      "stars": 397,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -342,31 +514,6 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
-      "id": "psflycast",
-      "name": "PSFlycast",
-      "kind": "app",
-      "title_id": "PPSA99247",
-      "filename": "PSFlyCast-v1.4.7.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.7/PSFlyCast-v1.4.7.zip",
-      "size": 22924649,
-      "installed_size": 75711992,
-      "elfs": [
-        "PPSA99247/notify-relay.elf",
-        "PPSA99247/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSFlycast/releases",
-      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.4.7",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "4c6efc0c8d2b2c432b9d91be84f36b02a08d01a6f292f504b00a84aae02bf5bd",
-      "author": "Press5elect",
-      "stars": 46,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
       "id": "psswanstation",
       "name": "PSSwanStation",
       "kind": "app",
@@ -388,7 +535,7 @@
       "group": "Emulators",
       "sha256": "9152a157dc78a9390bd5463b8d19667a4fd2977e7d5d85d0a102a5b79aa98687",
       "author": "Press5elect",
-      "stars": 44,
+      "stars": 45,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -438,7 +585,7 @@
       "group": "Audio",
       "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
       "author": "abhi245y",
-      "stars": 31,
+      "stars": 32,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -484,33 +631,8 @@
       "group": "Video players",
       "sha256": "6d2ce572590da6640144d0ec4fb91f954c1e2e27d1cd8f96c56c1865173ff190",
       "author": "mortaljinx",
-      "stars": 4,
+      "stars": 5,
       "icon_key": "64cc59af9b64fee46b901a8d1c6aa6226bbc50f26a88933e3faa04104742a73d"
-    },
-    {
-      "id": "pc5-ppsa11018-test",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018-test.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3-test6/PPSA11018-test.zip",
-      "size": 321537772,
-      "installed_size": 924469475,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-27",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v2.7.3-test6",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "e79843cdc8dca13f1b13a34c4533d834ca277dba1a00fa72bcd43fc405766c5f",
-      "author": "bornaradusin",
-      "stars": 262,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "porpoise",
@@ -533,7 +655,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 278,
+      "stars": 280,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -608,60 +730,8 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1162,
+      "stars": 1168,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.14.0.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-ps5-0.14.0.zip",
-      "size": 61366821,
-      "installed_size": 141290987,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.14.0",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
-      "author": "leolobato",
-      "stars": 1242,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "prosperosunshine-ppsa47989",
-      "name": "ProsperoSunshine",
-      "kind": "app",
-      "title_id": "PPSA47989",
-      "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0-rc.5/PPSA47989.zip",
-      "size": 25933590,
-      "installed_size": 62153682,
-      "elfs": [
-        "PPSA47989/payloads/prospero_sunshine.elf"
-      ],
-      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
-      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0-rc.5",
-      "category": "Networking & Servers",
-      "group": "Cloud gaming",
-      "sha256": "7120e455ad3ee40551c9ee2049cbe27168355270d6cfd8bc4f1908c45f97e644",
-      "author": "Darkatek7",
-      "port": 47990,
-      "port_protocol": "https",
-      "stars": 148,
-      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
       "id": "prosperothemes",
@@ -827,7 +897,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 768,
+      "stars": 774,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -878,7 +948,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 957,
+      "stars": 958,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -1067,7 +1137,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 77,
+      "stars": 78,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1134,31 +1204,6 @@
       "author": "GUMMIBRI",
       "stars": 4,
       "icon_key": "1ec84655d12b5c3aa1358e4a3977b36617043f31747f5e2ec94af539744ac5c0"
-    },
-    {
-      "id": "ps5-theme",
-      "name": "ps5-theme",
-      "kind": "app",
-      "title_id": "PPSA97103",
-      "filename": "Themes-App-1.10-install.zip",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/Themes-App-1.10-install.zip",
-      "size": 19168065,
-      "installed_size": 55812809,
-      "elfs": [
-        "PPSA97103/assets/payload/ps5-theme.elf"
-      ],
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-12-17",
-      "added": "2026-12-17T06:55:39Z",
-      "version": "v2.05",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "sha256": "a0434d4f46ee270d9669e1ee75150cd62f509c22b7662778e96e103ec8414d22",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 55,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
       "id": "lostodysseyrecompps5",
@@ -1257,27 +1302,6 @@
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
-      "id": "snes9xps5",
-      "name": "snes9xPS5",
-      "kind": "app",
-      "title_id": "PPSA99922",
-      "filename": "Snes9xPS5-v2.12-PPSA99922.zip",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12-PPSA99922.zip",
-      "size": 26644290,
-      "installed_size": 26643050,
-      "source": "https://github.com/MisterTemaki/snes9xPS5/releases",
-      "description": "Port of Snes9x 1.63 for PS5",
-      "last_update": "2026-12-05",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.12",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "45c99600a3988c54ef8b8ef42d0b81b347916655aad2793efc91245e10e6845c",
-      "author": "MisterTemaki",
-      "stars": 73,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
       "id": "solanum-ppsa76526",
       "name": "Solanum",
       "kind": "app",
@@ -1355,7 +1379,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 180,
+      "stars": 181,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1561,7 +1585,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 492,
+      "stars": 493,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1819,7 +1843,7 @@
       "sha256": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
       "author": "quatrixone",
       "port": 11434,
-      "stars": 74,
+      "stars": 75,
       "icon_key": "b69218227a3d0f05848da90339e8133d98ddb226161d74049507b96e32253361"
     },
     {
@@ -2100,7 +2124,7 @@
       "group": "Recomp ports",
       "sha256": "81b10bef7062b85194ceed1556c1dd7a01e84f7c4fca568c9237ab6d2da17f00",
       "author": "bizkut",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2653,7 +2677,7 @@
       "group": "Recomp ports",
       "sha256": "632efadfaf9f6e73316c51268813719fa42f277a482144ae3c225894259af1b2",
       "author": "damiantw",
-      "stars": 1,
+      "stars": 2,
       "icon_key": "b1cffc717f7b64eee730a82d4902692d925a5e3fd3986ce012330b0e7068cd07"
     },
     {
@@ -3719,7 +3743,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 537,
+      "stars": 538,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -3893,7 +3917,7 @@
       "group": "Recomp ports",
       "sha256": "87ebee05437a3d28afe7c9fffd83bcc5d000e5fa5e0202e5c799ec2e8eac40fb",
       "author": "griches",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -4089,7 +4113,7 @@
       "group": "Recomp ports",
       "sha256": "854c4a5d853ffb4e1061f76afd3bba2dd6cca0daa09ffe6dfadc38271042bb99",
       "author": "griches",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -4138,7 +4162,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 846,
+      "stars": 847,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4380,7 +4404,7 @@
       "group": "Utilities",
       "sha256": "a9a07cdeac7b6ab6d6ce5faebb1e128d232ce9c173b976170a77abecdb8be807",
       "author": "StonedModder",
-      "stars": 38,
+      "stars": 39,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -4406,27 +4430,6 @@
       "author": "Marice",
       "stars": 0,
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
-    },
-    {
-      "id": "opennow-ps5",
-      "name": "OpenNOW-PS5",
-      "kind": "app",
-      "title_id": "PPSA99082",
-      "filename": "OpenNOW-PS5-0.1.zip",
-      "url": "https://github.com/Portablelle/OpenNOW-PS5/releases/download/0.1/OpenNOW-PS5-0.1.zip",
-      "size": 27728978,
-      "installed_size": 70083624,
-      "source": "https://github.com/Portablelle/OpenNOW-PS5/releases",
-      "description": "Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.",
-      "last_update": "2026-10-09",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "0.1",
-      "category": "Networking & Servers",
-      "group": "Cloud gaming",
-      "sha256": "34c773dedda97d1503144eee50f9234ff1b4170a6ff68ed0bb0f59dd2ba87309",
-      "author": "Portablelle",
-      "stars": 9,
-      "icon_key": "94cce40324ab910d2cb64601c8710d3d6319639dc2857b1e7851c07c79516afb"
     },
     {
       "id": "ps5-audio-passthrough-research",
