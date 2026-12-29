@@ -1,8 +1,29 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-28T18:42:11Z",
+  "updated": "2026-12-29T02:13:22Z",
   "packages": [
+    {
+      "id": "genplusgxps5",
+      "name": "genplusgxPS5",
+      "kind": "app",
+      "title_id": "PPSA99921",
+      "filename": "GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
+      "size": 82165508,
+      "installed_size": 82164268,
+      "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
+      "description": "Port of Genesis-Plus-GX for PS5: Mega Drive / Genesis, Sega CD, Master System, Game Gear, SG-1000 and 32X (PicoDrive)",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.5.0",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "f88aa980498a11db40c67dc296072e0fb886d51b614f948c5594cf4a91910473",
+      "author": "MisterTemaki",
+      "stars": 14,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
     {
       "id": "crux2",
       "name": "Crux2",
@@ -26,8 +47,37 @@
       "group": "Emulators",
       "sha256": "3879a15b6c4f49074b88b001822b68dd4fe236e483659626e6f3f4ff98f6b34f",
       "author": "Press5elect",
-      "stars": 32,
+      "stars": 34,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
+    },
+    {
+      "id": "dcord",
+      "name": "dcord",
+      "kind": "app",
+      "title_id": "PPSA99072",
+      "filename": "dcord-app-v0.9.2.zip",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-app-v0.9.2.zip",
+      "size": 70262186,
+      "installed_size": 132198261,
+      "elfs": [
+        "PPSA99072/assets/controller-audio.elf",
+        "PPSA99072/assets/dcord-capture.elf",
+        "PPSA99072/assets/dcord-control-center.elf",
+        "PPSA99072/assets/dcord-overlay-restart.elf",
+        "PPSA99072/assets/dcord-overlay.elf",
+        "PPSA99072/assets/dcord.elf",
+        "PPSA99072/assets/ps5-discord.elf"
+      ],
+      "source": "https://github.com/abhi245y/dcord/releases",
+      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.2",
+      "category": "Utilities & Tools",
+      "sha256": "0de025359e1cc0598179a78afbed2f452b63219a4c69a98e4d2334d190763d27",
+      "author": "abhi245y",
+      "stars": 61,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "fbneo-ps5",
@@ -48,6 +98,27 @@
       "sha256": "7e310bef405e8d506ae26fa42305ba6aa88b6bdd4ef3e39ecdbb392c44c0e68d",
       "author": "MisterTemaki",
       "stars": 22,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
+      "id": "fceummps5",
+      "name": "fceummPS5",
+      "kind": "app",
+      "title_id": "PPSA99013",
+      "filename": "NESFCEUmmPS5-v1.3-PPSA99013.zip",
+      "url": "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.3/NESFCEUmmPS5-v1.3-PPSA99013.zip",
+      "size": 28650246,
+      "installed_size": 28649006,
+      "source": "https://github.com/MisterTemaki/fceummPS5/releases",
+      "description": "Port of FCEUmm for PS5",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.3",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "9f7fbb5eebc98cdb7f625ee5615b1b56d8b9b41a75dd23f314a65e7c2b854eb1",
+      "author": "MisterTemaki",
+      "stars": 5,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -78,7 +149,7 @@
       "group": "Free shops",
       "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
       "author": "JVK3R",
-      "stars": 392,
+      "stars": 394,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -120,7 +191,7 @@
         "PPSA99062/assets/payloads/orion-smbshare.elf"
       ],
       "source": "https://github.com/XeN-Made/Orion-Media-Center/releases",
-      "description": "",
+      "description": "A launcher for jailbroken PS5 consoles: games, homebrew, media apps and emulated games in one library.",
       "last_update": "2026-12-28",
       "added": "2026-12-01T00:00:00Z",
       "version": "01.400.000",
@@ -129,8 +200,32 @@
       "sha256": "cc347c70f8a296d51ecc893e301bbb46ad5685bfa47437211d2c2bf8493a4ffc",
       "author": "XeN-Made",
       "port": 9062,
-      "stars": 57,
+      "stars": 60,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
+    },
+    {
+      "id": "photo-splat-vr",
+      "name": "photo-splat-vr",
+      "kind": "app",
+      "title_id": "PPSA99770",
+      "filename": "photo-splat-vr-v0.7.1.zip",
+      "url": "https://github.com/Papyszoo/photo-splat-vr/releases/download/v0.7.1/photo-splat-vr-v0.7.1.zip",
+      "size": 34470086,
+      "installed_size": 109974853,
+      "elfs": [
+        "PPSA99770/helper/splat-helper.elf"
+      ],
+      "source": "https://github.com/Papyszoo/photo-splat-vr/releases",
+      "description": "Turn one photo into a 3D Gaussian splat scene on a jailbroken PS5 and view it in PlayStation VR2",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.7.1",
+      "category": "Utilities & Tools",
+      "group": "AI",
+      "sha256": "7edb014d11ca52e1e3ae13b54720518ab242668e7ec49a7343c9565a9d5e3691",
+      "author": "Papyszoo",
+      "stars": 1,
+      "icon_key": "1a9868a81edff2018251c1d2a0060f57871afa652ae9d2c4a7feb4065041ed31"
     },
     {
       "id": "prosperotv",
@@ -159,6 +254,50 @@
       "icon_key": "7e513b1d1b43d20a2b6b4ea361275f44d238f81e2ebe50e56c8f676793da8ed0"
     },
     {
+      "id": "ps5-cooling-system-center-pro-fake86921",
+      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
+      "kind": "app",
+      "title_id": "FAKE86921",
+      "filename": "FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86921.zip",
+      "size": 88086716,
+      "installed_size": 88070414,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.7",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "fac2322f075d1b0939f9c4532bde1cfe30dd840eb6dc2c9a8feedc9cf625eb52",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 30,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86922",
+      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
+      "kind": "app",
+      "title_id": "FAKE86922",
+      "filename": "FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86922.zip",
+      "size": 48519487,
+      "installed_size": 48518443,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.7",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "00f7f32d71c57dafd0fd1b75f628e3816fb8c97a8dbfca061d4fb762ce4f97bf",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 30,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
@@ -178,8 +317,33 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2139,
+      "stars": 2162,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "psflycast",
+      "name": "PSFlycast",
+      "kind": "app",
+      "title_id": "PPSA99247",
+      "filename": "PSFlyCast-v1.4.7.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.7/PSFlyCast-v1.4.7.zip",
+      "size": 22924649,
+      "installed_size": 75711992,
+      "elfs": [
+        "PPSA99247/notify-relay.elf",
+        "PPSA99247/sandbox-elevator.elf"
+      ],
+      "source": "https://github.com/Press5elect/PSFlycast/releases",
+      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.4.7",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "4c6efc0c8d2b2c432b9d91be84f36b02a08d01a6f292f504b00a84aae02bf5bd",
+      "author": "Press5elect",
+      "stars": 46,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "psswanstation",
@@ -232,24 +396,49 @@
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
+      "id": "spot5",
+      "name": "spot5",
+      "kind": "app",
+      "title_id": "PPSA99061",
+      "filename": "PPSA99061.zip",
+      "url": "https://github.com/abhi245y/spot5/releases/download/v1.2.0/PPSA99061.zip",
+      "size": 12327285,
+      "installed_size": 41046038,
+      "elfs": [
+        "PPSA99061/assets/mdns-helper.elf",
+        "PPSA99061/assets/spot5-core.elf"
+      ],
+      "source": "https://github.com/abhi245y/spot5/releases",
+      "description": "Unofficial Spotify app for jailbroken PS5 consoles, with background play in games",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.2.0",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
+      "author": "abhi245y",
+      "stars": 30,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
+    {
       "id": "unofficial-stremio-ps5-port",
       "name": "unofficial-stremio-ps5-port",
       "kind": "app",
       "title_id": "PPSA77711",
       "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.2/PPSA77711.zip",
-      "size": 31099410,
-      "installed_size": 90173135,
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.5.3/PPSA77711.zip",
+      "size": 31207460,
+      "installed_size": 90386402,
       "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
       "description": "Unofficial Stremio client for the PS5",
       "last_update": "2026-12-28",
       "added": "2026-12-27T08:22:11Z",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "category": "Utilities & Tools",
       "group": "Video players",
-      "sha256": "60c467e335bced073e060b4de20244b0ad638ba49036110076677a22e2c2c691",
+      "sha256": "9a0a514f7a48bb4fc74a02d5a369c4f1fd7ac1980377b9d0d9dcbaec3ce4c85f",
       "author": "Sp9nky",
-      "stars": 109,
+      "stars": 111,
       "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
     },
     {
@@ -276,35 +465,6 @@
       "port": 5940,
       "stars": 106,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
-    },
-    {
-      "id": "dcord",
-      "name": "dcord",
-      "kind": "app",
-      "title_id": "PPSA99072",
-      "filename": "dcord-app-v0.9.1.zip",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-app-v0.9.1.zip",
-      "size": 70152813,
-      "installed_size": 131944218,
-      "elfs": [
-        "PPSA99072/assets/controller-audio.elf",
-        "PPSA99072/assets/dcord-capture.elf",
-        "PPSA99072/assets/dcord-control-center.elf",
-        "PPSA99072/assets/dcord-overlay-restart.elf",
-        "PPSA99072/assets/dcord-overlay.elf",
-        "PPSA99072/assets/dcord.elf",
-        "PPSA99072/assets/ps5-discord.elf"
-      ],
-      "source": "https://github.com/abhi245y/dcord/releases",
-      "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
-      "last_update": "2026-12-27",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9.1",
-      "category": "Utilities & Tools",
-      "sha256": "dc4a9f7e8b89c3f5bdeccf3193add88fdf42bb226f40f238bc4e09a9d3161d19",
-      "author": "abhi245y",
-      "stars": 60,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "mortalfin",
@@ -373,7 +533,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 275,
+      "stars": 277,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -394,7 +554,7 @@
       "group": "Recomp ports",
       "sha256": "c932312abc07fbb45e5b9e2369f6459dedcdfda4cacc6ae40a386f1fd3a64ec0",
       "author": "mateo-cogeanu",
-      "stars": 70,
+      "stars": 71,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -448,7 +608,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1143,
+      "stars": 1155,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -474,7 +634,7 @@
       "group": "Emulators",
       "sha256": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
       "author": "leolobato",
-      "stars": 1230,
+      "stars": 1235,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -526,50 +686,6 @@
       "author": "Darkatek7",
       "stars": 26,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86921",
-      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
-      "kind": "app",
-      "title_id": "FAKE86921",
-      "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/FAKE86921.zip",
-      "size": 87834597,
-      "installed_size": 87818295,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.6",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "359eeb365129cffbd4e30785d5fb0d3e0badee73a4ba7a8783f10c11da735290",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 30,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86922",
-      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
-      "kind": "app",
-      "title_id": "FAKE86922",
-      "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/FAKE86922.zip",
-      "size": 48256831,
-      "installed_size": 48255787,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.6",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "dadd51bc80ee0b5b364c851d61787213252b4960151350177d12660944ab535b",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 30,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "breeze",
@@ -644,31 +760,6 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
-      "id": "psflycast",
-      "name": "PSFlycast",
-      "kind": "app",
-      "title_id": "PPSA99247",
-      "filename": "PSFlyCast-v1.4.6.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip",
-      "size": 22899244,
-      "installed_size": 75616130,
-      "elfs": [
-        "PPSA99247/notify-relay.elf",
-        "PPSA99247/sandbox-elevator.elf"
-      ],
-      "source": "https://github.com/Press5elect/PSFlycast/releases",
-      "description": "Native Sega Dreamcast, NAOMI, NAOMI 2 and Atomiswave emulator port for jailbroken PlayStation 5.",
-      "last_update": "2026-12-25",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.4.6",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "c5c6e5304c05d2ad093760c5ecd08bcd39211270bc12d34986cb665213cbf351",
-      "author": "Press5elect",
-      "stars": 46,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
-    },
-    {
       "id": "pulse",
       "name": "pulse",
       "kind": "app",
@@ -736,7 +827,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 759,
+      "stars": 763,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -761,7 +852,7 @@
       "sha256": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 30,
+      "stars": 29,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -787,7 +878,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 954,
+      "stars": 955,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -811,7 +902,7 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 130,
+      "stars": 132,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -836,7 +927,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 228,
+      "stars": 232,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1118,27 +1209,6 @@
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
-      "id": "genplusgxps5",
-      "name": "genplusgxPS5",
-      "kind": "app",
-      "title_id": "PPSA99921",
-      "filename": "GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
-      "size": 80403860,
-      "installed_size": 80402620,
-      "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
-      "description": "Genesis Plus GX for PS5: Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 emulator with RetroAchievements, netplay, CRT shaders (GPU) and a 3D game shelf",
-      "last_update": "2026-12-06",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.4.0",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "4116820711a118d011370b7194abcaac992672cf615d84b4e675e0e1375f3428",
-      "author": "MisterTemaki",
-      "stars": 14,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
       "id": "ps5sd",
       "name": "PS5SD",
       "kind": "app",
@@ -1183,7 +1253,7 @@
       "group": "Video players",
       "sha256": "965b0e0dd169a71eb508e3dde5cb3ddcbe44dfa327c0b30d336b11e0878a4c38",
       "author": "02dnot",
-      "stars": 71,
+      "stars": 72,
       "icon_key": "7f472363259fba2793d592b438287f5fbf63b057ab30df1dd69641d6aad60328"
     },
     {
@@ -1204,7 +1274,7 @@
       "group": "Emulators",
       "sha256": "45c99600a3988c54ef8b8ef42d0b81b347916655aad2793efc91245e10e6845c",
       "author": "MisterTemaki",
-      "stars": 70,
+      "stars": 72,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -1260,7 +1330,7 @@
       "group": "Game dumps",
       "sha256": "5aeb0794b714aaa91918d268b215e9611e9adbbe53e8c1cb2fd350d387a9d9d0",
       "author": "abasow",
-      "stars": 43,
+      "stars": 44,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -1588,32 +1658,8 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1532,
+      "stars": 1533,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
-    },
-    {
-      "id": "photo-splat-vr",
-      "name": "photo-splat-vr",
-      "kind": "app",
-      "title_id": "PPSA99770",
-      "filename": "photo-splat-vr-v0.7.0.zip",
-      "url": "https://github.com/Papyszoo/photo-splat-vr/releases/download/v0.7.0/photo-splat-vr-v0.7.0.zip",
-      "size": 34472984,
-      "installed_size": 109960709,
-      "elfs": [
-        "PPSA99770/helper/splat-helper.elf"
-      ],
-      "source": "https://github.com/Papyszoo/photo-splat-vr/releases",
-      "description": "Turn one photo into a 3D Gaussian splat scene on a jailbroken PS5 and view it in PlayStation VR2",
-      "last_update": "2026-11-23",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.7.0",
-      "category": "Utilities & Tools",
-      "group": "AI",
-      "sha256": "1655f5873abd3f33e7f520147665237b5051924423888081e87efabaef2c348b",
-      "author": "Papyszoo",
-      "stars": 1,
-      "icon_key": "1a9868a81edff2018251c1d2a0060f57871afa652ae9d2c4a7feb4065041ed31"
     },
     {
       "id": "ps5-retroarch",
@@ -1639,29 +1685,8 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 491,
+      "stars": 492,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
-    },
-    {
-      "id": "fceummps5",
-      "name": "fceummPS5",
-      "kind": "app",
-      "title_id": "PPSA99013",
-      "filename": "NESFCEUmmPS5-v1.2-PPSA99013.zip",
-      "url": "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2-PPSA99013.zip",
-      "size": 28650054,
-      "installed_size": 28648814,
-      "source": "https://github.com/MisterTemaki/fceummPS5/releases",
-      "description": "Port of FCEUmm for PS5",
-      "last_update": "2026-11-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "9727145bea5a253527999e9d4888db86007aceed8d63e8ed252f24c50d3f46e4",
-      "author": "MisterTemaki",
-      "stars": 5,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "ps64",
@@ -2325,7 +2350,7 @@
       "group": "Game dumps",
       "sha256": "79f232e2067d6ff54ffc0a6758608c5220ae559d4b4c708d2ea8ae6a439dccb5",
       "author": "desstannsoftware",
-      "stars": 51,
+      "stars": 52,
       "icon_key": "85f641a52c3efe199bbc4ca36b794b5abbdc663571ed5367a62d14df1f8d51c9"
     },
     {
@@ -3644,7 +3669,7 @@
       "group": "Emulators",
       "sha256": "4c6d2fab14c696304527bdf3123647fd543b5b91edbec80607833ee9bf25eaaa",
       "author": "TheRealRetro",
-      "stars": 38,
+      "stars": 39,
       "icon_key": "6905cda65f4e545a42f07770f6a8058aaa7c4ade91aaa6c09ce8df74e2f4ddf2"
     },
     {
@@ -3669,7 +3694,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 3,
+      "stars": 4,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -4043,7 +4068,7 @@
       "group": "Recomp ports",
       "sha256": "343f8829803ecba03e8cf3168f543543771e6511dfec4e6761c60bb6f4ab8e8d",
       "author": "griches",
-      "stars": 17,
+      "stars": 18,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -4066,30 +4091,6 @@
       "author": "griches",
       "stars": 15,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
-    },
-    {
-      "id": "spot5",
-      "name": "spot5",
-      "kind": "app",
-      "title_id": "PPSA99061",
-      "filename": "PPSA99061.zip",
-      "url": "https://github.com/abhi245y/spot5/releases/download/v1.1.0/PPSA99061.zip",
-      "size": 10594238,
-      "installed_size": 36083589,
-      "elfs": [
-        "PPSA99061/assets/mdns-helper.elf"
-      ],
-      "source": "https://github.com/abhi245y/spot5/releases",
-      "description": "Spot5 - a native, standalone Spotify app for jailbroken PS5 consoles",
-      "last_update": "2026-10-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.1.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "sha256": "af10d43f274db036ba2835dbc5f429cab416c028a6247023c8f6bd7076600c6c",
-      "author": "abhi245y",
-      "stars": 29,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "ww-ps5",
@@ -4354,7 +4355,7 @@
       "group": "Video players",
       "sha256": "8c56ca5149d39fab1e4e4f8650f25e20d49e655374769765dca8c30ae2385eca",
       "author": "bilawalriaz",
-      "stars": 12,
+      "stars": 13,
       "icon_key": "9ad952498f9262493278d13b7fab807ae77e3bfc4ef0b746de9613ca04c9d451"
     },
     {
@@ -4779,7 +4780,7 @@
       "group": "Recomp ports",
       "sha256": "1b53678522e2c2f453c186ecb7af863abdf27a8b2515f8af4f1b43c8fcb17722",
       "author": "mshivam019",
-      "stars": 20,
+      "stars": 21,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {

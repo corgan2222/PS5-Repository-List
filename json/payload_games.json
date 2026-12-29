@@ -1,8 +1,26 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-28T18:42:11Z",
+  "updated": "2026-12-29T02:13:22Z",
   "payloads": [
+    {
+      "id": "genplusgxps5",
+      "name": "genplusgxPS5",
+      "filename": "GenesisPlusGXPS5-v2.5.0.elf",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0.elf",
+      "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0.elf",
+      "description": "Port of Genesis-Plus-GX for PS5: Mega Drive / Genesis, Sega CD, Master System, Game Gear, SG-1000 and 32X (PicoDrive)",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.5.0",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "7ef2b73380d71346eb5221f7be6d21439a96cffcff9a1b947526b08c748d0ad4",
+      "author": "MisterTemaki",
+      "stars": 14,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
     {
       "id": "fbneo-ps5",
       "name": "fbneo-ps5",
@@ -22,6 +40,24 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
+      "id": "fceummps5",
+      "name": "fceummPS5",
+      "filename": "NESFCEUmmPS5-v1.3.elf",
+      "url": "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.3/NESFCEUmmPS5-v1.3.elf",
+      "source": "https://github.com/MisterTemaki/fceummPS5/releases",
+      "source_direct": "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.3/NESFCEUmmPS5-v1.3.elf",
+      "description": "Port of FCEUmm for PS5",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.3",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "faab900f12d2f8cac6d585c8dcd1a28fb11f43c2c3d306faecb943f86db8dd2e",
+      "author": "MisterTemaki",
+      "stars": 5,
+      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
+    },
+    {
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
@@ -37,7 +73,7 @@
       "checksum": "d8fbbd997fe5b9cf63a6883d4123bbe8d6a330df6d8b8d5af0ed3d30f27fc156",
       "author": "gasb07",
       "port": 8765,
-      "stars": 303,
+      "stars": 305,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -58,10 +94,29 @@
       "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 534,
+      "stars": 536,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
+    },
+    {
+      "id": "ps5-pkg-manager",
+      "name": "ps5-pkg-manager",
+      "filename": "pkg-manager_v1.5.2.elf",
+      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
+      "source": "https://github.com/itsPLK/ps5-pkg-manager/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
+      "description": "A clean and intuitive package manager for PS5",
+      "last_update": "2026-12-28",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.5.2",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
+      "author": "itsPLK",
+      "port": 8844,
+      "stars": 326,
+      "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
       "id": "alembic",
@@ -133,7 +188,7 @@
       "category": "Games",
       "checksum": "c549051b8eb8a253f4ad97008ae792c0ddd54cda74bad4524d5cfa9c74d783ed",
       "author": "elripalda",
-      "stars": 275,
+      "stars": 277,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -152,7 +207,7 @@
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "author": "quer3q",
       "port": 8095,
-      "stars": 738,
+      "stars": 739,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -170,7 +225,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1230,
+      "stars": 1235,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -188,7 +243,7 @@
       "group": "Emulators",
       "checksum": "043d596708e4f90b16c8ae109a541583da3a50a1f7c9213ae098145efef4f1a7",
       "author": "darkxex",
-      "stars": 130,
+      "stars": 132,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -207,7 +262,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 2016,
+      "stars": 2021,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -230,24 +285,6 @@
       "icon_key": "9a4ad6e33224cd9a01833e06bb445008d9e33030c3ba5cd2f6df2fd9a2d3f036"
     },
     {
-      "id": "genplusgxps5",
-      "name": "genplusgxPS5",
-      "filename": "GenesisPlusGXPS5-v2.4.0.elf",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf",
-      "source": "https://github.com/MisterTemaki/genplusgxPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf",
-      "description": "Genesis Plus GX for PS5: Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 emulator with RetroAchievements, netplay, CRT shaders (GPU) and a 3D game shelf",
-      "last_update": "2026-12-06",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.4.0",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "8185b699af0d5b09c73004f925f9372e8ab71d21b5c8e4b0dfe987018ff9c96d",
-      "author": "MisterTemaki",
-      "stars": 14,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
       "id": "snes9xps5",
       "name": "snes9xPS5",
       "filename": "Snes9xPS5-v2.12.elf",
@@ -262,7 +299,7 @@
       "group": "Emulators",
       "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
       "author": "MisterTemaki",
-      "stars": 70,
+      "stars": 72,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
@@ -298,7 +335,7 @@
       "group": "Game dumps",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "author": "abasow",
-      "stars": 43,
+      "stars": 44,
       "icon_key": "cdae60428b5eebc13ab3eadd1e9b2e389b5954d8c987c772e95d869433933a4d"
     },
     {
@@ -316,7 +353,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1794,
+      "stars": 1796,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -334,7 +371,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1794,
+      "stars": 1796,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -352,7 +389,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1794,
+      "stars": 1796,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -390,7 +427,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1532,
+      "stars": 1533,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -432,24 +469,6 @@
       "port_protocol": "tcp",
       "stars": 0,
       "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
-    },
-    {
-      "id": "fceummps5",
-      "name": "fceummPS5",
-      "filename": "NESFCEUmmPS5-v1.2.elf",
-      "url": "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2.elf",
-      "source": "https://github.com/MisterTemaki/fceummPS5/releases",
-      "source_direct": "https://github.com/MisterTemaki/fceummPS5/releases/download/v1.2/NESFCEUmmPS5-v1.2.elf",
-      "description": "Port of FCEUmm for PS5",
-      "last_update": "2026-11-20",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "e7786fd8eb9abf14d9f0442a7103aab8a5dd34dda1388a54e5245b69f3354844",
-      "author": "MisterTemaki",
-      "stars": 5,
-      "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
       "id": "ps5-package-receiver-elf-pkg-receiver",
@@ -676,25 +695,6 @@
       "icon_key": "14a92757ec19ff3bf05036beb055fc3293657d2ee8a8344fb16a2bf3bd478f3b"
     },
     {
-      "id": "ps5-pkg-manager",
-      "name": "ps5-pkg-manager",
-      "filename": "pkg-manager_v1.5.1.elf",
-      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
-      "source": "https://github.com/itsPLK/ps5-pkg-manager/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
-      "description": "A clean and intuitive package manager for PS5",
-      "last_update": "2026-10-10",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.5.1",
-      "category": "Games",
-      "group": "PKG tools",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
-      "author": "itsPLK",
-      "port": 8844,
-      "stars": 325,
-      "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
-    },
-    {
       "id": "vita5",
       "name": "VITA5",
       "filename": "VITA5-payload.elf",
@@ -711,25 +711,6 @@
       "author": "StonedModder",
       "stars": 14,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
-    },
-    {
-      "id": "pkg-sender",
-      "name": "pkg-sender",
-      "filename": "pkg-receiver.elf",
-      "url": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/pkg-receiver.elf",
-      "source": "https://github.com/Loopayeh/pkg-sender/releases",
-      "source_direct": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.2.9/pkg-receiver.elf",
-      "description": "PKG Sender — install PS4/PS5 packages over LAN. Pick games on PC, auto-find the console, queue and install. No USB, no manual IP.",
-      "last_update": "2026-10-04",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2.9",
-      "category": "Games",
-      "group": "PKG tools",
-      "checksum": "6946d52c6c04a3f43d3141a505394ba8e0c6923f17fe471054e11567c9a526c7",
-      "author": "Loopayeh",
-      "port": 12800,
-      "stars": 282,
-      "icon_key": "db546e3a994a1afada3efb5db7136fd5032056b4b7b2f2df3bb174613244409b"
     },
     {
       "id": "ps5-app-dumper",

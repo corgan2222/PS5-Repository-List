@@ -1,57 +1,57 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-28T07:48:53Z",
+  "updated": "2026-12-29T02:13:22Z",
   "payloads": [
     {
       "id": "dcord-dcord-installer",
       "name": "dcord (dcord-installer.elf)",
       "filename": "dcord-installer.elf",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer.elf",
       "source": "https://github.com/abhi245y/dcord/releases",
-      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer.elf",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer.elf",
       "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
-      "last_update": "2026-12-27",
+      "last_update": "2026-12-28",
       "added": "2026-12-27T15:55:22Z",
-      "version": "v0.9.1",
+      "version": "v0.9.2",
       "category": "Utilities & Tools",
-      "checksum": "948a97df48aecd4e89d1c1868bba4e75b07111404f64a704d9b2bf2fc6d16e82",
+      "checksum": "9cfd5cc59ac66d509630b8248617e284b750f200f3e555eb381b7a6d26f1720c",
       "author": "abhi245y",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "dcord-dcord-installer-offline",
       "name": "dcord (dcord-installer-offline.elf)",
       "filename": "dcord-installer-offline.elf",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-offline.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer-offline.elf",
       "source": "https://github.com/abhi245y/dcord/releases",
-      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-offline.elf",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer-offline.elf",
       "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
-      "last_update": "2026-12-27",
+      "last_update": "2026-12-28",
       "added": "2026-12-27T15:55:22Z",
-      "version": "v0.9.1",
+      "version": "v0.9.2",
       "category": "Utilities & Tools",
-      "checksum": "fb93756e7607d35857cad3e47aa1e4685c030141d4672b32af9ce83a5bb8b184",
+      "checksum": "b4b38c99d0d73690708ce42a7c93b31ad88e65a1d25e9fd3dd4a2fa3d15ff27a",
       "author": "abhi245y",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
       "id": "dcord-dcord-installer-online",
       "name": "dcord (dcord-installer-online.elf)",
       "filename": "dcord-installer-online.elf",
-      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-online.elf",
+      "url": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer-online.elf",
       "source": "https://github.com/abhi245y/dcord/releases",
-      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.1/dcord-installer-online.elf",
+      "source_direct": "https://github.com/abhi245y/dcord/releases/download/v0.9.2/dcord-installer-online.elf",
       "description": "Unofficial Fully featrures Discord client for Jailbroken PS5",
-      "last_update": "2026-12-27",
+      "last_update": "2026-12-28",
       "added": "2026-12-27T15:55:22Z",
-      "version": "v0.9.1",
+      "version": "v0.9.2",
       "category": "Utilities & Tools",
-      "checksum": "3a17d65ffc1aa59abb982db23844a643a83d7e0f649bf3ca5960d9249499e929",
+      "checksum": "b8fea69bc39924b323d3cfa947f9be253ebd0dc32a6c2aa35010d0eeee2bb702",
       "author": "abhi245y",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -159,7 +159,7 @@
       "group": "Utilities",
       "checksum": "b48c20a3e616c02bcfbc27a456394ff86ca3c9a3a5318ff4961da21a9601e07b",
       "author": "owendswang",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -177,7 +177,7 @@
       "group": "Utilities",
       "checksum": "63fe99b10cdb6868e7a1486d74a8194ecfe0eb16dac9022dba2dd15aa52ccf2c",
       "author": "owendswang",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -227,7 +227,7 @@
       "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
       "author": "X-F1REBALL-X",
       "port": 1000,
-      "stars": 25,
+      "stars": 26,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -246,7 +246,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 352,
+      "stars": 354,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -264,7 +264,7 @@
       "group": "AI",
       "checksum": "4e52424adc6c9468db8a5178d4666031227222b199997e8510642d8acb3368b6",
       "author": "Darkatek7",
-      "stars": 12,
+      "stars": 13,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -282,7 +282,7 @@
       "group": "AI",
       "checksum": "d8f232704a6a2cf145266d1dc024a675e2c02df391e6ed597e9ad4f25500e95f",
       "author": "Darkatek7",
-      "stars": 12,
+      "stars": 13,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -300,7 +300,7 @@
       "group": "AI",
       "checksum": "a5dad06350bb95d55651fe6a6283d7caee575c3db147a577637d2cb629a8dd25",
       "author": "Darkatek7",
-      "stars": 12,
+      "stars": 13,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -340,7 +340,7 @@
       "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 30,
+      "stars": 29,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -359,7 +359,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 228,
+      "stars": 232,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -437,7 +437,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 59,
+      "stars": 60,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -455,7 +455,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 59,
+      "stars": 60,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -473,7 +473,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 11,
+      "stars": 13,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -516,7 +516,7 @@
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 26,
+      "stars": 27,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -534,7 +534,7 @@
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 26,
+      "stars": 27,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -570,7 +570,7 @@
       "group": "Utilities",
       "checksum": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf",
       "author": "porhe911",
-      "stars": 16,
+      "stars": 17,
       "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
     },
     {
@@ -809,7 +809,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -902,7 +902,7 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
       "port": 8090,
-      "stars": 37,
+      "stars": 35,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -1071,7 +1071,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 162,
+      "stars": 163,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
