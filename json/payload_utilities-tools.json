@@ -1,8 +1,48 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-30T00:11:29Z",
+  "updated": "2026-12-30T07:40:56Z",
   "payloads": [
+    {
+      "id": "ps5-theme-ps5-theme",
+      "name": "ps5-theme (ps5-theme.elf)",
+      "filename": "ps5-theme.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme.elf",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.30",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "checksum": "f2e0b8a366fc7f15bd22dbcce3c20e830f8db1bbae6afccfd8b1b2c5e218570b",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 55,
+      "fw_max": 1360,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
+    {
+      "id": "ps5-theme-ps5-theme-stop",
+      "name": "ps5-theme (ps5-theme-stop.elf)",
+      "filename": "ps5-theme-stop.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme-stop.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme-stop.elf",
+      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.30",
+      "category": "Utilities & Tools",
+      "group": "Themes & avatars",
+      "checksum": "7e4ae00e3da05707a2cb79e8a47dfd4c9f40a02ac3e56e70e89c519cda7c26ef",
+      "author": "Blaze414",
+      "port": 8095,
+      "stars": 55,
+      "fw_max": 1360,
+      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+    },
     {
       "id": "ps5-date-time-sync",
       "name": "ps5-date-time-sync",
@@ -52,46 +92,6 @@
           "protocol": "tcp"
         }
       ]
-    },
-    {
-      "id": "ps5-theme-ps5-theme",
-      "name": "ps5-theme (ps5-theme.elf)",
-      "filename": "ps5-theme.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.25",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "checksum": "8780699d6b8c1b79a727e42b2bdff201861fb5f6277e4619fcd3f1e906d58c61",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 55,
-      "fw_max": 1360,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
-    },
-    {
-      "id": "ps5-theme-ps5-theme-stop",
-      "name": "ps5-theme (ps5-theme-stop.elf)",
-      "filename": "ps5-theme-stop.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
-      "source": "https://github.com/Blaze414/ps5-theme/releases",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
-      "description": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.25",
-      "category": "Utilities & Tools",
-      "group": "Themes & avatars",
-      "checksum": "ae13bee324f14d155ed8f20b75af769ebb376a3a06073c591defef11402094c3",
-      "author": "Blaze414",
-      "port": 8095,
-      "stars": 55,
-      "fw_max": 1360,
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
       "id": "dcord-dcord-installer",
@@ -176,7 +176,7 @@
       "group": "Controllers",
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
       "author": "ItsBlurf",
-      "stars": 187,
+      "stars": 189,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -322,7 +322,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 364,
+      "stars": 365,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -416,7 +416,7 @@
       "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
       "author": "lazyboy6791",
       "port": 9797,
-      "stars": 29,
+      "stars": 31,
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
@@ -435,7 +435,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 234,
+      "stars": 236,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -509,7 +509,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 16,
+      "stars": 18,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -552,7 +552,7 @@
       "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 28,
+      "stars": 29,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -570,7 +570,7 @@
       "checksum": "748c0e291546054822608cdbe83668833c55901c1b3808b51b150fe102d131be",
       "author": "sub0x00001",
       "port": 8090,
-      "stars": 28,
+      "stars": 29,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
     },
     {
@@ -771,7 +771,7 @@
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
       "port": 7733,
-      "stars": 68,
+      "stars": 69,
       "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
     },
     {
@@ -845,7 +845,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 51,
+      "stars": 53,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -956,7 +956,7 @@
       "group": "Controllers",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
-      "stars": 27,
+      "stars": 28,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
@@ -1201,7 +1201,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 36,
+      "stars": 37,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
