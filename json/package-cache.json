@@ -699,10 +699,10 @@
    "PPSA75837/jc-scan.elf"
   ]
  },
- "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.1/PPSA77711.zip": {
+ "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.3/PPSA77711.zip": {
   "kind": "app",
   "title_id": "PPSA77711",
-  "installed_size": 90445153,
+  "installed_size": 90515618,
   "elfs": []
  },
  "https://github.com/StonedModder/PShare/releases/download/1.0/PPSA99773.zip": {
@@ -1635,13 +1635,13 @@
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-Windows-ARM64.zip": null,
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-macOS-ARM64.zip": null,
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-macOS-x64.zip": null,
- "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.341/PPSA99874.zip": {
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip": {
   "kind": "app",
   "title_id": "PPSA99874",
-  "installed_size": 419670272,
+  "installed_size": 419712397,
   "elfs": []
  },
- "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.341/client341-openal-source-relink.zip": null,
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/client344-openal-source-relink.zip": null,
  "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/FGG-PlayPods-GUI-homebrew-v0.1.5.zip": {
   "kind": "payloads",
   "installed_size": 339930,
@@ -1728,36 +1728,30 @@
  "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/PS5-Install-Helper-v1.2.0.zip": null,
  "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/dusklight-ps5-v0.1.0-linux.zip": null,
  "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/dusklight-ps5-v0.1.0-windows.zip": null,
- "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/Forza-PS5-v0.1.0-setup-linux.zip": null,
- "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/Forza-PS5-v0.1.0-setup-v1.2.0-linux.zip": null,
- "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/Forza-PS5-v0.1.0-setup-v1.3.0.zip": null,
- "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/PPSA99690.zip": {
+ "https://github.com/mshivam019/fh-ps5/releases/download/v0.2.0/Forza-PS5-v0.2.0-setup.zip": null,
+ "https://github.com/mshivam019/fh-ps5/releases/download/v0.2.0/PPSA99690.zip": {
   "kind": "app",
   "title_id": "PPSA99690",
-  "installed_size": 42341475,
+  "installed_size": 42463169,
   "elfs": []
  },
- "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/Links-Awakening-PS5-v0.1.0-setup-linux.zip": null,
- "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PPSA99670.zip": {
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.2/Links-Awakening-PS5-v0.1.2-setup-linux.zip": null,
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.2/PPSA99670.zip": {
   "kind": "app",
   "title_id": "PPSA99670",
-  "installed_size": 54352100,
+  "installed_size": 54353981,
   "elfs": []
  },
- "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PS5-Install-Helper-v1.0.0.zip": null,
- "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PS5-Install-Helper-v1.1.0.zip": null,
- "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PS5-Install-Helper-v1.2.0.zip": null,
- "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PPSA99630.zip": {
+ "https://github.com/mshivam019/la-ps5/releases/download/v0.1.2/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/PPSA99630.zip": {
   "kind": "app",
   "title_id": "PPSA99630",
-  "installed_size": 131344206,
+  "installed_size": 131619719,
   "elfs": []
  },
- "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.0.0.zip": null,
- "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.1.0.zip": null,
- "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.2.0.zip": null,
- "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/morrowind-ps5-1080p-v1.0.1-linux.zip": null,
- "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/morrowind-ps5-1080p-v1.0.1-windows.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/morrowind-ps5-1080p-v1.0.2-linux.zip": null,
+ "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/morrowind-ps5-1080p-v1.0.2-windows.zip": null,
  "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-linux.zip": null,
  "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-v1.2.0-linux.zip": null,
  "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-v1.3.0.zip": null,
@@ -1789,17 +1783,15 @@
  "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/PS5-Install-Helper-v1.2.0.zip": null,
  "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/tmm-ps5-2160p120-v1.1.0-camera-controls-linux.zip": null,
  "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.0/tmm-ps5-2160p120-v1.1.0-camera-controls-windows.zip": null,
- "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PPSA99641.zip": {
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/PPSA99641.zip": {
   "kind": "app",
   "title_id": "PPSA99641",
   "installed_size": 28139743,
   "elfs": []
  },
- "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PS5-Install-Helper-v1.0.0.zip": null,
- "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PS5-Install-Helper-v1.1.0.zip": null,
- "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PS5-Install-Helper-v1.2.0.zip": null,
- "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/Wind-Waker-HD-PS5-v0.1.2-setup.zip": null,
- "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/Wind-Waker-HD-PS5-v0.1.2-source-setup.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/Wind-Waker-HD-PS5-v0.1.3-setup.zip": null,
+ "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/Wind-Waker-HD-PS5-v0.1.3-source-setup.zip": null,
  "https://github.com/mucahidkambur/EglantinePS5/releases/download/v1.000.000/EglantinePS5-v1.000.000.zip": {
   "kind": "app",
   "title_id": "PPSA98515",

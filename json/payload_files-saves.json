@@ -1,25 +1,25 @@
 {
   "name": "PS5 Payloads - Files & Saves",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-30T15:50:56Z",
+  "updated": "2026-12-30T21:52:29Z",
   "payloads": [
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.13/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.13/garlic-savemgr.elf",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
       "description": "A Local Save Manager for your PS5",
       "last_update": "2026-12-30",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.0.13",
+      "version": "v2.0.15",
       "category": "Files & Saves",
       "group": "Saves",
-      "checksum": "682c46328d98f1965b4af3ea5f4965e397de4ebc986dbb85fe6cc08492d19ac0",
+      "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
       "author": "earthonion",
       "port": 8082,
-      "stars": 423,
+      "stars": 428,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -38,7 +38,7 @@
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "author": "owendswang",
       "port": 8888,
-      "stars": 531,
+      "stars": 533,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -57,7 +57,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 531,
+      "stars": 533,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {

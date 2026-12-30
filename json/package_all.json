@@ -1,8 +1,29 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-30T15:50:56Z",
+  "updated": "2026-12-30T21:52:29Z",
   "packages": [
+    {
+      "id": "fh-ps5",
+      "name": "fh-ps5",
+      "kind": "app",
+      "title_id": "PPSA99690",
+      "filename": "PPSA99690.zip",
+      "url": "https://github.com/mshivam019/fh-ps5/releases/download/v0.2.0/PPSA99690.zip",
+      "size": 16333829,
+      "installed_size": 42463169,
+      "source": "https://github.com/mshivam019/fh-ps5/releases",
+      "description": "",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.2.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "5d0103c5b8b40930ed10b28dd219f637ae8739ab65354c392af3d31d3df1a25a",
+      "author": "mshivam019",
+      "stars": 10,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
     {
       "id": "futbol13",
       "name": "futbol13",
@@ -29,6 +50,27 @@
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
+      "id": "la-ps5",
+      "name": "la-ps5",
+      "kind": "app",
+      "title_id": "PPSA99670",
+      "filename": "PPSA99670.zip",
+      "url": "https://github.com/mshivam019/la-ps5/releases/download/v0.1.2/PPSA99670.zip",
+      "size": 12438066,
+      "installed_size": 54353981,
+      "source": "https://github.com/mshivam019/la-ps5/releases",
+      "description": "",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.1.2",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "ee58a8667f56c4da349c89d4d489a8dee9a25b2755303acf3710ddb28c8a999f",
+      "author": "mshivam019",
+      "stars": 18,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
+    {
       "id": "mega-man-battle-network-cyberworld-endless",
       "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
       "kind": "app",
@@ -50,22 +92,43 @@
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
+      "id": "morrowind-ps5",
+      "name": "morrowind-ps5",
+      "kind": "app",
+      "title_id": "PPSA99630",
+      "filename": "PPSA99630.zip",
+      "url": "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/PPSA99630.zip",
+      "size": 52947865,
+      "installed_size": 131619719,
+      "source": "https://github.com/mshivam019/morrowind-ps5/releases",
+      "description": "Native PS5 port of OpenMW (Morrowind): 1080p, DualSense controls. Bring your own game files.",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.2",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "d6dbb8edcc420799801550a87af26c5d42a3a64973bbf31b3c6e2ab149f2fe3a",
+      "author": "mshivam019",
+      "stars": 13,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
+    {
       "id": "prosperocraft",
       "name": "ProsperoCraft",
       "kind": "app",
       "title_id": "PPSA99874",
       "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.341/PPSA99874.zip",
-      "size": 197255765,
-      "installed_size": 419670272,
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.344/PPSA99874.zip",
+      "size": 197283338,
+      "installed_size": 419712397,
       "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
       "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
       "last_update": "2026-12-30",
       "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.341",
+      "version": "01.000.344",
       "category": "Games",
       "group": "Recomp ports",
-      "sha256": "7a5a5848daf1acfe103df62b5db5b0d73762e1ea01ec83836cf5e9e24ddb6ed0",
+      "sha256": "21fb97b27c6103d6bfb0bf259b7c08c5a0a694c9a0a0f8bd45288021d5a432b6",
       "author": "mateo-cogeanu",
       "stars": 75,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
@@ -161,7 +224,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2236,
+      "stars": 2248,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -188,6 +251,48 @@
       "author": "7tg",
       "stars": 14,
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
+    },
+    {
+      "id": "unofficial-stremio-ps5-port",
+      "name": "unofficial-stremio-ps5-port",
+      "kind": "app",
+      "title_id": "PPSA77711",
+      "filename": "PPSA77711.zip",
+      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.3/PPSA77711.zip",
+      "size": 31266536,
+      "installed_size": 90515618,
+      "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
+      "description": "Unofficial Stremio client for the PS5",
+      "last_update": "2026-12-30",
+      "added": "2026-12-27T08:22:11Z",
+      "version": "v1.6.3",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "72fbb0892d84a14cd3df193fd5a6761ea8f61fdc2276a1cc10c2063fcbfc8f6e",
+      "author": "Sp9nky",
+      "stars": 113,
+      "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
+    },
+    {
+      "id": "ww-ps5",
+      "name": "ww-ps5",
+      "kind": "app",
+      "title_id": "PPSA99641",
+      "filename": "PPSA99641.zip",
+      "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.3/PPSA99641.zip",
+      "size": 7990303,
+      "installed_size": 28139743,
+      "source": "https://github.com/mshivam019/ww-ps5/releases",
+      "description": "",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "ps5-v0.1.3",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "8c04cb3d4e8c4158b79bfd27e63670c15433f596e1c362090ef56c20d6cd1ac1",
+      "author": "mshivam019",
+      "stars": 17,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
       "id": "crux2",
@@ -312,7 +417,7 @@
       "group": "Emulators",
       "sha256": "18425c6c8f5b23178cb3a46812d5c37784746f979b0b7dc046a0d9999d401f0c",
       "author": "bornaradusin",
-      "stars": 262,
+      "stars": 264,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -338,7 +443,7 @@
       "group": "Emulators",
       "sha256": "cb45fd3658ed1080815bcc4db7942d7798885165de0b4ceca2566f087dd1b770",
       "author": "leolobato",
-      "stars": 1261,
+      "stars": 1263,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -388,27 +493,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "unofficial-stremio-ps5-port",
-      "name": "unofficial-stremio-ps5-port",
-      "kind": "app",
-      "title_id": "PPSA77711",
-      "filename": "PPSA77711.zip",
-      "url": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases/download/v1.6.1/PPSA77711.zip",
-      "size": 31232952,
-      "installed_size": 90445153,
-      "source": "https://github.com/Sp9nky/unofficial-stremio-ps5-port/releases",
-      "description": "Unofficial Stremio client for the PS5",
-      "last_update": "2026-12-29",
-      "added": "2026-12-27T08:22:11Z",
-      "version": "v1.6.1",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "556b37575a1b48c82bd797411fb4f90f151631344d9b0c4a88cc1f296474d463",
-      "author": "Sp9nky",
-      "stars": 113,
-      "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
-    },
-    {
       "id": "dcord",
       "name": "dcord",
       "kind": "app",
@@ -434,7 +518,7 @@
       "category": "Utilities & Tools",
       "sha256": "0de025359e1cc0598179a78afbed2f452b63219a4c69a98e4d2334d190763d27",
       "author": "abhi245y",
-      "stars": 63,
+      "stars": 64,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -507,7 +591,7 @@
       "group": "Free shops",
       "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
       "author": "JVK3R",
-      "stars": 401,
+      "stars": 403,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -676,7 +760,7 @@
       "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 108,
+      "stars": 109,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -721,7 +805,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 281,
+      "stars": 282,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -775,7 +859,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1180,
+      "stars": 1187,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -968,7 +1052,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 960,
+      "stars": 962,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -1017,7 +1101,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 240,
+      "stars": 241,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1399,7 +1483,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 183,
+      "stars": 184,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1584,7 +1668,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 498,
+      "stars": 500,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1939,7 +2023,7 @@
       "sha256": "7cbc702f18610fc09bd361813a83dd639353c3631b7f796e620539408f395d27",
       "author": "ZiZc3",
       "port": 8080,
-      "stars": 89,
+      "stars": 88,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1960,7 +2044,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 55,
+      "stars": 54,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2123,7 +2207,7 @@
       "group": "Recomp ports",
       "sha256": "81b10bef7062b85194ceed1556c1dd7a01e84f7c4fca568c9237ab6d2da17f00",
       "author": "bizkut",
-      "stars": 27,
+      "stars": 26,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2613,7 +2697,7 @@
       "group": "Emulators",
       "sha256": "986eb9bce653f4cc30864d897b9da151030f41423ba7d9b870a97d8155c89a1d",
       "author": "heydemoura",
-      "stars": 33,
+      "stars": 34,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -3763,27 +3847,6 @@
       "icon_key": "1b574aafccaa2570a9faa2a12a62e4fa787440942c092445711de98af25637df"
     },
     {
-      "id": "fh-ps5",
-      "name": "fh-ps5",
-      "kind": "app",
-      "title_id": "PPSA99690",
-      "filename": "PPSA99690.zip",
-      "url": "https://github.com/mshivam019/fh-ps5/releases/download/v0.1.0/PPSA99690.zip",
-      "size": 16289990,
-      "installed_size": 42341475,
-      "source": "https://github.com/mshivam019/fh-ps5/releases",
-      "description": "",
-      "last_update": "2026-10-16",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.1.0",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "e39554fca8ce175ad608ba48290eeea053a17e350057e146ad6c7994fad85384",
-      "author": "mshivam019",
-      "stars": 10,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
-    },
-    {
       "id": "rush2-ps5",
       "name": "rush2-ps5",
       "kind": "app",
@@ -4007,27 +4070,6 @@
       "icon_key": "9042ba39880b13d6300f627cf8bb691ab6caab0393e722af98bd82d716a41274"
     },
     {
-      "id": "la-ps5",
-      "name": "la-ps5",
-      "kind": "app",
-      "title_id": "PPSA99670",
-      "filename": "PPSA99670.zip",
-      "url": "https://github.com/mshivam019/la-ps5/releases/download/v0.1.0/PPSA99670.zip",
-      "size": 12437393,
-      "installed_size": 54352100,
-      "source": "https://github.com/mshivam019/la-ps5/releases",
-      "description": "",
-      "last_update": "2026-10-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.1.0",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "fa46808a12b972909050617dfc99e92bbe77a67265abf0108fc475670f01d53a",
-      "author": "mshivam019",
-      "stars": 19,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
-    },
-    {
       "id": "ps5-doom3",
       "name": "PS5_Doom3",
       "kind": "app",
@@ -4087,29 +4129,8 @@
       "group": "Recomp ports",
       "sha256": "854c4a5d853ffb4e1061f76afd3bba2dd6cca0daa09ffe6dfadc38271042bb99",
       "author": "griches",
-      "stars": 16,
-      "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
-    },
-    {
-      "id": "ww-ps5",
-      "name": "ww-ps5",
-      "kind": "app",
-      "title_id": "PPSA99641",
-      "filename": "PPSA99641.zip",
-      "url": "https://github.com/mshivam019/ww-ps5/releases/download/ps5-v0.1.2/PPSA99641.zip",
-      "size": 7990303,
-      "installed_size": 28139743,
-      "source": "https://github.com/mshivam019/ww-ps5/releases",
-      "description": "",
-      "last_update": "2026-10-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "ps5-v0.1.2",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "8c04cb3d4e8c4158b79bfd27e63670c15433f596e1c362090ef56c20d6cd1ac1",
-      "author": "mshivam019",
       "stars": 17,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+      "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
       "id": "overdrive-releases",
@@ -4136,7 +4157,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 847,
+      "stars": 848,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4695,27 +4716,6 @@
       "sha256": "df097143111f3758b195ce21e2051b8c4f7ef78a2f392d88b3b5fb12d9780a4b",
       "author": "mshivam019",
       "stars": 16,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
-    },
-    {
-      "id": "morrowind-ps5",
-      "name": "morrowind-ps5",
-      "kind": "app",
-      "title_id": "PPSA99630",
-      "filename": "PPSA99630.zip",
-      "url": "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.1/PPSA99630.zip",
-      "size": 54967294,
-      "installed_size": 131344206,
-      "source": "https://github.com/mshivam019/morrowind-ps5/releases",
-      "description": "Native PS5 port of OpenMW (Morrowind): 1080p, DualSense controls. Bring your own game files.",
-      "last_update": "2026-10-05",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.1",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "0b50f2e63660db79724022e90575910728800feb0699d254a36f3c66af971b5c",
-      "author": "mshivam019",
-      "stars": 13,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
