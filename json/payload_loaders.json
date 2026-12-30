@@ -18,7 +18,7 @@
       "group": "Linux",
       "checksum": "ece2878e37949cb0c4a4f8b99efa83f5695429634e3e68d3830b98b587320bac",
       "author": "VivaLaVent",
-      "stars": 732,
+      "stars": 734,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -36,7 +36,7 @@
       "group": "WebKit autoloaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "author": "itsPLK",
-      "stars": 2203,
+      "stars": 2204,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -127,7 +127,7 @@
       "author": "ps5-payload-dev",
       "port": 9021,
       "port_protocol": "tcp",
-      "stars": 238,
+      "stars": 239,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {

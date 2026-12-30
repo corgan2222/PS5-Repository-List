@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-29T18:35:22Z",
+  "updated": "2026-12-30T00:11:29Z",
   "payloads": [
     {
       "id": "genplusgxps5",
@@ -22,6 +22,27 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
+      "id": "neoenabler",
+      "name": "NeoEnabler",
+      "filename": "neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "source": "https://github.com/gasb07/NeoEnabler/releases",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.9.0",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "author": "gasb07",
+      "port": 8765,
+      "stars": 308,
+      "fw_min": 400,
+      "fw_max": 1360,
+      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+    },
+    {
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
@@ -37,27 +58,9 @@
       "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 797,
+      "stars": 800,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "pc5",
-      "name": "PC5",
-      "filename": "uw-patcher_v3.5.elf",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/uw-patcher_v3.5.elf",
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "source_direct": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/uw-patcher_v3.5.elf",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-27T20:26:39Z",
-      "version": "v2.7.3",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "a92f80565f03c4b8229eecc95452bc7f944848418cb48862d7813ad37899e92d",
-      "author": "bornaradusin",
-      "stars": 263,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -74,7 +77,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1247,
+      "stars": 1248,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -94,8 +97,27 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 152,
+      "stars": 154,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
+    },
+    {
+      "id": "ps4mount",
+      "name": "ps4mount",
+      "filename": "ps4mount.elf",
+      "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.1/ps4mount.elf",
+      "source": "https://github.com/gasb07/ps4mount/releases",
+      "source_direct": "https://github.com/gasb07/ps4mount/releases/download/v0.8.1/ps4mount.elf",
+      "description": "Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal storage or PS5 formatted USB storage",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.8.1",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
+      "author": "gasb07",
+      "port": 8770,
+      "stars": 274,
+      "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
       "id": "ps5-bazzite-deck",
@@ -112,7 +134,7 @@
       "group": "Linux",
       "checksum": "ece2878e37949cb0c4a4f8b99efa83f5695429634e3e68d3830b98b587320bac",
       "author": "VivaLaVent",
-      "stars": 732,
+      "stars": 734,
       "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
@@ -130,9 +152,40 @@
       "group": "Utilities",
       "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "author": "kerrdec97",
-      "stars": 45,
+      "stars": 46,
       "fw_max": 1360,
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
+      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v8.3.0",
+      "category": "Utilities & Tools",
+      "group": "PC apps",
+      "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 123,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
     },
     {
       "id": "ps5-theme-ps5-theme",
@@ -189,7 +242,7 @@
       "group": "WebKit autoloaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "author": "itsPLK",
-      "stars": 2203,
+      "stars": 2204,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -197,21 +250,21 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "filename": "ps5upload-14.0.17.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-29",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.15",
+      "version": "v14.0.17",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "checksum": "820fba26c23a44b8e7983f9f82b63ea180c23d7c75f8d80ed0b37a2203034efd",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2190,
+      "stars": 2198,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -441,29 +494,8 @@
       "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
       "author": "earthonion",
       "port": 8082,
-      "stars": 416,
+      "stars": 419,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
-    },
-    {
-      "id": "neoenabler",
-      "name": "NeoEnabler",
-      "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental.2/neo-manager.elf",
-      "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0-experimental.2/neo-manager.elf",
-      "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.9.0-experimental.2",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "d8fbbd997fe5b9cf63a6883d4123bbe8d6a330df6d8b8d5af0ed3d30f27fc156",
-      "author": "gasb07",
-      "port": 8765,
-      "stars": 308,
-      "fw_min": 400,
-      "fw_max": 1360,
-      "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
     },
     {
       "id": "ps5-cooling-system-center-pro",
@@ -520,7 +552,7 @@
       "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 545,
+      "stars": 546,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -540,7 +572,7 @@
       "group": "HEN loaders",
       "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
       "author": "itsPLK",
-      "stars": 1167,
+      "stars": 1168,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -559,7 +591,7 @@
       "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 329,
+      "stars": 330,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -596,7 +628,7 @@
       "checksum": "48844773b1356ed2f923cc5f36f056ac812b0b19761a166706ad1ce68f5d5668",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 107,
+      "stars": 108,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -615,7 +647,7 @@
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 385,
+      "stars": 386,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -633,7 +665,7 @@
       "group": "Saves",
       "checksum": "9cb0dfb126b118aa9f5cc4988eb53d6d93521e65cdf04a8681bac261eca3a245",
       "author": "earthonion",
-      "stars": 41,
+      "stars": 42,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -651,7 +683,7 @@
       "group": "Saves",
       "checksum": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a",
       "author": "earthonion",
-      "stars": 41,
+      "stars": 42,
       "icon_key": "cf95489aeb19554e5821e8a8f052ba4a5fd656c48e348baedf4c5fe90177d290"
     },
     {
@@ -796,7 +828,7 @@
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "author": "quer3q",
       "port": 8095,
-      "stars": 744,
+      "stars": 745,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -925,7 +957,7 @@
       "group": "kstuff",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "author": "EchoStretch",
-      "stars": 2176,
+      "stars": 2190,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -943,39 +975,8 @@
       "group": "kstuff",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "author": "EchoStretch",
-      "stars": 2176,
+      "stars": 2190,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
-    },
-    {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
-      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.2.2",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "6b6611e9d3c7cbee3e970d413962e83567609d3bdbdcc5ba786f473c31e72afa",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 123,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "vicetuner",
@@ -991,7 +992,7 @@
       "category": "PPSA38500",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "author": "HSgod",
-      "stars": 1019,
+      "stars": 1028,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -1066,7 +1067,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 359,
+      "stars": 364,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -1288,7 +1289,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 927,
+      "stars": 931,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -1310,7 +1311,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 927,
+      "stars": 931,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -1368,7 +1369,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 233,
+      "stars": 234,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -1389,7 +1390,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 2038,
+      "stars": 2039,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1408,7 +1409,7 @@
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
       "author": "owendswang",
       "port": 8888,
-      "stars": 520,
+      "stars": 522,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -1427,7 +1428,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 520,
+      "stars": 522,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -1480,7 +1481,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 1027,
+      "stars": 1034,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1497,7 +1498,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 1027,
+      "stars": 1034,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1536,7 +1537,7 @@
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "author": "Lilpez",
       "port": 7979,
-      "stars": 706,
+      "stars": 707,
       "icon_key": "ae0bf88450ebb9b8cfd05c72bec4afd8db02fc6c6a1444b9c510ad5a2debcbf1"
     },
     {
@@ -1594,7 +1595,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 61,
+      "stars": 62,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -1612,7 +1613,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 61,
+      "stars": 62,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -1697,7 +1698,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -1773,7 +1774,7 @@
       "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
       "author": "Marice",
       "port": 9100,
-      "stars": 16,
+      "stars": 18,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -1810,7 +1811,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1456,
+      "stars": 1455,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2083,7 +2084,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1534,
+      "stars": 1535,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2200,7 +2201,7 @@
       "author": "ps5-payload-dev",
       "port": 9021,
       "port_protocol": "tcp",
-      "stars": 238,
+      "stars": 239,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -2258,7 +2259,7 @@
       "author": "ramalhoboss",
       "port": 9076,
       "port_protocol": "tcp",
-      "stars": 45,
+      "stars": 46,
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06",
@@ -2412,25 +2413,6 @@
       ]
     },
     {
-      "id": "ps4mount",
-      "name": "ps4mount",
-      "filename": "ps4mount.elf",
-      "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
-      "source": "https://github.com/gasb07/ps4mount/releases",
-      "source_direct": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
-      "description": "Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal storage or PS5 formatted USB storage",
-      "last_update": "2026-11-13",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.8.0",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
-      "author": "gasb07",
-      "port": 8770,
-      "stars": 274,
-      "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
-    },
-    {
       "id": "ps5-tabshifter",
       "name": "PS5-TabShifter",
       "filename": "TabShifter.elf",
@@ -2502,7 +2484,7 @@
       "group": "Themes & avatars",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 238,
+      "stars": 239,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -2520,7 +2502,7 @@
       "group": "Themes & avatars",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 238,
+      "stars": 239,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -2709,7 +2691,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -3281,7 +3263,7 @@
       "group": "Controllers",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
-      "stars": 26,
+      "stars": 27,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {
@@ -3354,7 +3336,7 @@
       "group": "Utilities",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "author": "Marice",
-      "stars": 23,
+      "stars": 24,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -4074,7 +4056,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 253,
+      "stars": 257,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4367,7 +4349,7 @@
       "group": "HEN loaders",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "author": "Michele-M-Media",
-      "stars": 68,
+      "stars": 67,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -5028,7 +5010,7 @@
       "group": "kstuff",
       "checksum": "f1c1f4b2b6395644af04cbe9828aba58586acf7aacb9e01113cac92ce16e3569",
       "author": "EchoStretch",
-      "stars": 426,
+      "stars": 427,
       "fw_min": 300,
       "fw_max": 1001,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"

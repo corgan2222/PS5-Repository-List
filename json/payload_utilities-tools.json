@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-29T18:35:22Z",
+  "updated": "2026-12-30T00:11:29Z",
   "payloads": [
     {
       "id": "ps5-date-time-sync",
@@ -18,9 +18,40 @@
       "group": "Utilities",
       "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "author": "kerrdec97",
-      "stars": 45,
+      "stars": 46,
       "fw_max": 1360,
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
+      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
+      "last_update": "2026-12-29",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v8.3.0",
+      "category": "Utilities & Tools",
+      "group": "PC apps",
+      "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 123,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
     },
     {
       "id": "ps5-theme-ps5-theme",
@@ -257,37 +288,6 @@
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
-      "description": "All-in-one PS5 management suite — ~280 MB/s parallel file transfer, game mounting, saves & media, live system monitor, PKG install + FPKG conversion, shell, fan & memory tools. Works with etaHEN & Kstuff. Avalonia client for Windows, Linux, macOS & Android.",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.2.2",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "6b6611e9d3c7cbee3e970d413962e83567609d3bdbdcc5ba786f473c31e72afa",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 123,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
-    },
-    {
       "id": "elf-launcher",
       "name": "elf-launcher",
       "filename": "elf-launcher.elf",
@@ -322,7 +322,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 359,
+      "stars": 364,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -435,7 +435,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 233,
+      "stars": 234,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -473,7 +473,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 61,
+      "stars": 62,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -491,7 +491,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 61,
+      "stars": 62,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -509,7 +509,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -626,7 +626,7 @@
       "author": "ramalhoboss",
       "port": 9076,
       "port_protocol": "tcp",
-      "stars": 45,
+      "stars": 46,
       "fw_min": 1360,
       "fw_max": 1360,
       "icon_key": "91f952028ff752a170446d70e285200117627d42572836cf7bccdfb388248c06",
@@ -715,7 +715,7 @@
       "group": "Themes & avatars",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "author": "ZiZc3",
-      "stars": 238,
+      "stars": 239,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -733,7 +733,7 @@
       "group": "Themes & avatars",
       "checksum": "f67778c0130c56eaf6aed73f65c45282f719a4e8dfb890e4361b5c3b313299ab",
       "author": "ZiZc3",
-      "stars": 238,
+      "stars": 239,
       "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
     },
     {
@@ -845,7 +845,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 50,
+      "stars": 51,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -956,7 +956,7 @@
       "group": "Controllers",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "author": "BallerIsLeet",
-      "stars": 26,
+      "stars": 27,
       "icon_key": "7e98bf991e1a3a421bb30a9cee9049cea1964effb7a2003dfb1ee7a880ac57cc"
     },
     {

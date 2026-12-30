@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-29T18:35:22Z",
+  "updated": "2026-12-30T00:11:29Z",
   "packages": [
     {
       "id": "crux2",
@@ -56,19 +56,19 @@
       "kind": "app",
       "title_id": "CWEN00001",
       "filename": "cyberworld-endless-ps5.zip",
-      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.4/cyberworld-endless-ps5.zip",
-      "size": 8650040,
-      "installed_size": 20030968,
+      "url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.31.0/cyberworld-endless-ps5.zip",
+      "size": 8668345,
+      "installed_size": 20068808,
       "source": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases",
       "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
       "last_update": "2026-12-29",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v0.30.4",
+      "version": "v0.31.0",
       "category": "Games",
       "group": "Recomp ports",
-      "sha256": "e7f35279552f098eaca0b8ef9fc981e70dd0f216b04aee23041e2ff9523046a9",
+      "sha256": "e581e5808476c76ec7a3dc33b8c8db9fb02dd601034494a9af66a68ac69e6177",
       "author": "saschb2b",
-      "stars": 66,
+      "stars": 67,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
@@ -131,9 +131,9 @@
       "kind": "app",
       "title_id": "PPSA11018",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018.zip",
-      "size": 321537729,
-      "installed_size": 924469405,
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip",
+      "size": 321538733,
+      "installed_size": 924474117,
       "elfs": [
         "PPSA11018/lapy.elf",
         "PPSA11018/pc5child.elf"
@@ -142,12 +142,12 @@
       "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
       "last_update": "2026-12-29",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.3",
+      "version": "v2.7.4",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "17bc22ce4246418b8bb086a97f713095f67c95f9ffade22d1ecbb3b04f55cae2",
+      "sha256": "18425c6c8f5b23178cb3a46812d5c37784746f979b0b7dc046a0d9999d401f0c",
       "author": "bornaradusin",
-      "stars": 263,
+      "stars": 264,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -173,7 +173,7 @@
       "group": "Emulators",
       "sha256": "cb45fd3658ed1080815bcc4db7942d7798885165de0b4ceca2566f087dd1b770",
       "author": "leolobato",
-      "stars": 1247,
+      "stars": 1248,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -199,7 +199,7 @@
       "author": "Darkatek7",
       "port": 47990,
       "port_protocol": "https",
-      "stars": 152,
+      "stars": 154,
       "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
@@ -232,22 +232,22 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.15.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/PS5Upload-Play-FAKE99261-14.0.15.zip",
-      "size": 19923294,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.17.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/PS5Upload-Play-FAKE99261-14.0.17.zip",
+      "size": 19923288,
       "installed_size": 52054698,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-29",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.15",
+      "version": "v14.0.17",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "e6f3b3846e7d838e2305557785e14ce2c24a12447825ce21cd27def7998897bd",
+      "sha256": "ac818bbd81ca246c41a3203baa57f458f6fe79eb78bc4ccdd35f19f329f286a8",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2190,
+      "stars": 2198,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -416,7 +416,7 @@
       "group": "Free shops",
       "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
       "author": "JVK3R",
-      "stars": 397,
+      "stars": 399,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -585,7 +585,7 @@
       "group": "Audio",
       "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
       "author": "abhi245y",
-      "stars": 32,
+      "stars": 33,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -610,7 +610,7 @@
       "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 107,
+      "stars": 108,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -722,7 +722,7 @@
         "PPSA11453/relauncher.elf"
       ],
       "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "Homebrew Game & App Package installer for PS5",
+      "description": "BlackBox is homebrew hame & app package installer for PS5",
       "last_update": "2026-12-26",
       "added": "2026-12-01T00:00:00Z",
       "version": "2.2.0",
@@ -730,7 +730,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1168,
+      "stars": 1171,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -897,7 +897,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 774,
+      "stars": 773,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -997,7 +997,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 233,
+      "stars": 234,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1379,7 +1379,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 181,
+      "stars": 182,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1585,7 +1585,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 493,
+      "stars": 494,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1634,7 +1634,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 60,
+      "stars": 61,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1682,7 +1682,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1534,
+      "stars": 1535,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1817,7 +1817,7 @@
       "group": "Recomp ports",
       "sha256": "e573f69fce53eeeb2d0433d8457005a55565398c2ba57b4a51d0aa3804e8d582",
       "author": "bystritskiy",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
@@ -1843,7 +1843,7 @@
       "sha256": "68759ee86af6a018c3a1b4203aa97b80ee12fcd9472f673ef177d3fb1dacc7aa",
       "author": "quatrixone",
       "port": 11434,
-      "stars": 75,
+      "stars": 76,
       "icon_key": "b69218227a3d0f05848da90339e8133d98ddb226161d74049507b96e32253361"
     },
     {
@@ -2099,7 +2099,7 @@
       "group": "Emulators",
       "sha256": "c09d43d0c84d9fc1bc976a1691ef22f0ebdcda7539f45af34fe1abdcb4ff4fdb",
       "author": "bizkut",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2257,7 +2257,7 @@
       "group": "Recomp ports",
       "sha256": "3e578cfa18fab36a182c95865548097f471e1b4e6e47f77ac4b2d9883abd9df7",
       "author": "ZiZc3",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2278,7 +2278,7 @@
       "group": "Recomp ports",
       "sha256": "9f29d9bcc159b8000866278f2baa9ebe4e39c344d9ace4ab0e582785d9617531",
       "author": "ZiZc3",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2299,7 +2299,7 @@
       "group": "Recomp ports",
       "sha256": "af30b05221f8e3028bd0b873c333022a92dd1d3b081349b3e13e79ea75ce3abb",
       "author": "ZiZc3",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2886,7 +2886,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
