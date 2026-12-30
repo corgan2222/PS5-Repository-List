@@ -1,8 +1,26 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-30T07:40:56Z",
+  "updated": "2026-12-30T15:50:56Z",
   "payloads": [
+    {
+      "id": "ps5-playkaraoke-player",
+      "name": "PS5-PlayKaraoke-Player",
+      "filename": "playkaraoke.elf",
+      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.4.0/playkaraoke.elf",
+      "source": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases",
+      "source_direct": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.4.0/playkaraoke.elf",
+      "description": "Karaoke player for jailbroken PS5: CDG and MP4, real-time key change, singer rotation and song requests from phones via QR code.",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "checksum": "44b28a52e1275e555987ed34b69d7a67516eef256013a2dc4133124bb5159c2e",
+      "author": "PlayKaraoke",
+      "stars": 6,
+      "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
+    },
     {
       "id": "ps5-theme-ps5-theme",
       "name": "ps5-theme (ps5-theme.elf)",
@@ -78,7 +96,7 @@
       "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
       "author": "manos555555",
       "port": 17382,
-      "stars": 123,
+      "stars": 124,
       "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
       "ports": [
         {
@@ -176,7 +194,7 @@
       "group": "Controllers",
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
       "author": "ItsBlurf",
-      "stars": 189,
+      "stars": 190,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -266,7 +284,7 @@
       "group": "Utilities",
       "checksum": "b48c20a3e616c02bcfbc27a456394ff86ca3c9a3a5318ff4961da21a9601e07b",
       "author": "owendswang",
-      "stars": 36,
+      "stars": 37,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -284,7 +302,7 @@
       "group": "Utilities",
       "checksum": "63fe99b10cdb6868e7a1486d74a8194ecfe0eb16dac9022dba2dd15aa52ccf2c",
       "author": "owendswang",
-      "stars": 36,
+      "stars": 37,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -322,7 +340,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 365,
+      "stars": 368,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -435,7 +453,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 236,
+      "stars": 240,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -509,7 +527,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 18,
+      "stars": 17,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -572,24 +590,6 @@
       "port": 8090,
       "stars": 29,
       "icon_key": "ad53848d23175bed8c57938de8fae78a9b78a5a6c4c14f9cef3949e10359f7d5"
-    },
-    {
-      "id": "ps5-playkaraoke-player",
-      "name": "PS5-PlayKaraoke-Player",
-      "filename": "playkaraoke.elf",
-      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/playkaraoke.elf",
-      "source": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases",
-      "source_direct": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/playkaraoke.elf",
-      "description": "Karaoke player for jailbroken PS5: CDG and MP4, real-time key change, singer rotation and song requests from phones via QR code.",
-      "last_update": "2026-11-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "checksum": "5391b4c829e162a37698155d05a1d86ceb9b2f816b1076c7da40e4848f64388e",
-      "author": "PlayKaraoke",
-      "stars": 6,
-      "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
     },
     {
       "id": "app-title",
@@ -677,7 +677,7 @@
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "author": "xvvulcanvx",
       "port": 9095,
-      "stars": 125,
+      "stars": 126,
       "fw_min": 500,
       "fw_max": 1360,
       "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
@@ -1201,7 +1201,7 @@
       "checksum": "358a3b75c1c74b813a5eae3ceef9000c9913321a0f88261d969dd89f5373a1c1",
       "author": "elmonomalvad0",
       "port": 8095,
-      "stars": 37,
+      "stars": 38,
       "icon_key": "f34ab389575f313b7bc2677059fc713e08390c074747cc142bc79b7ab91eb6a8"
     },
     {
@@ -1330,7 +1330,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 103,
+      "stars": 104,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
@@ -1369,7 +1369,7 @@
       "group": "Audio",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "author": "FGGstore",
-      "stars": 19,
+      "stars": 20,
       "icon_key": "10ac48c9cf3f2dac1cbeeeceeccef3b5c7ee717c08cdb13cab1b0c3f921e0197"
     },
     {

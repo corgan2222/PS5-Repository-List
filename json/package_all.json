@@ -1,8 +1,33 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-30T07:40:56Z",
+  "updated": "2026-12-30T15:50:56Z",
   "packages": [
+    {
+      "id": "futbol13",
+      "name": "futbol13",
+      "kind": "app",
+      "title_id": "PPSA99405",
+      "filename": "PPSA99405.zip",
+      "url": "https://github.com/7tg/futbol13/releases/download/01.000.003/PPSA99405.zip",
+      "size": 289065744,
+      "installed_size": 675351183,
+      "elfs": [
+        "PPSA99405/lapy.elf",
+        "PPSA99405/store-worker.elf"
+      ],
+      "source": "https://github.com/7tg/futbol13/releases",
+      "description": "Run your own PC copy of Pro Evolution Soccer 2013 on a jailbroken PS5, through prospero-win",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.003",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "d85c0c6aab2505c2718639c5fc73bca72ebf7c562ddfda7c40517fd8a9e941be",
+      "author": "7tg",
+      "stars": 1,
+      "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
+    },
     {
       "id": "mega-man-battle-network-cyberworld-endless",
       "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
@@ -21,8 +46,29 @@
       "group": "Recomp ports",
       "sha256": "9a1700c750e40ca9e7f3ff87af42b5a2bcd38cef9c0add7bc064c7a6d9d6063b",
       "author": "saschb2b",
-      "stars": 67,
+      "stars": 68,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
+    },
+    {
+      "id": "prosperocraft",
+      "name": "ProsperoCraft",
+      "kind": "app",
+      "title_id": "PPSA99874",
+      "filename": "PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.341/PPSA99874.zip",
+      "size": 197255765,
+      "installed_size": 419670272,
+      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
+      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.341",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "7a5a5848daf1acfe103df62b5db5b0d73762e1ea01ec83836cf5e9e24ddb6ed0",
+      "author": "mateo-cogeanu",
+      "stars": 75,
+      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
       "id": "prosperolight",
@@ -46,8 +92,29 @@
       "category": "Networking & Servers",
       "sha256": "a428b160e30f366b0ee02ce511aef3b0d7b78a60ec2c2f51dae480d453283dab",
       "author": "LedyBacer",
-      "stars": 194,
+      "stars": 195,
       "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
+    },
+    {
+      "id": "ps5-playkaraoke-player",
+      "name": "PS5-PlayKaraoke-Player",
+      "kind": "app",
+      "title_id": "PLKR00001",
+      "filename": "PLKR00001.zip",
+      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.4.0/PLKR00001.zip",
+      "size": 27305365,
+      "installed_size": 63299078,
+      "source": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases",
+      "description": "Karaoke player for jailbroken PS5: CDG and MP4, real-time key change, singer rotation and song requests from phones via QR code.",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "sha256": "925d796a7dfd62c03bbd1fbeb232592ba3817998b574126d5a240fc02b8a5ff6",
+      "author": "PlayKaraoke",
+      "stars": 6,
+      "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
     },
     {
       "id": "ps5-theme",
@@ -79,23 +146,48 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.19.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.19/PS5Upload-Play-FAKE99261-14.0.19.zip",
-      "size": 19923293,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.20.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/PS5Upload-Play-FAKE99261-14.0.20.zip",
+      "size": 19923296,
       "installed_size": 52054698,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-30",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.19",
+      "version": "v14.0.20",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "cd7678aecc84b35d2467de1577ccc0d6cf104dec217facb24ccc82bbf526afce",
+      "sha256": "fdb2505112ed328f177f087620e8da21c07b953862b2a110db30c03aa78f264c",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2219,
+      "stars": 2236,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "sahin",
+      "name": "sahin",
+      "kind": "app",
+      "title_id": "PPSA99404",
+      "filename": "PPSA99404.zip",
+      "url": "https://github.com/7tg/sahin/releases/download/01.011.000/PPSA99404.zip",
+      "size": 293488923,
+      "installed_size": 680908205,
+      "elfs": [
+        "PPSA99404/lapy.elf",
+        "PPSA99404/store-worker.elf"
+      ],
+      "source": "https://github.com/7tg/sahin/releases",
+      "description": "Run your own PC copy of Blur on a jailbroken PS5, through prospero-win",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.011.000",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "0f9a5c96ad7c43be94e0f8ada3b92fe285f9f1e69889cb7997d8d8d74fddd78e",
+      "author": "7tg",
+      "stars": 14,
+      "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
       "id": "crux2",
@@ -246,34 +338,8 @@
       "group": "Emulators",
       "sha256": "cb45fd3658ed1080815bcc4db7942d7798885165de0b4ceca2566f087dd1b770",
       "author": "leolobato",
-      "stars": 1254,
+      "stars": 1261,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
-    },
-    {
-      "id": "prosperosunshine-ppsa47989",
-      "name": "ProsperoSunshine",
-      "kind": "app",
-      "title_id": "PPSA47989",
-      "filename": "PPSA47989.zip",
-      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/PPSA47989.zip",
-      "size": 25933609,
-      "installed_size": 62153922,
-      "elfs": [
-        "PPSA47989/payloads/prospero_sunshine.elf"
-      ],
-      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
-      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0",
-      "category": "Networking & Servers",
-      "group": "Cloud gaming",
-      "sha256": "d8afae61e03b085d8b868f7baa1dd636c4b5f97e362bd54cd31bc4fcc7f71dbf",
-      "author": "Darkatek7",
-      "port": 47990,
-      "port_protocol": "https",
-      "stars": 158,
-      "icon_key": "7ca2a4f6dc8affb3c8f582506320d39ce8ea387c0ebe5d17d58a47b211af9d29"
     },
     {
       "id": "psflycast",
@@ -441,7 +507,7 @@
       "group": "Free shops",
       "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
       "author": "JVK3R",
-      "stars": 400,
+      "stars": 401,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -564,31 +630,6 @@
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
-      "id": "sahin",
-      "name": "sahin",
-      "kind": "app",
-      "title_id": "PPSA99404",
-      "filename": "PPSA99404.zip",
-      "url": "https://github.com/7tg/sahin/releases/download/01.009.000/PPSA99404.zip",
-      "size": 289572119,
-      "installed_size": 676977312,
-      "elfs": [
-        "PPSA99404/lapy.elf",
-        "PPSA99404/store-worker.elf"
-      ],
-      "source": "https://github.com/7tg/sahin/releases",
-      "description": "Run your own PC copy of Blur on a jailbroken PS5, through prospero-win",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.009.000",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "f4f0c01d87d252c1690b0a22c8a073d69754ed90abf67611800277204329f2b7",
-      "author": "7tg",
-      "stars": 14,
-      "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
-    },
-    {
       "id": "spot5",
       "name": "spot5",
       "kind": "app",
@@ -684,27 +725,6 @@
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
-      "id": "prosperocraft",
-      "name": "ProsperoCraft",
-      "kind": "app",
-      "title_id": "PPSA99874",
-      "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.339/PPSA99874.zip",
-      "size": 197251894,
-      "installed_size": 419663553,
-      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
-      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
-      "last_update": "2026-12-27",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.339",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "c932312abc07fbb45e5b9e2369f6459dedcdfda4cacc6ae40a386f1fd3a64ec0",
-      "author": "mateo-cogeanu",
-      "stars": 72,
-      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
-    },
-    {
       "id": "second-coat-london",
       "name": "second-coat-london",
       "kind": "app",
@@ -755,7 +775,7 @@
       "group": "Free shops",
       "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
       "author": "D3ATHLY",
-      "stars": 1174,
+      "stars": 1180,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -871,7 +891,7 @@
       "sha256": "85eb23d88873cddf241b3eda089b3bb92ccc0cb081ad7583a5c70fd1ea816251",
       "author": "s0liton",
       "port": 8780,
-      "stars": 158,
+      "stars": 159,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -897,7 +917,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 781,
+      "stars": 785,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -948,7 +968,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 959,
+      "stars": 960,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -972,7 +992,7 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 132,
+      "stars": 133,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -997,7 +1017,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 236,
+      "stars": 240,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1423,7 +1443,7 @@
       "group": "Cloud gaming",
       "sha256": "2d728ab455ddba3b66b713cc0f0ec5db6f2742596fda1cfaa397c4d1d0e382ec",
       "author": "jmelovich",
-      "stars": 12,
+      "stars": 13,
       "icon_key": "06c5895727606e8f3d358ee26b7c81afd2abe9a4ee80dc87c1966c3e34b8ec13"
     },
     {
@@ -1474,27 +1494,6 @@
       "author": "bornaradusin",
       "stars": 16,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
-      "id": "ps5-playkaraoke-player",
-      "name": "PS5-PlayKaraoke-Player",
-      "kind": "app",
-      "title_id": "PLKR00001",
-      "filename": "PLKR00001.zip",
-      "url": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases/download/v0.3.0/PLKR00001.zip",
-      "size": 15760430,
-      "installed_size": 43416866,
-      "source": "https://github.com/PlayKaraoke/PS5-PlayKaraoke-Player/releases",
-      "description": "Karaoke player for jailbroken PS5: CDG and MP4, real-time key change, singer rotation and song requests from phones via QR code.",
-      "last_update": "2026-11-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "sha256": "2cb11756c973cc3b9c27270a31429368dd75958eb61611563b3da9c587ca6379",
-      "author": "PlayKaraoke",
-      "stars": 6,
-      "icon_key": "7c13582e4c0aea4b90325f40bb5215ea620d71c6f72b0940432191aafd0c2539"
     },
     {
       "id": "reundr-ps5",
@@ -1585,7 +1584,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 496,
+      "stars": 498,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1682,7 +1681,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1536,
+      "stars": 1535,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1709,7 +1708,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 492,
+      "stars": 493,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1897,7 +1896,7 @@
       "group": "Emulators",
       "sha256": "807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
       "author": "viejunerd",
-      "stars": 178,
+      "stars": 179,
       "icon_key": "250ba2f9486ae1663425b9087daad81cd3d30be95037a2d4b821946c08a9a65a"
     },
     {
@@ -1961,7 +1960,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2124,7 +2123,7 @@
       "group": "Recomp ports",
       "sha256": "81b10bef7062b85194ceed1556c1dd7a01e84f7c4fca568c9237ab6d2da17f00",
       "author": "bizkut",
-      "stars": 26,
+      "stars": 27,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2614,7 +2613,7 @@
       "group": "Emulators",
       "sha256": "986eb9bce653f4cc30864d897b9da151030f41423ba7d9b870a97d8155c89a1d",
       "author": "heydemoura",
-      "stars": 32,
+      "stars": 33,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2886,7 +2885,7 @@
       "group": "Themes & avatars",
       "sha256": "a0cc6ec20225c72d0171cdcd9b40ca9396ab17f18e872c7abf94c4a4774213a8",
       "author": "griches",
-      "stars": 59,
+      "stars": 60,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3087,7 +3086,7 @@
       "group": "Audio",
       "sha256": "f394c3a84ce61a95b67a7c0987edea596abdffe5f3b170f9e05983dc2286837d",
       "author": "LoZazaMastro",
-      "stars": 13,
+      "stars": 14,
       "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
@@ -3366,31 +3365,6 @@
       "author": "Bruce303lee",
       "stars": 0,
       "icon_key": "61f5a86fd7b9d2191815c18a331e2b429e261156ef661bb16bfc0e83601bfe3e"
-    },
-    {
-      "id": "futbol13",
-      "name": "futbol13",
-      "kind": "app",
-      "title_id": "PPSA99405",
-      "filename": "PPSA99405.zip",
-      "url": "https://github.com/7tg/futbol13/releases/download/01.000.002/PPSA99405.zip",
-      "size": 289058601,
-      "installed_size": 675332538,
-      "elfs": [
-        "PPSA99405/lapy.elf",
-        "PPSA99405/store-worker.elf"
-      ],
-      "source": "https://github.com/7tg/futbol13/releases",
-      "description": "Run your own PC copy of Pro Evolution Soccer 2013 on a jailbroken PS5, through prospero-win",
-      "last_update": "2026-10-21",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.002",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "6da4e6d24f5d51579a5ee78982f1c3b238d589cdbc893f101ebc1c2eae8c3fc8",
-      "author": "7tg",
-      "stars": 1,
-      "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
       "id": "ps5-micropython",
@@ -3718,7 +3692,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 4,
+      "stars": 8,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -3743,7 +3717,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 538,
+      "stars": 539,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -4295,7 +4269,7 @@
       "group": "Emulators",
       "sha256": "7944efe11211fe0299d4c68234fe3739e0f43f5ef076ee02c55c314828762c97",
       "author": "tsuramatsu1",
-      "stars": 59,
+      "stars": 58,
       "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {
@@ -4596,7 +4570,7 @@
       "group": "Audio",
       "sha256": "5327e36b9a57776a7bb7a32a16865d54b28be3b1622280c4dbc9e6ee469e2993",
       "author": "TsvetomirGT",
-      "stars": 3,
+      "stars": 4,
       "icon_key": "db09a01a57fb91d0d4708b0fb5ef03f5570b8b723a787f2eabd87a5611fe1d50"
     },
     {
