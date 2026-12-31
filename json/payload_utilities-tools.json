@@ -1,8 +1,114 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-31T10:19:22Z",
+  "updated": "2026-12-31T18:28:49Z",
   "payloads": [
+    {
+      "id": "ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "filename": "ps5cleanup_v2.0.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.0",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 252,
+      "fw_min": 403,
+      "fw_max": 1360,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-diag-v029",
+      "name": "PS5-Control-Hub (ps5-control-hub-diag-v029.elf)",
+      "filename": "ps5-control-hub-diag-v029.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-diag-v029.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-diag-v029.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v0.29",
+      "category": "Utilities & Tools",
+      "checksum": "34a89e3e669a42e0bbe0bf735b02648716d88cb35de20ec1114f2b3b7a7dd768",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 65,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-fwprobe",
+      "name": "PS5-Control-Hub (ps5-control-hub-fwprobe.elf)",
+      "filename": "ps5-control-hub-fwprobe.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-fwprobe.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-fwprobe.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v0.29",
+      "category": "Utilities & Tools",
+      "checksum": "7e0748ec919e88332e4d2ffca81f8bf38b525ffaaed5e7e676f629f66ec1d131",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 65,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-v029",
+      "name": "PS5-Control-Hub (ps5-control-hub-v029.elf)",
+      "filename": "ps5-control-hub-v029.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-v029.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-v029.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v0.29",
+      "category": "Utilities & Tools",
+      "checksum": "5b59387aa351688c4f8e7a93dd31b6ed605016600ced5e067903684d2286f984",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 65,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
+      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v8.3.4",
+      "category": "Utilities & Tools",
+      "group": "PC apps",
+      "checksum": "5d9bdb857e1fb1575351c6067b1a0b0e67c1b5870d7573fb6b03f5438e4b1c0c",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 124,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "ps5-playkaraoke-player",
       "name": "PS5-PlayKaraoke-Player",
@@ -79,37 +185,6 @@
       "stars": 46,
       "fw_max": 1360,
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
-    },
-    {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
-      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.3.0",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 124,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "dcord-dcord-installer",
@@ -194,7 +269,7 @@
       "group": "Controllers",
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
       "author": "ItsBlurf",
-      "stars": 191,
+      "stars": 190,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -212,7 +287,7 @@
       "group": "Utilities",
       "checksum": "4ce822485989ae07220f62f16ce7419323780ab9e13d8061d9f2e665d192fd1d",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -230,7 +305,7 @@
       "group": "Utilities",
       "checksum": "bbc3c6afaea54d2b896d54be407be23d2efcbd0a4819f3fcbb63ec445656af02",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -248,7 +323,7 @@
       "group": "Utilities",
       "checksum": "7b89c47c596d7b1d9c85d827ab2840ac43e85165c4df748da1aa2a410cbd37f5",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -266,7 +341,7 @@
       "group": "Utilities",
       "checksum": "c5523bc95be449ce7833906e64e18e009be59555cca3830b1b69454a1234b52c",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -340,7 +415,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 374,
+      "stars": 377,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -438,27 +513,6 @@
       "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
-      "id": "ps5-cleanup",
-      "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.9.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-23",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.9",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 245,
-      "fw_min": 403,
-      "fw_max": 1360,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
       "id": "mediaplayerclassicps5",
       "name": "MediaPlayerClassicPS5",
       "filename": "MediaPlayerClassicPS5-v1.7.2.elf",
@@ -475,42 +529,6 @@
       "author": "MisterTemaki",
       "stars": 14,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "ps5-control-hub-ps5-control-hub-diag-v026",
-      "name": "PS5-Control-Hub (ps5-control-hub-diag-v026.elf)",
-      "filename": "ps5-control-hub-diag-v026.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-13",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v0.26",
-      "category": "Utilities & Tools",
-      "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 63,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
-    },
-    {
-      "id": "ps5-control-hub-ps5-control-hub-v026",
-      "name": "PS5-Control-Hub (ps5-control-hub-v026.elf)",
-      "filename": "ps5-control-hub-v026.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-13",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v0.26",
-      "category": "Utilities & Tools",
-      "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 63,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
       "id": "pldmgr",
@@ -845,7 +863,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -993,7 +1011,7 @@
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
       "port": 7788,
-      "stars": 26,
+      "stars": 27,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
@@ -1330,7 +1348,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 104,
+      "stars": 105,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"

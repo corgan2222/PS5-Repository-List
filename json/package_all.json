@@ -1,8 +1,34 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-31T10:19:22Z",
+  "updated": "2026-12-31T18:28:49Z",
   "packages": [
+    {
+      "id": "crux2",
+      "name": "Crux2",
+      "kind": "app",
+      "title_id": "PPSA99249",
+      "filename": "Crux2-v1.0.32.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.32/Crux2-v1.0.32.zip",
+      "size": 49689927,
+      "installed_size": 126105047,
+      "elfs": [
+        "PPSA99249/notify-relay.elf",
+        "PPSA99249/sandbox-elevator.elf",
+        "PPSA99249/write-broker.elf"
+      ],
+      "source": "https://github.com/Press5elect/Crux2/releases",
+      "description": "Port of PCSX2 for PS5",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.32",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "9598be51cf53391cf88f1f921f2d4bf47b245b7469af289fd86a695a75d0367b",
+      "author": "Press5elect",
+      "stars": 37,
+      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
+    },
     {
       "id": "jobeeslair",
       "name": "JobeesLair",
@@ -33,7 +59,7 @@
       "group": "Free shops",
       "sha256": "71e57ae419e65b9c4168412af937f0069f31f3ae9103e75248f72eb38abdfd8e",
       "author": "JVK3R",
-      "stars": 408,
+      "stars": 412,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -58,6 +84,32 @@
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "kind": "app",
+      "title_id": "FAKE77031",
+      "filename": "playden-ps5-0.15.0-beta.2.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-ps5-0.15.0-beta.2.zip",
+      "size": 61489601,
+      "installed_size": 141638029,
+      "elfs": [
+        "FAKE77031/lapy.elf",
+        "FAKE77031/self-update-relaunch.elf",
+        "FAKE77031/title-remover.elf"
+      ],
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.15.0-beta.2",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "7f48130a8c8667b3f29ed4b1d5a53afdd76458603ab45188ad94d6a973007698",
+      "author": "leolobato",
+      "stars": 1268,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
       "id": "prosperocraft",
       "name": "ProsperoCraft",
       "kind": "app",
@@ -75,8 +127,102 @@
       "group": "Recomp ports",
       "sha256": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
       "author": "mateo-cogeanu",
-      "stars": 75,
+      "stars": 76,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
+    },
+    {
+      "id": "prosperolight",
+      "name": "ProsperoLight",
+      "kind": "app",
+      "title_id": "PPSA99002",
+      "filename": "PPSA99002.zip",
+      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.460/PPSA99002.zip",
+      "size": 46286192,
+      "installed_size": 132778603,
+      "elfs": [
+        "PPSA99002/lapy.elf",
+        "PPSA99002/ps5-hid-service.elf",
+        "PPSA99002/self-updater.elf"
+      ],
+      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
+      "description": "An unofficial Moonlight port (game streaming) for PS5",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "1.000.460",
+      "category": "Networking & Servers",
+      "sha256": "824146c12f8b0ac82e4b7c585b7d28aaee86678c29a4c6ecdea145d02f1356dd",
+      "author": "LedyBacer",
+      "stars": 194,
+      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
+    },
+    {
+      "id": "ps5-cleanup-ps5cleanup-app-2-0",
+      "name": "PS5-Cleanup",
+      "kind": "app",
+      "title_id": "PSCL00001",
+      "filename": "PS5Cleanup_App_2.0.zip",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5Cleanup_App_2.0.zip",
+      "size": 30567050,
+      "installed_size": 61969706,
+      "elfs": [
+        "PSCL00001/ps5cleanup.elf"
+      ],
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v2.0",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 252,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86921",
+      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
+      "kind": "app",
+      "title_id": "FAKE86921",
+      "filename": "FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86921.zip",
+      "size": 88160283,
+      "installed_size": 88143981,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.8",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "069c23535b808873917c103df1eb5566985d395a1e0412d47f71bb6cad263912",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 31,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86922",
+      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
+      "kind": "app",
+      "title_id": "FAKE86922",
+      "filename": "FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86922.zip",
+      "size": 48585151,
+      "installed_size": 48584107,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.8",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "7989931bcdefa482af12c13320926c00e4fd07f9596a02fd457ed863bfd92830",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 31,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5upload",
@@ -98,8 +244,33 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2269,
+      "stars": 2275,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "sahin",
+      "name": "sahin",
+      "kind": "app",
+      "title_id": "PPSA99404",
+      "filename": "PPSA99404.zip",
+      "url": "https://github.com/7tg/sahin/releases/download/01.012.000/PPSA99404.zip",
+      "size": 293490172,
+      "installed_size": 680908296,
+      "elfs": [
+        "PPSA99404/lapy.elf",
+        "PPSA99404/store-worker.elf"
+      ],
+      "source": "https://github.com/7tg/sahin/releases",
+      "description": "Run your own PC copy of Blur on a jailbroken PS5, through prospero-win",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.012.000",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "26a70cf9185c78a6be5a00362a1240ba051f4c59c8dde99a687c8cb29f344ecb",
+      "author": "7tg",
+      "stars": 14,
+      "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
       "id": "tmm64-ps5",
@@ -183,7 +354,7 @@
         "PPSA11453/relauncher.elf"
       ],
       "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "BlackBox is homebrew hame & app package installer for PS5",
+      "description": "BlackBox is homebrew game & app package installer for PS5",
       "last_update": "2026-12-30",
       "added": "2026-12-01T00:00:00Z",
       "version": "2.3.0",
@@ -191,7 +362,7 @@
       "group": "Free shops",
       "sha256": "d2867e67e4b771aa1beb45412848c28bdf1ddf6aca0e5a13a34d86d3d5583bbf",
       "author": "D3ATHLY",
-      "stars": 1204,
+      "stars": 1211,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -279,7 +450,7 @@
       "group": "Recomp ports",
       "sha256": "9a1700c750e40ca9e7f3ff87af42b5a2bcd38cef9c0add7bc064c7a6d9d6063b",
       "author": "saschb2b",
-      "stars": 70,
+      "stars": 71,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
@@ -350,31 +521,6 @@
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
-      "id": "prosperolight",
-      "name": "ProsperoLight",
-      "kind": "app",
-      "title_id": "PPSA99002",
-      "filename": "PPSA99002.zip",
-      "url": "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip",
-      "size": 45314596,
-      "installed_size": 130407892,
-      "elfs": [
-        "PPSA99002/lapy.elf",
-        "PPSA99002/ps5-hid-service.elf",
-        "PPSA99002/self-updater.elf"
-      ],
-      "source": "https://github.com/BlackBearRevived/ProsperoLight/releases",
-      "description": "An unofficial Moonlight port (game streaming) for PS5",
-      "last_update": "2026-12-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "1.000.440",
-      "category": "Networking & Servers",
-      "sha256": "a428b160e30f366b0ee02ce511aef3b0d7b78a60ec2c2f51dae480d453283dab",
-      "author": "LedyBacer",
-      "stars": 195,
-      "icon_key": "7819196fb4508a27d499f47f373cd95145725cf774230965938a0b3dae67f0f6"
-    },
-    {
       "id": "ps5-playkaraoke-player",
       "name": "PS5-PlayKaraoke-Player",
       "kind": "app",
@@ -421,31 +567,6 @@
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
-      "id": "sahin",
-      "name": "sahin",
-      "kind": "app",
-      "title_id": "PPSA99404",
-      "filename": "PPSA99404.zip",
-      "url": "https://github.com/7tg/sahin/releases/download/01.011.000/PPSA99404.zip",
-      "size": 293488923,
-      "installed_size": 680908205,
-      "elfs": [
-        "PPSA99404/lapy.elf",
-        "PPSA99404/store-worker.elf"
-      ],
-      "source": "https://github.com/7tg/sahin/releases",
-      "description": "Run your own PC copy of Blur on a jailbroken PS5, through prospero-win",
-      "last_update": "2026-12-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.011.000",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "0f9a5c96ad7c43be94e0f8ada3b92fe285f9f1e69889cb7997d8d8d74fddd78e",
-      "author": "7tg",
-      "stars": 14,
-      "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
-    },
-    {
       "id": "unofficial-stremio-ps5-port",
       "name": "unofficial-stremio-ps5-port",
       "kind": "app",
@@ -465,32 +586,6 @@
       "author": "Sp9nky",
       "stars": 114,
       "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
-    },
-    {
-      "id": "crux2",
-      "name": "Crux2",
-      "kind": "app",
-      "title_id": "PPSA99249",
-      "filename": "Crux2-v1.0.31.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip",
-      "size": 49636935,
-      "installed_size": 125932687,
-      "elfs": [
-        "PPSA99249/notify-relay.elf",
-        "PPSA99249/sandbox-elevator.elf",
-        "PPSA99249/write-broker.elf"
-      ],
-      "source": "https://github.com/Press5elect/Crux2/releases",
-      "description": "Port of PCSX2 for PS5",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.31",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "99b288861f294955aa6d0f903c155d9ff8ef6140af749278de1d2933743c36ed",
-      "author": "Press5elect",
-      "stars": 35,
-      "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
       "id": "genplusgxps5",
@@ -566,32 +661,6 @@
       "port": 9062,
       "stars": 62,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "kind": "app",
-      "title_id": "FAKE77031",
-      "filename": "playden-ps5-0.15.0-beta.1.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-ps5-0.15.0-beta.1.zip",
-      "size": 61466227,
-      "installed_size": 141588775,
-      "elfs": [
-        "FAKE77031/lapy.elf",
-        "FAKE77031/self-update-relaunch.elf",
-        "FAKE77031/title-remover.elf"
-      ],
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.15.0-beta.1",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "cb45fd3658ed1080815bcc4db7942d7798885165de0b4ceca2566f087dd1b770",
-      "author": "leolobato",
-      "stars": 1265,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "psflycast",
@@ -761,50 +830,6 @@
       "icon_key": "7e513b1d1b43d20a2b6b4ea361275f44d238f81e2ebe50e56c8f676793da8ed0"
     },
     {
-      "id": "ps5-cooling-system-center-pro-fake86921",
-      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
-      "kind": "app",
-      "title_id": "FAKE86921",
-      "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86921.zip",
-      "size": 88086716,
-      "installed_size": 88070414,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.7",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "fac2322f075d1b0939f9c4532bde1cfe30dd840eb6dc2c9a8feedc9cf625eb52",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 31,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86922",
-      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
-      "kind": "app",
-      "title_id": "FAKE86922",
-      "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86922.zip",
-      "size": 48519487,
-      "installed_size": 48518443,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.7",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "00f7f32d71c57dafd0fd1b75f628e3816fb8c97a8dbfca061d4fb762ce4f97bf",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 31,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
       "id": "psswanstation",
       "name": "PSSwanStation",
       "kind": "app",
@@ -826,7 +851,7 @@
       "group": "Emulators",
       "sha256": "9152a157dc78a9390bd5463b8d19667a4fd2977e7d5d85d0a102a5b79aa98687",
       "author": "Press5elect",
-      "stars": 46,
+      "stars": 48,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -876,7 +901,7 @@
       "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 109,
+      "stars": 110,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -921,7 +946,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 282,
+      "stars": 283,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -994,7 +1019,7 @@
       "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 74,
+      "stars": 75,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1087,7 +1112,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 791,
+      "stars": 796,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1138,7 +1163,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 962,
+      "stars": 964,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -1162,33 +1187,8 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 134,
+      "stars": 135,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
-    },
-    {
-      "id": "ps5-cleanup-ps5cleanup-app-1-9",
-      "name": "PS5-Cleanup",
-      "kind": "app",
-      "title_id": "PSCL00001",
-      "filename": "PS5Cleanup_App_1.9.zip",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip",
-      "size": 22287362,
-      "installed_size": 49396110,
-      "elfs": [
-        "PSCL00001/ps5cleanup.elf"
-      ],
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-23",
-      "added": "2026-12-23T19:48:22Z",
-      "version": "v1.9",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 245,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "wings-app",
@@ -1592,7 +1592,7 @@
       "category": "Games",
       "sha256": "852ee699c1989b7fcc728db76373192503ce492ff496128e11e099ade6d74cbf",
       "author": "thelinkin3000",
-      "stars": 108,
+      "stars": 109,
       "icon_key": "027200bd38ff3257014d4c74a84782902617d1bc7d0c85eb2a5f67195a7c575f"
     },
     {
@@ -1641,7 +1641,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 440,
+      "stars": 439,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1851,7 +1851,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1536,
+      "stars": 1538,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1878,7 +1878,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 494,
+      "stars": 495,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -2066,7 +2066,7 @@
       "group": "Emulators",
       "sha256": "807cb84530e12607ea8a0a9a3154b78bd06ce7e394e1d0e5ff070dcece230f29",
       "author": "viejunerd",
-      "stars": 179,
+      "stars": 180,
       "icon_key": "250ba2f9486ae1663425b9087daad81cd3d30be95037a2d4b821946c08a9a65a"
     },
     {
@@ -2130,7 +2130,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2589,7 +2589,7 @@
       "group": "Video players",
       "sha256": "dd3156a660abf15f4ceea299c4e439765cce5a2a0b97e79284c2793ce5f453b0",
       "author": "LoZazaMastro",
-      "stars": 15,
+      "stars": 16,
       "icon_key": "bdaac144c23b584d4dceb155fc1b95ea385b68b4184f305f73fa665980ad49c5"
     },
     {
@@ -3031,7 +3031,7 @@
       "group": "Emulators",
       "sha256": "b17c5daf19e5053edfbc1ce2588db403ae553592cced39ca92a337bfe1f8eb41",
       "author": "mpereiraesaa",
-      "stars": 272,
+      "stars": 271,
       "icon_key": "65b8968c673d871e5f1b02871cf43c4f4269ab07fbbd797e439d39d503abe14c"
     },
     {
@@ -3512,7 +3512,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 443,
+      "stars": 444,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -4443,7 +4443,7 @@
       "group": "Utilities",
       "sha256": "a9a07cdeac7b6ab6d6ce5faebb1e128d232ce9c173b976170a77abecdb8be807",
       "author": "StonedModder",
-      "stars": 39,
+      "stars": 40,
       "icon_key": "52d76575a65f1a0a94bd867b1937f2ea41f1117805a46df9b834a38909f66def"
     },
     {
@@ -4854,7 +4854,7 @@
       "group": "Fan & cooling",
       "sha256": "6006a16f6862829d2c0a6dcf686e593c717fe3792d838ad79d298aa58d4b3c75",
       "author": "drakmor",
-      "stars": 98,
+      "stars": 99,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },
     {

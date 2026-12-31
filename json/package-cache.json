@@ -24,10 +24,10 @@
    "PPSA99405/store-worker.elf"
   ]
  },
- "https://github.com/7tg/sahin/releases/download/01.011.000/PPSA99404.zip": {
+ "https://github.com/7tg/sahin/releases/download/01.012.000/PPSA99404.zip": {
   "kind": "app",
   "title_id": "PPSA99404",
-  "installed_size": 680908205,
+  "installed_size": 680908296,
   "elfs": [
    "PPSA99404/lapy.elf",
    "PPSA99404/store-worker.elf"
@@ -44,10 +44,10 @@
   ]
  },
  "https://github.com/BRGZ3/PS5-Log-Collector/releases/download/v.0.7.0/PS5LogCollector-0.7.0-mac-arm64.zip": null,
- "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.440/PPSA99002.zip": {
+ "https://github.com/BlackBearRevived/ProsperoLight/releases/download/1.000.460/PPSA99002.zip": {
   "kind": "app",
   "title_id": "PPSA99002",
-  "installed_size": 130407892,
+  "installed_size": 132778603,
   "elfs": [
    "PPSA99002/lapy.elf",
    "PPSA99002/ps5-hid-service.elf",
@@ -627,10 +627,10 @@
    "PPSA99082/opennow-tile-installer.elf"
   ]
  },
- "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip": {
+ "https://github.com/Press5elect/Crux2/releases/download/v1.0.32/Crux2-v1.0.32.zip": {
   "kind": "app",
   "title_id": "PPSA99249",
-  "installed_size": 125932687,
+  "installed_size": 126105047,
   "elfs": [
    "PPSA99249/notify-relay.elf",
    "PPSA99249/sandbox-elevator.elf",
@@ -1180,7 +1180,7 @@
    "PPSA99575/payloads/ps5lm-ftpsrv.elf"
   ]
  },
- "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/PS5-Control-Hub-v0.26.zip": null,
+ "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/PS5-Control-Hub-v0.29.zip": null,
  "https://github.com/cpypwn/elf2jb/releases/download/v0.1.6/elf2jb-v0.1.6.zip": {
   "kind": "payloads",
   "installed_size": 24511296,
@@ -1560,9 +1560,9 @@
  },
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Source.zip": null,
  "https://github.com/kiikeep/KIK-Trophy/releases/download/v1.3.2/KIK-Trophy-v1.3.2-Windows-x64.zip": null,
- "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/PatchDL_v0.3.20.zip": {
+ "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/PatchDL_v0.3.21.zip": {
   "kind": "payloads",
-  "installed_size": 10547417,
+  "installed_size": 10547271,
   "elfs": [
    "patchdl-ps5.elf"
   ],
@@ -1608,11 +1608,11 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-kit-0.52.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/playden-ps5-0.15.0-beta.1.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-kit-0.53.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-ps5-0.15.0-beta.2.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141588775,
+  "installed_size": 141638029,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",
@@ -1631,12 +1631,12 @@
   "installed_size": 102364229,
   "elfs": []
  },
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-Linux-ARM32.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-Linux-ARM64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-Linux-x64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-Windows-ARM64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-macOS-ARM64.zip": null,
- "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/PS5Suite-macOS-x64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-Linux-ARM32.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-Linux-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-Linux-x64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-Windows-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-macOS-ARM64.zip": null,
+ "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-macOS-x64.zip": null,
  "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip": {
   "kind": "app",
   "title_id": "PPSA99874",
@@ -2096,16 +2096,16 @@
  },
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 88070414,
+  "installed_size": 88143981,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 48518443,
+  "installed_size": 48584107,
   "elfs": []
  },
  "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/PPSA86920.zip": {
@@ -2179,18 +2179,18 @@
    "PPSA98515/self-updater.elf"
   ]
  },
- "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5-Cleanup-1.9.zip": {
+ "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5-Cleanup-2.0.zip": {
   "kind": "payloads",
-  "installed_size": 25222284,
+  "installed_size": 15849448,
   "elfs": [
-   "PS5-Cleanup-1.9/ps5cleanup_v1.9.elf"
+   "PS5-Cleanup-2.0/ps5cleanup_v2.0.elf"
   ],
   "v": 2
  },
- "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/PS5Cleanup_App_1.9.zip": {
+ "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/PS5Cleanup_App_2.0.zip": {
   "kind": "app",
   "title_id": "PSCL00001",
-  "installed_size": 49396110,
+  "installed_size": 61969706,
   "elfs": [
    "PSCL00001/ps5cleanup.elf"
   ]

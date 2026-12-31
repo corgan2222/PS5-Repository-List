@@ -1,8 +1,219 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-31T10:19:22Z",
+  "updated": "2026-12-31T18:28:49Z",
   "payloads": [
+    {
+      "id": "etahen",
+      "name": "etaHEN",
+      "filename": "etaHEN-3.0B.elf",
+      "url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "source": "https://github.com/etaHEN/etaHEN/releases",
+      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "description": "AIO HEN payload",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "3.0B",
+      "category": "System & Jailbreak",
+      "group": "HEN loaders",
+      "checksum": "d8c353aadf78469b0cd1f7d77423b1c4922d971e3a64fdb8327be6777334b6e1",
+      "author": "etaHEN",
+      "port": 1337,
+      "port_protocol": "ftp",
+      "stars": 923,
+      "icon_key": "6f211e808fe2ea7408186264fe3c7afe5f0d69b236bcb7d697f2ca48a8ddebcd",
+      "ports": [
+        {
+          "port": 9081,
+          "name": "klog server",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-15T16:27:16Z",
+      "version": "v0.15.0-beta.2",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "stars": 1268,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "ps5-bazzite-deck",
+      "name": "ps5-bazzite-deck",
+      "filename": "bazzite-bootc-loader-v3.6.1.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6.1/bazzite-bootc-loader-v3.6.1.elf",
+      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
+      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6.1/bazzite-bootc-loader-v3.6.1.elf",
+      "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v3.6.1",
+      "category": "Loaders",
+      "group": "Linux",
+      "checksum": "ece2878e37949cb0c4a4f8b99efa83f5695429634e3e68d3830b98b587320bac",
+      "author": "VivaLaVent",
+      "stars": 737,
+      "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
+    },
+    {
+      "id": "ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "filename": "ps5cleanup_v2.0.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.0",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
+      "author": "xXBneutzerNameXx",
+      "port": 9100,
+      "stars": 252,
+      "fw_min": 403,
+      "fw_max": 1360,
+      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-diag-v029",
+      "name": "PS5-Control-Hub (ps5-control-hub-diag-v029.elf)",
+      "filename": "ps5-control-hub-diag-v029.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-diag-v029.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-diag-v029.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v0.29",
+      "category": "Utilities & Tools",
+      "checksum": "34a89e3e669a42e0bbe0bf735b02648716d88cb35de20ec1114f2b3b7a7dd768",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 65,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-fwprobe",
+      "name": "PS5-Control-Hub (ps5-control-hub-fwprobe.elf)",
+      "filename": "ps5-control-hub-fwprobe.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-fwprobe.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-fwprobe.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v0.29",
+      "category": "Utilities & Tools",
+      "checksum": "7e0748ec919e88332e4d2ffca81f8bf38b525ffaaed5e7e676f629f66ec1d131",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 65,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-control-hub-ps5-control-hub-v029",
+      "name": "PS5-Control-Hub (ps5-control-hub-v029.elf)",
+      "filename": "ps5-control-hub-v029.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-v029.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-v029.elf",
+      "description": "Mouse and keyboard support for unsupported PS5 games",
+      "last_update": "2026-12-31",
+      "added": "2026-12-31T18:28:49Z",
+      "version": "v0.29",
+      "category": "Utilities & Tools",
+      "checksum": "5b59387aa351688c4f8e7a93dd31b6ed605016600ced5e067903684d2286f984",
+      "author": "coru182",
+      "port": 8099,
+      "stars": 65,
+      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro",
+      "name": "ps5-cooling-system-center-pro",
+      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.8",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 31,
+      "fw_min": 100,
+      "fw_max": 1422,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-patchdl",
+      "name": "ps5-patchdl",
+      "filename": "patchdl_0.3.21.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.21",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
+      "author": "knutwurst",
+      "port": 12880,
+      "stars": 589,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/PS5-Suite/releases",
+      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
+      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v8.3.4",
+      "category": "Utilities & Tools",
+      "group": "PC apps",
+      "checksum": "5d9bdb857e1fb1575351c6067b1a0b0e67c1b5870d7573fb6b03f5438e4b1c0c",
+      "author": "manos555555",
+      "port": 17382,
+      "stars": 124,
+      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
+      "ports": [
+        {
+          "port": 9113,
+          "name": "suite tcp/udp",
+          "protocol": "tcp"
+        },
+        {
+          "port": 13801,
+          "name": "pkg",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "ps5upload",
       "name": "ps5upload",
@@ -20,7 +231,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2269,
+      "stars": 2275,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -31,6 +242,46 @@
           "protocol": "tcp"
         }
       ]
+    },
+    {
+      "id": "yapi-yapi-debug",
+      "name": "YAPI (yapi-debug.elf)",
+      "filename": "yapi-debug.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-debug.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-debug.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-12-31",
+      "added": "2026-12-12T00:29:17Z",
+      "version": "v1.0.2",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "a3daf16c1145915429669124860ec18524507df44c0b5a075c8b517a72fe1c30",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
+    {
+      "id": "yapi-yapi-release",
+      "name": "YAPI (yapi-release.elf)",
+      "filename": "yapi-release.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-release.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-release.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-12-31",
+      "added": "2026-12-12T00:29:17Z",
+      "version": "v1.0.2",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "179ba461c94753dc7dd35480d363d4800cdd171f907dc3d87572cc49737a23ef",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
     },
     {
       "id": "garlic-savemgr",
@@ -48,7 +299,7 @@
       "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "author": "earthonion",
       "port": 8082,
-      "stars": 432,
+      "stars": 433,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -67,28 +318,10 @@
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "author": "gasb07",
       "port": 8765,
-      "stars": 319,
+      "stars": 323,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
-    },
-    {
-      "id": "ps5-bazzite-deck",
-      "name": "ps5-bazzite-deck",
-      "filename": "bazzite-bootc-loader-v3.6.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6/bazzite-bootc-loader-v3.6.elf",
-      "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "source_direct": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.6/bazzite-bootc-loader-v3.6.elf",
-      "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
-      "last_update": "2026-12-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v3.6",
-      "category": "Loaders",
-      "group": "Linux",
-      "checksum": "ece2878e37949cb0c4a4f8b99efa83f5695429634e3e68d3830b98b587320bac",
-      "author": "VivaLaVent",
-      "stars": 737,
-      "icon_key": "ab9c539b42ecf37626e1ddbf1630b424a1d1c238a4715556546c3fe4d52021bf"
     },
     {
       "id": "ps5-playkaraoke-player",
@@ -164,7 +397,7 @@
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "author": "owendswang",
       "port": 8888,
-      "stars": 534,
+      "stars": 537,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -183,7 +416,7 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 534,
+      "stars": 537,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -300,27 +533,9 @@
       "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 817,
+      "stars": 819,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-15T16:27:16Z",
-      "version": "v0.15.0-beta.1",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1265,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "ps4mount",
@@ -361,37 +576,6 @@
       "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
     },
     {
-      "id": "ps5-suite",
-      "name": "PS5-Suite",
-      "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
-      "source": "https://github.com/manos555555/PS5-Suite/releases",
-      "source_direct": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
-      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v8.3.0",
-      "category": "Utilities & Tools",
-      "group": "PC apps",
-      "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
-      "author": "manos555555",
-      "port": 17382,
-      "stars": 124,
-      "icon_key": "f5bcfd360725e076c1ae23ed9b96f362c1dcf141d0e17a512435fda6f6bad82a",
-      "ports": [
-        {
-          "port": 9113,
-          "name": "suite tcp/udp",
-          "protocol": "tcp"
-        },
-        {
-          "port": 13801,
-          "name": "pkg",
-          "protocol": "tcp"
-        }
-      ]
-    },
-    {
       "id": "ps5-webkit-autoloader",
       "name": "ps5-webkit-autoloader",
       "filename": "webkit-autoloader-installer_v0.9.1.elf",
@@ -406,7 +590,7 @@
       "group": "WebKit autoloaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "author": "itsPLK",
-      "stars": 2221,
+      "stars": 2224,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -534,27 +718,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "ps5-cooling-system-center-pro",
-      "name": "ps5-cooling-system-center-pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.7",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 31,
-      "fw_min": 100,
-      "fw_max": 1422,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
       "id": "ps5-linux-loader",
       "name": "ps5-linux-loader",
       "filename": "ps5-linux-loader.elf",
@@ -573,27 +736,6 @@
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
-      "id": "ps5-patchdl",
-      "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.20.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.20",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
-      "author": "knutwurst",
-      "port": 12880,
-      "stars": 571,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
-    },
-    {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
       "filename": "pldmgr_v0.6.7.elf",
@@ -608,7 +750,7 @@
       "group": "HEN loaders",
       "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
       "author": "itsPLK",
-      "stars": 1194,
+      "stars": 1196,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -664,7 +806,7 @@
       "checksum": "48844773b1356ed2f923cc5f36f056ac812b0b19761a166706ad1ce68f5d5668",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 109,
+      "stars": 110,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -683,7 +825,7 @@
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 398,
+      "stars": 401,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -737,7 +879,7 @@
       "group": "Controllers",
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a",
       "author": "ItsBlurf",
-      "stars": 191,
+      "stars": 190,
       "icon_key": "bba19a7c90726bce438d1dee30e6cfcc4a615569c4961939d73681d0b66619a4"
     },
     {
@@ -754,7 +896,7 @@
       "category": "Games",
       "checksum": "c549051b8eb8a253f4ad97008ae792c0ddd54cda74bad4524d5cfa9c74d783ed",
       "author": "elripalda",
-      "stars": 282,
+      "stars": 283,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -773,7 +915,7 @@
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 493,
+      "stars": 501,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -791,7 +933,7 @@
       "group": "Utilities",
       "checksum": "4ce822485989ae07220f62f16ce7419323780ab9e13d8061d9f2e665d192fd1d",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -809,7 +951,7 @@
       "group": "Utilities",
       "checksum": "bbc3c6afaea54d2b896d54be407be23d2efcbd0a4819f3fcbb63ec445656af02",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -827,7 +969,7 @@
       "group": "Utilities",
       "checksum": "7b89c47c596d7b1d9c85d827ab2840ac43e85165c4df748da1aa2a410cbd37f5",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -845,7 +987,7 @@
       "group": "Utilities",
       "checksum": "c5523bc95be449ce7833906e64e18e009be59555cca3830b1b69454a1234b52c",
       "author": "c0w-ar",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -864,7 +1006,7 @@
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "author": "quer3q",
       "port": 8095,
-      "stars": 756,
+      "stars": 758,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -939,7 +1081,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 383,
+      "stars": 384,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -993,7 +1135,7 @@
       "group": "kstuff",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "author": "EchoStretch",
-      "stars": 2250,
+      "stars": 2266,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -1011,7 +1153,7 @@
       "group": "kstuff",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "author": "EchoStretch",
-      "stars": 2250,
+      "stars": 2266,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -1065,7 +1207,7 @@
       "checksum": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 74,
+      "stars": 75,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1103,7 +1245,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 374,
+      "stars": 377,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -1285,7 +1427,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 211,
+      "stars": 212,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -1305,7 +1447,7 @@
       "author": "drakmor",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 211,
+      "stars": 212,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
@@ -1325,7 +1467,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 953,
+      "stars": 958,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -1347,7 +1489,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 953,
+      "stars": 958,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -1386,29 +1528,8 @@
       "group": "Emulators",
       "checksum": "043d596708e4f90b16c8ae109a541583da3a50a1f7c9213ae098145efef4f1a7",
       "author": "darkxex",
-      "stars": 134,
+      "stars": 135,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
-    },
-    {
-      "id": "ps5-cleanup",
-      "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.9.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
-      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "last_update": "2026-12-23",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.9",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
-      "author": "xXBneutzerNameXx",
-      "port": 9100,
-      "stars": 245,
-      "fw_min": 403,
-      "fw_max": 1360,
-      "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
       "id": "shadowmountplus",
@@ -1426,7 +1547,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 2071,
+      "stars": 2082,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1479,7 +1600,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 1055,
+      "stars": 1057,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1496,7 +1617,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 1055,
+      "stars": 1057,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1516,7 +1637,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 300,
+      "stars": 302,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1555,7 +1676,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 300,
+      "stars": 302,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -1575,44 +1696,8 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 300,
+      "stars": 302,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
-    },
-    {
-      "id": "ps5-control-hub-ps5-control-hub-diag-v026",
-      "name": "PS5-Control-Hub (ps5-control-hub-diag-v026.elf)",
-      "filename": "ps5-control-hub-diag-v026.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-diag-v026.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-13",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v0.26",
-      "category": "Utilities & Tools",
-      "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 63,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
-    },
-    {
-      "id": "ps5-control-hub-ps5-control-hub-v026",
-      "name": "PS5-Control-Hub (ps5-control-hub-v026.elf)",
-      "filename": "ps5-control-hub-v026.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
-      "source": "https://github.com/coru182/PS5-Control-Hub/releases",
-      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
-      "description": "Mouse and keyboard support for unsupported PS5 games",
-      "last_update": "2026-12-13",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v0.26",
-      "category": "Utilities & Tools",
-      "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
-      "author": "coru182",
-      "port": 8099,
-      "stars": 63,
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
       "id": "psxterm-psxtermd-ps4",
@@ -1918,7 +2003,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1810,
+      "stars": 1811,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1936,7 +2021,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1810,
+      "stars": 1811,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1954,7 +2039,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1810,
+      "stars": 1811,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -2044,7 +2129,7 @@
       "group": "Overlays",
       "checksum": "9b647d6f38d395beaf613c1311d41bda72216cfc381fb17ec62ed4b6943eef5a",
       "author": "porhe911",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
     },
     {
@@ -2064,7 +2149,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1536,
+      "stars": 1538,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2085,46 +2170,6 @@
       "port": 8085,
       "stars": 43,
       "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
-    },
-    {
-      "id": "yapi-yapi-debug",
-      "name": "YAPI (yapi-debug.elf)",
-      "filename": "yapi-debug.elf",
-      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
-      "source": "https://github.com/Repressoh/YAPI/releases",
-      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
-      "description": "Yet Another ( PS5 ) Package installer payload",
-      "last_update": "2026-11-22",
-      "added": "2026-12-12T00:29:17Z",
-      "version": "v1.0.1",
-      "category": "Games",
-      "group": "PKG tools",
-      "checksum": "a3daf16c1145915429669124860ec18524507df44c0b5a075c8b517a72fe1c30",
-      "author": "Repressoh",
-      "port": 54309,
-      "port_protocol": "tcp",
-      "stars": 0,
-      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
-    },
-    {
-      "id": "yapi-yapi-release",
-      "name": "YAPI (yapi-release.elf)",
-      "filename": "yapi-release.elf",
-      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
-      "source": "https://github.com/Repressoh/YAPI/releases",
-      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
-      "description": "Yet Another ( PS5 ) Package installer payload",
-      "last_update": "2026-11-22",
-      "added": "2026-12-12T00:29:17Z",
-      "version": "v1.0.1",
-      "category": "Games",
-      "group": "PKG tools",
-      "checksum": "179ba461c94753dc7dd35480d363d4800cdd171f907dc3d87572cc49737a23ef",
-      "author": "Repressoh",
-      "port": 54309,
-      "port_protocol": "tcp",
-      "stars": 0,
-      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
     },
     {
       "id": "ps5-package-receiver-elf-pkg-receiver",
@@ -2671,7 +2716,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 54,
+      "stars": 55,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -3298,7 +3343,7 @@
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "author": "ghost1372",
       "port": 7788,
-      "stars": 26,
+      "stars": 27,
       "icon_key": "97f3679c86ac9d4a7b5fd93a79a3e6111503386b74ca137caddbc8bf71cbd40a"
     },
     {
@@ -3352,7 +3397,7 @@
       "group": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 443,
+      "stars": 444,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3996,7 +4041,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 104,
+      "stars": 105,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"
@@ -4036,7 +4081,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 265,
+      "stars": 266,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
@@ -4146,7 +4191,7 @@
       "group": "kstuff",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "author": "EchoStretch",
-      "stars": 1083,
+      "stars": 1084,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
@@ -4329,7 +4374,7 @@
       "group": "HEN loaders",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "author": "Michele-M-Media",
-      "stars": 67,
+      "stars": 66,
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
@@ -4502,7 +4547,7 @@
       "author": "ps5-payload-dev",
       "port": 2323,
       "port_protocol": "telnet",
-      "stars": 30,
+      "stars": 29,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -4705,7 +4750,7 @@
       "group": "kstuff",
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75",
       "author": "drakmor",
-      "stars": 252,
+      "stars": 251,
       "fw_max": 1270,
       "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
     },

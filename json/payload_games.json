@@ -1,8 +1,87 @@
 {
   "name": "PS5 Payloads - Games",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-30T21:52:29Z",
+  "updated": "2026-12-31T18:28:49Z",
   "payloads": [
+    {
+      "id": "playden-ps5",
+      "name": "playden-ps5",
+      "filename": "kstuff-ng-e065672.elf",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/kstuff-ng-e065672.elf",
+      "source": "https://github.com/leolobato/playden-ps5/releases",
+      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/kstuff-ng-e065672.elf",
+      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-15T16:27:16Z",
+      "version": "v0.15.0-beta.2",
+      "category": "Games",
+      "group": "Emulators",
+      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
+      "author": "leolobato",
+      "stars": 1268,
+      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
+    },
+    {
+      "id": "ps5-patchdl",
+      "name": "ps5-patchdl",
+      "filename": "patchdl_0.3.21.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.3.21",
+      "category": "Games",
+      "group": "Game dumps",
+      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
+      "author": "knutwurst",
+      "port": 12880,
+      "stars": 589,
+      "fw_min": 100,
+      "fw_max": 1360,
+      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
+    },
+    {
+      "id": "yapi-yapi-debug",
+      "name": "YAPI (yapi-debug.elf)",
+      "filename": "yapi-debug.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-debug.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-debug.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-12-31",
+      "added": "2026-12-12T00:29:17Z",
+      "version": "v1.0.2",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "a3daf16c1145915429669124860ec18524507df44c0b5a075c8b517a72fe1c30",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
+    {
+      "id": "yapi-yapi-release",
+      "name": "YAPI (yapi-release.elf)",
+      "filename": "yapi-release.elf",
+      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-release.elf",
+      "source": "https://github.com/Repressoh/YAPI/releases",
+      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.2/yapi-release.elf",
+      "description": "Yet Another ( PS5 ) Package installer payload",
+      "last_update": "2026-12-31",
+      "added": "2026-12-12T00:29:17Z",
+      "version": "v1.0.2",
+      "category": "Games",
+      "group": "PKG tools",
+      "checksum": "179ba461c94753dc7dd35480d363d4800cdd171f907dc3d87572cc49737a23ef",
+      "author": "Repressoh",
+      "port": 54309,
+      "port_protocol": "tcp",
+      "stars": 0,
+      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
+    },
     {
       "id": "neoenabler",
       "name": "NeoEnabler",
@@ -19,7 +98,7 @@
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "author": "gasb07",
       "port": 8765,
-      "stars": 319,
+      "stars": 323,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -41,24 +120,6 @@
       "author": "MisterTemaki",
       "stars": 15,
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
-    },
-    {
-      "id": "playden-ps5",
-      "name": "playden-ps5",
-      "filename": "kstuff-ng-e065672.elf",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/kstuff-ng-e065672.elf",
-      "source": "https://github.com/leolobato/playden-ps5/releases",
-      "source_direct": "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.1/kstuff-ng-e065672.elf",
-      "description": "Play your Steam library's Windows games on a jailbroken PS5.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-15T16:27:16Z",
-      "version": "v0.15.0-beta.1",
-      "category": "Games",
-      "group": "Emulators",
-      "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
-      "author": "leolobato",
-      "stars": 1265,
-      "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
       "id": "ps4mount",
@@ -134,27 +195,6 @@
       "icon_key": "b14945cf04b2da71980a24b8b8ffceb606331b8ae00d7a876934e8728256d065"
     },
     {
-      "id": "ps5-patchdl",
-      "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.20.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
-      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
-      "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.3.20",
-      "category": "Games",
-      "group": "Game dumps",
-      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
-      "author": "knutwurst",
-      "port": 12880,
-      "stars": 571,
-      "fw_min": 100,
-      "fw_max": 1360,
-      "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
-    },
-    {
       "id": "ps5-pkg-manager",
       "name": "ps5-pkg-manager",
       "filename": "pkg-manager_v1.5.2.elf",
@@ -189,7 +229,7 @@
       "checksum": "48844773b1356ed2f923cc5f36f056ac812b0b19761a166706ad1ce68f5d5668",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 109,
+      "stars": 110,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -208,7 +248,7 @@
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 398,
+      "stars": 401,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -225,7 +265,7 @@
       "category": "Games",
       "checksum": "c549051b8eb8a253f4ad97008ae792c0ddd54cda74bad4524d5cfa9c74d783ed",
       "author": "elripalda",
-      "stars": 282,
+      "stars": 283,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -244,7 +284,7 @@
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "author": "quer3q",
       "port": 8095,
-      "stars": 756,
+      "stars": 758,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -262,7 +302,7 @@
       "group": "Emulators",
       "checksum": "043d596708e4f90b16c8ae109a541583da3a50a1f7c9213ae098145efef4f1a7",
       "author": "darkxex",
-      "stars": 134,
+      "stars": 135,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -281,7 +321,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 2071,
+      "stars": 2082,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -354,7 +394,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1810,
+      "stars": 1811,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -372,7 +412,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1810,
+      "stars": 1811,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -390,7 +430,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1810,
+      "stars": 1811,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -428,48 +468,8 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1536,
+      "stars": 1538,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
-    },
-    {
-      "id": "yapi-yapi-debug",
-      "name": "YAPI (yapi-debug.elf)",
-      "filename": "yapi-debug.elf",
-      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
-      "source": "https://github.com/Repressoh/YAPI/releases",
-      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-debug.elf",
-      "description": "Yet Another ( PS5 ) Package installer payload",
-      "last_update": "2026-11-22",
-      "added": "2026-12-12T00:29:17Z",
-      "version": "v1.0.1",
-      "category": "Games",
-      "group": "PKG tools",
-      "checksum": "a3daf16c1145915429669124860ec18524507df44c0b5a075c8b517a72fe1c30",
-      "author": "Repressoh",
-      "port": 54309,
-      "port_protocol": "tcp",
-      "stars": 0,
-      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
-    },
-    {
-      "id": "yapi-yapi-release",
-      "name": "YAPI (yapi-release.elf)",
-      "filename": "yapi-release.elf",
-      "url": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
-      "source": "https://github.com/Repressoh/YAPI/releases",
-      "source_direct": "https://github.com/Repressoh/YAPI/releases/download/v1.0.1/yapi-release.elf",
-      "description": "Yet Another ( PS5 ) Package installer payload",
-      "last_update": "2026-11-22",
-      "added": "2026-12-12T00:29:17Z",
-      "version": "v1.0.1",
-      "category": "Games",
-      "group": "PKG tools",
-      "checksum": "179ba461c94753dc7dd35480d363d4800cdd171f907dc3d87572cc49737a23ef",
-      "author": "Repressoh",
-      "port": 54309,
-      "port_protocol": "tcp",
-      "stars": 0,
-      "icon_key": "c6c89d5945cea5ecfc0086756a60da984922e7db734184e6e8ede35c183f0590"
     },
     {
       "id": "ps5-package-receiver-elf-pkg-receiver",
@@ -615,7 +615,7 @@
       "group": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "author": "BrinooTk",
-      "stars": 443,
+      "stars": 444,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -710,7 +710,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 265,
+      "stars": 266,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
