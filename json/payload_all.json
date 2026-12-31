@@ -1,8 +1,37 @@
 {
   "name": "PS5 Payloads",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-31T02:14:58Z",
+  "updated": "2026-12-31T10:19:22Z",
   "payloads": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "filename": "ps5upload-14.0.21.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2026-12-31",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.21",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 2269,
+      "fw_min": 100,
+      "fw_max": 1410,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "ports": [
+        {
+          "port": 9115,
+          "name": "package installer",
+          "protocol": "tcp"
+        }
+      ]
+    },
     {
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
@@ -19,7 +48,7 @@
       "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "author": "earthonion",
       "port": 8082,
-      "stars": 428,
+      "stars": 432,
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed"
     },
     {
@@ -38,7 +67,7 @@
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "author": "gasb07",
       "port": 8765,
-      "stars": 314,
+      "stars": 319,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -95,7 +124,7 @@
       "checksum": "f2e0b8a366fc7f15bd22dbcce3c20e830f8db1bbae6afccfd8b1b2c5e218570b",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 55,
+      "stars": 56,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -115,7 +144,7 @@
       "checksum": "7e4ae00e3da05707a2cb79e8a47dfd4c9f40a02ac3e56e70e89c519cda7c26ef",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 55,
+      "stars": 56,
       "fw_max": 1360,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
@@ -135,7 +164,7 @@
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "author": "owendswang",
       "port": 8888,
-      "stars": 533,
+      "stars": 534,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
@@ -154,37 +183,8 @@
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
       "port": 8888,
-      "stars": 533,
+      "stars": 534,
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "filename": "ps5upload-14.0.20.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.20",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 2254,
-      "fw_min": 100,
-      "fw_max": 1410,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "ports": [
-        {
-          "port": 9115,
-          "name": "package installer",
-          "protocol": "tcp"
-        }
-      ]
     },
     {
       "id": "zftpd-zftpd-ps4-v1-9-0",
@@ -300,7 +300,7 @@
       "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "author": "aydencharles",
       "port": 12800,
-      "stars": 812,
+      "stars": 817,
       "fw_max": 1360,
       "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
@@ -319,7 +319,7 @@
       "group": "Emulators",
       "checksum": "73c84c7051808f300e31c9737f893956b6af4fe56e33c6a1235ae38ec6e3d2e8",
       "author": "leolobato",
-      "stars": 1263,
+      "stars": 1265,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -406,7 +406,7 @@
       "group": "WebKit autoloaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "author": "itsPLK",
-      "stars": 2216,
+      "stars": 2221,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
@@ -443,7 +443,7 @@
       "category": "Utilities & Tools",
       "checksum": "9cfd5cc59ac66d509630b8248617e284b750f200f3e555eb381b7a6d26f1720c",
       "author": "abhi245y",
-      "stars": 64,
+      "stars": 65,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -460,7 +460,7 @@
       "category": "Utilities & Tools",
       "checksum": "b4b38c99d0d73690708ce42a7c93b31ad88e65a1d25e9fd3dd4a2fa3d15ff27a",
       "author": "abhi245y",
-      "stars": 64,
+      "stars": 65,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -477,7 +477,7 @@
       "category": "Utilities & Tools",
       "checksum": "b8fea69bc39924b323d3cfa947f9be253ebd0dc32a6c2aa35010d0eeee2bb702",
       "author": "abhi245y",
-      "stars": 64,
+      "stars": 65,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -494,7 +494,7 @@
       "category": "Utilities & Tools",
       "checksum": "1b0cbce2806478e896e6f8cdc15ce0b2adfbd89d545c5da3a335c4f20b4443a7",
       "author": "abhi245y",
-      "stars": 64,
+      "stars": 65,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -549,7 +549,7 @@
       "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
       "author": "strongt1me",
       "port": 8086,
-      "stars": 30,
+      "stars": 31,
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
@@ -569,7 +569,7 @@
       "group": "Linux",
       "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
       "author": "ps5-linux",
-      "stars": 727,
+      "stars": 731,
       "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
     },
     {
@@ -588,7 +588,7 @@
       "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 555,
+      "stars": 571,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -608,7 +608,7 @@
       "group": "HEN loaders",
       "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
       "author": "itsPLK",
-      "stars": 1187,
+      "stars": 1194,
       "icon_key": "56d56244cd5f3ef0d9e10654b82db9886d62e2eb235f9b713860447cae2a3254"
     },
     {
@@ -627,7 +627,7 @@
       "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 334,
+      "stars": 336,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -683,7 +683,7 @@
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 394,
+      "stars": 398,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -773,7 +773,7 @@
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "author": "notmaj0r",
       "port": 7070,
-      "stars": 486,
+      "stars": 493,
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -888,37 +888,37 @@
       "icon_key": "c2f375f385edd8d73ca40e8a1c67ea4406139bc580670d96a885b2b470e0384b"
     },
     {
-      "id": "ps5-web-browser-fullscreen-web-browser-fullscreen-test13",
-      "name": "ps5-web-browser-fullscreen (web-browser-fullscreen-test13.elf)",
-      "filename": "web-browser-fullscreen-test13.elf",
-      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test13.elf",
+      "id": "ps5-web-browser-fullscreen-web-browser-fullscreen-test14",
+      "name": "ps5-web-browser-fullscreen (web-browser-fullscreen-test14.elf)",
+      "filename": "web-browser-fullscreen-test14.elf",
+      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test14.elf",
       "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test13.elf",
+      "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test14.elf",
       "description": "Make PS5 web browser opens in fullscreen mode.",
       "last_update": "2026-12-27",
-      "added": "2026-12-27T15:55:22Z",
+      "added": "2026-12-31T10:19:22Z",
       "version": "v0.2",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "b48c20a3e616c02bcfbc27a456394ff86ca3c9a3a5318ff4961da21a9601e07b",
+      "checksum": "40bc5bf14856b819a9b4370e0aa659d80cdabd7d76fca3e2b5fa2fed739dc91a",
       "author": "owendswang",
       "stars": 38,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
-      "id": "ps5-web-browser-fullscreen-web-browser-restore-test13",
-      "name": "ps5-web-browser-fullscreen (web-browser-restore-test13.elf)",
-      "filename": "web-browser-restore-test13.elf",
-      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test13.elf",
+      "id": "ps5-web-browser-fullscreen-web-browser-restore-test14",
+      "name": "ps5-web-browser-fullscreen (web-browser-restore-test14.elf)",
+      "filename": "web-browser-restore-test14.elf",
+      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test14.elf",
       "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test13.elf",
+      "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-restore-test14.elf",
       "description": "Make PS5 web browser opens in fullscreen mode.",
       "last_update": "2026-12-27",
-      "added": "2026-12-27T15:55:22Z",
+      "added": "2026-12-31T10:19:22Z",
       "version": "v0.2",
       "category": "Utilities & Tools",
       "group": "Utilities",
-      "checksum": "63fe99b10cdb6868e7a1486d74a8194ecfe0eb16dac9022dba2dd15aa52ccf2c",
+      "checksum": "38852d29f9becadc0ec1b014e57097dd18ee3ddb5e91f81cc8bc5295afecb2bd",
       "author": "owendswang",
       "stars": 38,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
@@ -939,7 +939,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 380,
+      "stars": 383,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -993,7 +993,7 @@
       "group": "kstuff",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "author": "EchoStretch",
-      "stars": 2237,
+      "stars": 2250,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -1011,7 +1011,7 @@
       "group": "kstuff",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "author": "EchoStretch",
-      "stars": 2237,
+      "stars": 2250,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
@@ -1028,7 +1028,7 @@
       "category": "PPSA38500",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "author": "HSgod",
-      "stars": 1050,
+      "stars": 1061,
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -1103,7 +1103,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 373,
+      "stars": 374,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -1176,7 +1176,7 @@
       "checksum": "c2e8e4a83eb39c642d662bbc571819600e1f0433e816b4be8def603738e5d9c5",
       "author": "strongt1me",
       "port": 8090,
-      "stars": 17,
+      "stars": 18,
       "fw_min": 100,
       "fw_max": 1422,
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
@@ -1325,7 +1325,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 950,
+      "stars": 953,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -1347,7 +1347,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 950,
+      "stars": 953,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -1405,7 +1405,7 @@
       "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 243,
+      "stars": 245,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -1426,7 +1426,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 2069,
+      "stars": 2071,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -1479,7 +1479,7 @@
       "category": "PPSA38500",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "author": "Swordpdf",
-      "stars": 1050,
+      "stars": 1055,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1496,7 +1496,7 @@
       "category": "PPSA38500",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "author": "Swordpdf",
-      "stars": 1050,
+      "stars": 1055,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1593,7 +1593,7 @@
       "checksum": "d657f0634116f1b2685b9c6683026cf7c3922bf42baf11671050243ef26cbfd7",
       "author": "coru182",
       "port": 8099,
-      "stars": 62,
+      "stars": 63,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -1611,7 +1611,7 @@
       "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
       "author": "coru182",
       "port": 8099,
-      "stars": 62,
+      "stars": 63,
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
@@ -1809,7 +1809,7 @@
       "group": "GTA VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "author": "ZiZc3",
-      "stars": 1457,
+      "stars": 1460,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -1918,7 +1918,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1809,
+      "stars": 1810,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1936,7 +1936,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1809,
+      "stars": 1810,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -1954,7 +1954,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1809,
+      "stars": 1810,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -2008,7 +2008,7 @@
       "group": "Servers",
       "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
       "author": "J7mbo",
-      "stars": 71,
+      "stars": 72,
       "icon_key": "d3014478152c67236d3038238856e6aee775b4299e975d344cfa75f1f3b83ff8"
     },
     {
@@ -2064,7 +2064,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1535,
+      "stars": 1536,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -2671,7 +2671,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 53,
+      "stars": 54,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -3466,7 +3466,7 @@
       "checksum": "d663a8eb3756994a3f409a9a8624f838c4755f2924b8c936f62101920acfd285",
       "author": "smoxa",
       "port": 8585,
-      "stars": 68,
+      "stars": 69,
       "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
@@ -3486,7 +3486,7 @@
       "checksum": "fbb798d01fa413ca0d04b81ff9c719e1da0535e4145858459d9982e163b975d1",
       "author": "smoxa",
       "port": 8585,
-      "stars": 68,
+      "stars": 69,
       "fw_min": 100,
       "icon_key": "6299cc27d0e06424f8e6bc8bcdc2d5e563c5804269057e7f1f3ca98b9f29946d"
     },
@@ -4462,7 +4462,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 39,
+      "stars": 40,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
@@ -4482,7 +4482,7 @@
       "author": "ps5-payload-dev",
       "port": 3232,
       "port_protocol": "tcp",
-      "stars": 39,
+      "stars": 40,
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4"
     },
     {
