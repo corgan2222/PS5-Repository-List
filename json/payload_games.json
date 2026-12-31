@@ -19,7 +19,7 @@
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "author": "gasb07",
       "port": 8765,
-      "stars": 313,
+      "stars": 314,
       "fw_min": 400,
       "fw_max": 1360,
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
@@ -76,7 +76,7 @@
       "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
       "author": "gasb07",
       "port": 8770,
-      "stars": 275,
+      "stars": 276,
       "icon_key": "de625d7674459fd12f00e334b2f97dcc10eca0667e4b349b67dc5882050889a8"
     },
     {
@@ -149,7 +149,7 @@
       "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "author": "knutwurst",
       "port": 12880,
-      "stars": 553,
+      "stars": 555,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "441d644c3fc409bfebe208827dc56f872f87d7074f9aaa21bfbf48f68b35b1c0"
@@ -170,7 +170,7 @@
       "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "author": "itsPLK",
       "port": 8844,
-      "stars": 333,
+      "stars": 334,
       "icon_key": "cf00f6f4c5d15c190c59cce408f0eae1da80b0f8bd5a3a1cdc28be9a7aacd2db"
     },
     {
@@ -208,7 +208,7 @@
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "author": "notmaj0r",
       "port": 9999,
-      "stars": 393,
+      "stars": 394,
       "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
     },
     {
@@ -244,7 +244,7 @@
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "author": "quer3q",
       "port": 8095,
-      "stars": 755,
+      "stars": 756,
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
     },
     {
@@ -262,7 +262,7 @@
       "group": "Emulators",
       "checksum": "043d596708e4f90b16c8ae109a541583da3a50a1f7c9213ae098145efef4f1a7",
       "author": "darkxex",
-      "stars": 133,
+      "stars": 134,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -281,7 +281,7 @@
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "author": "drakmor",
       "port": 10101,
-      "stars": 2057,
+      "stars": 2069,
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
@@ -354,7 +354,7 @@
       "group": "Emulators",
       "checksum": "efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c",
       "author": "Swordpdf",
-      "stars": 1808,
+      "stars": 1809,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -372,7 +372,7 @@
       "group": "Emulators",
       "checksum": "ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8",
       "author": "Swordpdf",
-      "stars": 1808,
+      "stars": 1809,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -390,7 +390,7 @@
       "group": "Emulators",
       "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
       "author": "Swordpdf",
-      "stars": 1808,
+      "stars": 1809,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -710,7 +710,7 @@
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "author": "EchoStretch",
       "port": 8081,
-      "stars": 263,
+      "stars": 265,
       "fw_max": 1360,
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },

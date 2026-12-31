@@ -1,8 +1,59 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-30T21:52:29Z",
+  "updated": "2026-12-31T02:14:58Z",
   "packages": [
+    {
+      "id": "ac-ps5",
+      "name": "ac-ps5",
+      "kind": "app",
+      "title_id": "PPSA99660",
+      "filename": "PPSA99660.zip",
+      "url": "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/PPSA99660.zip",
+      "size": 11395938,
+      "installed_size": 56339720,
+      "source": "https://github.com/mshivam019/ac-ps5/releases",
+      "description": "",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.0.1",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "3259c0f095be5cbd58efff087c893d96ef2622e33df462366d88a8e3ed155974",
+      "author": "mshivam019",
+      "stars": 2,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
+    {
+      "id": "blackbox",
+      "name": "blackbox",
+      "kind": "app",
+      "title_id": "PPSA11453",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/PPSA11453.zip",
+      "size": 69455651,
+      "installed_size": 150643011,
+      "elfs": [
+        "PPSA11453/browser-capture.elf",
+        "PPSA11453/lapy.elf",
+        "PPSA11453/link-receiver.elf",
+        "PPSA11453/pkg-helper.elf",
+        "PPSA11453/pkg-installer.elf",
+        "PPSA11453/rar-extract.elf",
+        "PPSA11453/relauncher.elf"
+      ],
+      "source": "https://github.com/D3ATHLY/blackbox/releases",
+      "description": "BlackBox is homebrew hame & app package installer for PS5",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.3.0",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "580c1ddeddd710205369379d283891f07b598ebc3fb73e9609adfce77a13e2f0",
+      "author": "D3ATHLY",
+      "stars": 1192,
+      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
     {
       "id": "fh-ps5",
       "name": "fh-ps5",
@@ -111,6 +162,52 @@
       "author": "mshivam019",
       "stars": 13,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
+    {
+      "id": "naruto-ps5",
+      "name": "naruto-ps5",
+      "kind": "app",
+      "title_id": "PPSA99680",
+      "filename": "PPSA99680.zip",
+      "url": "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.1/PPSA99680.zip",
+      "size": 8956325,
+      "installed_size": 34869497,
+      "source": "https://github.com/mshivam019/naruto-ps5/releases",
+      "description": "",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v0.1.1",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "448c3d262d1afc0f55a26917bb0a8c99f81825c599e0e146b76d4f46d12155bc",
+      "author": "mshivam019",
+      "stars": 7,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
+    {
+      "id": "pc5-ppsa11018",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018.zip",
+      "size": 321539650,
+      "installed_size": 924401029,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2026-12-30",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.7.5",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "e7c487f3670353e59670c2bcf0f9a9812e570e25e76fc0d9ebc22f06a1faed55",
+      "author": "bornaradusin",
+      "stars": 265,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "prosperocraft",
@@ -224,7 +321,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2248,
+      "stars": 2254,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -394,31 +491,6 @@
       "port": 9062,
       "stars": 62,
       "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
-    },
-    {
-      "id": "pc5-ppsa11018",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip",
-      "size": 321538733,
-      "installed_size": 924474117,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.4",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "18425c6c8f5b23178cb3a46812d5c37784746f979b0b7dc046a0d9999d401f0c",
-      "author": "bornaradusin",
-      "stars": 264,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
       "id": "playden-ps5",
@@ -591,7 +663,7 @@
       "group": "Free shops",
       "sha256": "d1a9a1d5402ffe12d833b8cf877c7546bdd31dc6d7ab1aa113ed903c05f90137",
       "author": "JVK3R",
-      "stars": 403,
+      "stars": 404,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -735,7 +807,7 @@
       "group": "Audio",
       "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
       "author": "abhi245y",
-      "stars": 33,
+      "stars": 34,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -831,36 +903,6 @@
       "author": "SecondCoat",
       "stars": 61,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
-    },
-    {
-      "id": "blackbox",
-      "name": "blackbox",
-      "kind": "app",
-      "title_id": "PPSA11453",
-      "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/PPSA11453.zip",
-      "size": 69086924,
-      "installed_size": 151492446,
-      "elfs": [
-        "PPSA11453/browser-capture.elf",
-        "PPSA11453/lapy.elf",
-        "PPSA11453/link-receiver.elf",
-        "PPSA11453/pkg-helper.elf",
-        "PPSA11453/pkg-installer.elf",
-        "PPSA11453/rar-extract.elf",
-        "PPSA11453/relauncher.elf"
-      ],
-      "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "BlackBox is homebrew hame & app package installer for PS5",
-      "last_update": "2026-12-26",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.2.0",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "a1e6ac21f708702dc2061aa9773c59d37b71c82047fc518530424763b3981855",
-      "author": "D3ATHLY",
-      "stars": 1187,
-      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
       "id": "prosperothemes",
@@ -1001,7 +1043,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 785,
+      "stars": 787,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1076,7 +1118,7 @@
       "group": "Emulators",
       "sha256": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "author": "darkxex",
-      "stars": 133,
+      "stars": 134,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1101,7 +1143,7 @@
       "sha256": "e32da4697b2565e6411afbd3f8f1df86aad09d16f516633408c55cbd3452cbc9",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 241,
+      "stars": 243,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -1555,7 +1597,7 @@
       "sha256": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
       "author": "mihawk-99",
       "port": 6767,
-      "stars": 441,
+      "stars": 440,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -1668,7 +1710,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 500,
+      "stars": 502,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -1792,7 +1834,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 493,
+      "stars": 494,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -2182,7 +2224,7 @@
       "group": "Emulators",
       "sha256": "c09d43d0c84d9fc1bc976a1691ef22f0ebdcda7539f45af34fe1abdcb4ff4fdb",
       "author": "bizkut",
-      "stars": 25,
+      "stars": 26,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2428,7 +2470,7 @@
       "group": "Recomp ports",
       "sha256": "5b23131fbafc97a5f279a88066f54784d143d8aa2064d6bffb2581b6da1102ff",
       "author": "mgoodings",
-      "stars": 2,
+      "stars": 3,
       "icon_key": "e839337a2504067fd3a45158b03a460b1bdc9a2150b2ec2288bc27f285a4420e"
     },
     {
@@ -2648,7 +2690,7 @@
       "group": "Emulators",
       "sha256": "a5cb5fadc05519083da66b66fab347d3c29e8c429a9d67b6d3d6bd9781b02da0",
       "author": "mucahidkambur",
-      "stars": 220,
+      "stars": 219,
       "icon_key": "14042c5164f284463ed5226dcfe40eddbcd32d3050dc6ef9b6711d7603885663"
     },
     {
@@ -2879,7 +2921,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 84,
+      "stars": 86,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -3035,7 +3077,7 @@
       "group": "Utilities",
       "sha256": "efab591241e986df3e7d0221cc8036c888b1fbfe8dbc9780bd60b9667d45aaa3",
       "author": "kauansilvalopes",
-      "stars": 17,
+      "stars": 18,
       "icon_key": "827c155c5a3c18e7fb9bbd8a2c6b5dc1232dc053f323be775dcb2360807d70d0"
     },
     {
@@ -3868,27 +3910,6 @@
       "icon_key": "ce7f9e8a2ca8769cefbde29ccb00b0a62005786fe0338cf05878ea735cf93404"
     },
     {
-      "id": "naruto-ps5",
-      "name": "naruto-ps5",
-      "kind": "app",
-      "title_id": "PPSA99680",
-      "filename": "PPSA99680.zip",
-      "url": "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/PPSA99680.zip",
-      "size": 8953619,
-      "installed_size": 34859408,
-      "source": "https://github.com/mshivam019/naruto-ps5/releases",
-      "description": "",
-      "last_update": "2026-10-15",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v0.1.0",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "e37e3c543d62efa6e2de5146244c6f63129efd5658974134fd0cfea1f04b3bff",
-      "author": "mshivam019",
-      "stars": 7,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
-    },
-    {
       "id": "ps5-audiobook-reader",
       "name": "PS5_Audiobook_Reader",
       "kind": "app",
@@ -4022,27 +4043,6 @@
       "author": "The7mirrors",
       "stars": 6,
       "icon_key": "3ba533ee68cd768b673bc626ead68a1ef719c9ec470f69345b44e4d38a3bc610"
-    },
-    {
-      "id": "ac-ps5",
-      "name": "ac-ps5",
-      "kind": "app",
-      "title_id": "PPSA99660",
-      "filename": "PPSA99660.zip",
-      "url": "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PPSA99660.zip",
-      "size": 11411532,
-      "installed_size": 56351060,
-      "source": "https://github.com/mshivam019/ac-ps5/releases",
-      "description": "",
-      "last_update": "2026-10-14",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.0.0",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "de3b3ef792973c89556a56f3cce19e5a24b098fb4c1e33e168a526453433b60d",
-      "author": "mshivam019",
-      "stars": 2,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
       "id": "exfat2ampr-ppsa99272-folder",

@@ -19,7 +19,7 @@
       "author": "OpenSourcereR-dev",
       "port": 744,
       "port_protocol": "tcp",
-      "stars": 378,
+      "stars": 380,
       "fw_min": 300,
       "fw_max": 1360,
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
@@ -440,7 +440,7 @@
       "group": "SDK & debugging",
       "checksum": "fb498d4112611619150281e0c44afbd09f144c09eaca3ab3f5b306b39450d13a",
       "author": "idlesauce",
-      "stars": 55,
+      "stars": 56,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -460,7 +460,7 @@
       "group": "SDK & debugging",
       "checksum": "73d94fea5de9086cac26385c117a0b3098890c447d67536877fb7b51c9145aac",
       "author": "idlesauce",
-      "stars": 55,
+      "stars": 56,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -480,7 +480,7 @@
       "group": "SDK & debugging",
       "checksum": "2b500bc356b5bcfca5c3e5187bcec0a37c80ed05e39348b8f06bd2e5a6f3342b",
       "author": "idlesauce",
-      "stars": 55,
+      "stars": 56,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
@@ -500,7 +500,7 @@
       "group": "SDK & debugging",
       "checksum": "a86c3e69ed38656310b41af4f9221bdb2264ff4daf93fb4c2515fd54a216b701",
       "author": "idlesauce",
-      "stars": 55,
+      "stars": 56,
       "fw_min": 100,
       "fw_max": 1340,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"

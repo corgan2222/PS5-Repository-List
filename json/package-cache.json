@@ -169,10 +169,10 @@
   "v": 2
  },
  "https://github.com/ChillQuant/direct-stream-ps5/releases/download/v2.9.1/DIRECT-STREAM-FOR-PLAYSTATION-5-macOS.zip": null,
- "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/PPSA11453.zip": {
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/PPSA11453.zip": {
   "kind": "app",
   "title_id": "PPSA11453",
-  "installed_size": 151492446,
+  "installed_size": 150643011,
   "elfs": [
    "PPSA11453/browser-capture.elf",
    "PPSA11453/lapy.elf",
@@ -183,7 +183,7 @@
    "PPSA11453/relauncher.elf"
   ]
  },
- "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/update.zip": null,
+ "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/update.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-Linux.zip": null,
  "https://github.com/DV-list/Folder-updater-for-itsplk-PS5-Payloads-Mirror/releases/download/v1.9.14/Folder.updater.for.itsplk.PS5.Payloads.Mirror.v1.9.14-macOS.zip": null,
  "https://github.com/Darkatek7/PS5SD/releases/download/v1.12.1/PPSA99576.zip": {
@@ -1105,16 +1105,16 @@
   "installed_size": 21243631,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018-update.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018-update.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 15447548,
+  "installed_size": 16386428,
   "elfs": []
  },
- "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip": {
+ "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018.zip": {
   "kind": "app",
   "title_id": "PPSA11018",
-  "installed_size": 924474117,
+  "installed_size": 924401029,
   "elfs": [
    "PPSA11018/lapy.elf",
    "PPSA11018/pc5child.elf"
@@ -1706,17 +1706,15 @@
    "PPSA99995/lapy.elf"
   ]
  },
- "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PPSA99660.zip": {
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/PPSA99660.zip": {
   "kind": "app",
   "title_id": "PPSA99660",
-  "installed_size": 56351060,
+  "installed_size": 56339720,
   "elfs": []
  },
- "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.0.0.zip": null,
- "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.1.0.zip": null,
- "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.2.0.zip": null,
- "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/animal-crossing-ps5-2160p60-v1.0.0-linux.zip": null,
- "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/animal-crossing-ps5-2160p60-v1.0.0-windows.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.2.0.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/animal-crossing-ps5-2160p60-v1.0.1-linux.zip": null,
+ "https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/animal-crossing-ps5-2160p60-v1.0.1-windows.zip": null,
  "https://github.com/mshivam019/dusklight-ps5/releases/download/ps5-v0.1.0/PPSA99640.zip": {
   "kind": "app",
   "title_id": "PPSA99640",
@@ -1752,13 +1750,11 @@
  "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/PS5-Install-Helper-v1.2.0.zip": null,
  "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/morrowind-ps5-1080p-v1.0.2-linux.zip": null,
  "https://github.com/mshivam019/morrowind-ps5/releases/download/v1.0.2/morrowind-ps5-1080p-v1.0.2-windows.zip": null,
- "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-linux.zip": null,
- "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-v1.2.0-linux.zip": null,
- "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/Naruto-PS5-v0.1.0-setup-v1.3.0.zip": null,
- "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.0/PPSA99680.zip": {
+ "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.1/Naruto-PS5-v0.1.1-setup.zip": null,
+ "https://github.com/mshivam019/naruto-ps5/releases/download/v0.1.1/PPSA99680.zip": {
   "kind": "app",
   "title_id": "PPSA99680",
-  "installed_size": 34859408,
+  "installed_size": 34869497,
   "elfs": []
  },
  "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.0/PPSA99620.zip": {
