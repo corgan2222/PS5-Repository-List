@@ -1,7 +1,7 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2026-12-31T18:28:49Z",
+  "updated": "2027-01-01T00:03:45Z",
   "packages": [
     {
       "id": "crux2",
@@ -177,7 +177,7 @@
       "sha256": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 252,
+      "stars": 259,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -225,26 +225,49 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
+      "id": "ps5droid",
+      "name": "PS5Droid",
+      "kind": "payloads",
+      "filename": "ps5droid-elf-payload.zip",
+      "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.10.0/ps5droid-elf-payload.zip",
+      "size": 871685,
+      "installed_size": 2544672,
+      "elfs": [
+        "ps5droid.elf"
+      ],
+      "source": "https://github.com/aarvsn/PS5Droid/releases",
+      "description": "Android games on your PS5",
+      "last_update": "2026-12-31",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v1.10.0",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "092a3469c68829a15b076be02becd706e916a6770209afa38fdc1ebfd2023d6d",
+      "author": "aarvsn",
+      "stars": 97,
+      "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.21.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/PS5Upload-Play-FAKE99261-14.0.21.zip",
-      "size": 19923356,
-      "installed_size": 52054843,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.22.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/PS5Upload-Play-FAKE99261-14.0.22.zip",
+      "size": 19923327,
+      "installed_size": 52054811,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2026-12-31",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.21",
+      "version": "v14.0.22",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "848d90bcfb32f860c5a23814c73ccf3a05d932a723acd7fe599fea6c83a29261",
+      "sha256": "14664c13f396ceea4d8df4b85885339693c3ff2bb41e024d056ce81e714c2243",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2275,
+      "stars": 2281,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -269,7 +292,7 @@
       "group": "Recomp ports",
       "sha256": "26a70cf9185c78a6be5a00362a1240ba051f4c59c8dde99a687c8cb29f344ecb",
       "author": "7tg",
-      "stars": 14,
+      "stars": 15,
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
@@ -362,7 +385,7 @@
       "group": "Free shops",
       "sha256": "d2867e67e4b771aa1beb45412848c28bdf1ddf6aca0e5a13a34d86d3d5583bbf",
       "author": "D3ATHLY",
-      "stars": 1211,
+      "stars": 1214,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -517,7 +540,7 @@
       "group": "Emulators",
       "sha256": "e7c487f3670353e59670c2bcf0f9a9812e570e25e76fc0d9ebc22f06a1faed55",
       "author": "bornaradusin",
-      "stars": 267,
+      "stars": 269,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -563,7 +586,7 @@
       "sha256": "2da2912b42c547d12b5f2ffb1489b0fd5aa6cb3ce661871b710d7f9e2e0f0c05",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 56,
+      "stars": 57,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -1019,7 +1042,7 @@
       "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 75,
+      "stars": 76,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1112,7 +1135,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 796,
+      "stars": 798,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1163,7 +1186,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 964,
+      "stars": 967,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -1327,7 +1350,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 78,
+      "stars": 79,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1350,29 +1373,6 @@
       "author": "griches",
       "stars": 9,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
-    },
-    {
-      "id": "ps5droid",
-      "name": "PS5Droid",
-      "kind": "payloads",
-      "filename": "ps5droid-elf-payload.zip",
-      "url": "https://github.com/aarvsn/PS5Droid/releases/download/v1.0.9/ps5droid-elf-payload.zip",
-      "size": 871698,
-      "installed_size": 2544672,
-      "elfs": [
-        "ps5droid.elf"
-      ],
-      "source": "https://github.com/aarvsn/PS5Droid/releases",
-      "description": "Android games on your PS5",
-      "last_update": "2026-12-18",
-      "added": "2026-12-13T12:03:24Z",
-      "version": "v1.0.9",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "a33837b4f1606eaab3ad8812401ca5b42140896c63b5c9e4a55bf26366063b72",
-      "author": "aarvsn",
-      "stars": 97,
-      "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
     },
     {
       "id": "parasite-eve-ps5",
@@ -1754,7 +1754,7 @@
       "group": "Emulators",
       "sha256": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
       "author": "heydemoura",
-      "stars": 502,
+      "stars": 507,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -2130,7 +2130,7 @@
       "group": "Recomp ports",
       "sha256": "edae7739aa3316f0c92a5bdae463eae9e2190ba3894bf885db8e6208c524ce14",
       "author": "ZiZc3",
-      "stars": 55,
+      "stars": 56,
       "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
     },
     {
@@ -2709,7 +2709,7 @@
       "group": "Recomp ports",
       "sha256": "9b7308cf93096d03b0192bce28791d790754886a29d962729a0cf5cb217f5f20",
       "author": "ChaosTheory1075",
-      "stars": 22,
+      "stars": 23,
       "icon_key": "6b03b395640550350646e090dc5ea03d2990350769aecc9f951062d9f2d9f65a"
     },
     {
@@ -3887,7 +3887,7 @@
       "sha256": "5f4b4aad87c3b9e4b29a9bafd056e510e7805cf87522af1a34a4d01be1b628d2",
       "author": "abhi245y",
       "port": 8081,
-      "stars": 539,
+      "stars": 540,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
