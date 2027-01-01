@@ -1,26 +1,26 @@
 {
   "name": "PS5 Payloads - Networking & Servers",
   "icons_url": "payload_icons.json",
-  "updated": "2027-01-01T00:03:45Z",
+  "updated": "2027-01-01T07:55:35Z",
   "payloads": [
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.22.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
+      "filename": "ps5upload-14.0.23.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-31",
+      "last_update": "2027-01-01",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.22",
+      "version": "v14.0.23",
       "category": "Networking & Servers",
       "group": "Servers",
-      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "checksum": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2281,
+      "stars": 2288,
       "fw_min": 100,
       "fw_max": 1410,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
@@ -49,7 +49,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -69,7 +69,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -89,7 +89,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -109,7 +109,7 @@
       "author": "seregonwar",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 177,
+      "stars": 178,
       "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
     },
     {
@@ -147,7 +147,7 @@
       "checksum": "1a37e8e80080f229e6ecc09223c694360a8e50e42466163a49452486105d3108",
       "author": "s0liton",
       "port": 8780,
-      "stars": 159,
+      "stars": 160,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -165,7 +165,7 @@
       "checksum": "8d5fe51fbe5b039ba6d34025af42ff875adcf74d09d397f813dbe003603c3996",
       "author": "s0liton",
       "port": 8780,
-      "stars": 159,
+      "stars": 160,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -225,7 +225,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 960,
+      "stars": 963,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -247,7 +247,7 @@
       "author": "drakmor",
       "port": 53,
       "port_protocol": "dns",
-      "stars": 960,
+      "stars": 963,
       "fw_min": 100,
       "fw_max": 1360,
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
@@ -269,7 +269,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 303,
+      "stars": 304,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -289,7 +289,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 303,
+      "stars": 304,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -309,7 +309,7 @@
       "author": "ps5-payload-dev",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 303,
+      "stars": 304,
       "icon_key": "4720d3f0f446dc4e8848351d922d3fa4c0ef2fe9267f6afd6f3865f9b14605e7"
     },
     {
@@ -402,7 +402,7 @@
       "group": "Remote control",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "author": "saawant12",
-      "stars": 86,
+      "stars": 88,
       "icon_key": "a034c5341fb8048dbf310ddf93e3bd0d43223c73594898807e30d44f043682f3"
     },
     {
@@ -479,7 +479,7 @@
       "author": "Marice",
       "port": 445,
       "port_protocol": "tcp",
-      "stars": 11,
+      "stars": 12,
       "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
@@ -576,7 +576,7 @@
       "checksum": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c",
       "author": "ps5-payload-dev",
       "port": 8080,
-      "stars": 240,
+      "stars": 241,
       "icon_key": "071962d27a706dfa602cd64c2f5cffa9aed238574f55d35be4989e8e65ab8618"
     },
     {
@@ -748,7 +748,7 @@
       "group": "Remote control",
       "checksum": "1d611c1856dd2f4b4b6cb42ead1128a7f08a26585788f92de79fa4f67d721472",
       "author": "idlesauce",
-      "stars": 59,
+      "stars": 60,
       "icon_key": "466070b865aa4b0b17d7707b8876d8d26190a37458b8a92c9a9963640e8dacc0"
     }
   ]

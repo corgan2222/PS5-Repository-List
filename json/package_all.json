@@ -1,8 +1,31 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2027-01-01T00:03:45Z",
+  "updated": "2027-01-01T07:55:35Z",
   "packages": [
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "kind": "app",
+      "title_id": "FAKE99261",
+      "filename": "PS5Upload-Play-FAKE99261-14.0.23.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-FAKE99261-14.0.23.zip",
+      "size": 19923335,
+      "installed_size": 52054811,
+      "source": "https://github.com/phantomptr/ps5upload/releases",
+      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v14.0.23",
+      "category": "Networking & Servers",
+      "group": "Servers",
+      "sha256": "d4763bbd1a861635d7b3da0da0938b53a6a8377f012683d011fa0acb7b79d37f",
+      "author": "phantomptr",
+      "port": 9120,
+      "port_protocol": "tcp",
+      "stars": 2288,
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
     {
       "id": "crux2",
       "name": "Crux2",
@@ -59,7 +82,7 @@
       "group": "Free shops",
       "sha256": "71e57ae419e65b9c4168412af937f0069f31f3ae9103e75248f72eb38abdfd8e",
       "author": "JVK3R",
-      "stars": 412,
+      "stars": 413,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -106,7 +129,7 @@
       "group": "Emulators",
       "sha256": "7f48130a8c8667b3f29ed4b1d5a53afdd76458603ab45188ad94d6a973007698",
       "author": "leolobato",
-      "stars": 1268,
+      "stars": 1269,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -177,7 +200,7 @@
       "sha256": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 259,
+      "stars": 263,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -246,29 +269,6 @@
       "author": "aarvsn",
       "stars": 97,
       "icon_key": "b3f4a55ea9aa6abd9110fe38fa4b218b4fe77f9250d1c8f2bf6e6fbd9842c00f"
-    },
-    {
-      "id": "ps5upload",
-      "name": "ps5upload",
-      "kind": "app",
-      "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.22.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/PS5Upload-Play-FAKE99261-14.0.22.zip",
-      "size": 19923327,
-      "installed_size": 52054811,
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "last_update": "2026-12-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.22",
-      "category": "Networking & Servers",
-      "group": "Servers",
-      "sha256": "14664c13f396ceea4d8df4b85885339693c3ff2bb41e024d056ce81e714c2243",
-      "author": "phantomptr",
-      "port": 9120,
-      "port_protocol": "tcp",
-      "stars": 2281,
-      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
       "id": "sahin",
@@ -385,7 +385,7 @@
       "group": "Free shops",
       "sha256": "d2867e67e4b771aa1beb45412848c28bdf1ddf6aca0e5a13a34d86d3d5583bbf",
       "author": "D3ATHLY",
-      "stars": 1214,
+      "stars": 1216,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -473,7 +473,7 @@
       "group": "Recomp ports",
       "sha256": "9a1700c750e40ca9e7f3ff87af42b5a2bcd38cef9c0add7bc064c7a6d9d6063b",
       "author": "saschb2b",
-      "stars": 71,
+      "stars": 72,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
@@ -540,7 +540,7 @@
       "group": "Emulators",
       "sha256": "e7c487f3670353e59670c2bcf0f9a9812e570e25e76fc0d9ebc22f06a1faed55",
       "author": "bornaradusin",
-      "stars": 269,
+      "stars": 270,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
     },
     {
@@ -969,7 +969,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 283,
+      "stars": 284,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -1109,7 +1109,7 @@
       "sha256": "85eb23d88873cddf241b3eda089b3bb92ccc0cb081ad7583a5c70fd1ea816251",
       "author": "s0liton",
       "port": 8780,
-      "stars": 159,
+      "stars": 160,
       "icon_key": "10c6dceadd87e54e480bd0b3b515f43e949d9e7d8310a5728f300a6a37be63c7"
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 798,
+      "stars": 802,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1186,7 +1186,7 @@
       "sha256": "5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
       "author": "cobanov",
       "port": 8081,
-      "stars": 967,
+      "stars": 968,
       "icon_key": "a23ebc9b628916af43dceb9090f97650443512a244600f11b709d7a35bac8b03"
     },
     {
@@ -1350,7 +1350,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 79,
+      "stars": 80,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1878,7 +1878,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 495,
+      "stars": 496,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -3031,7 +3031,7 @@
       "group": "Emulators",
       "sha256": "b17c5daf19e5053edfbc1ce2588db403ae553592cced39ca92a337bfe1f8eb41",
       "author": "mpereiraesaa",
-      "stars": 271,
+      "stars": 272,
       "icon_key": "65b8968c673d871e5f1b02871cf43c4f4269ab07fbbd797e439d39d503abe14c"
     },
     {
@@ -3862,7 +3862,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {

@@ -19,7 +19,7 @@
       "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 259,
+      "stars": 263,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -287,7 +287,7 @@
       "group": "Utilities",
       "checksum": "4ce822485989ae07220f62f16ce7419323780ab9e13d8061d9f2e665d192fd1d",
       "author": "c0w-ar",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -305,7 +305,7 @@
       "group": "Utilities",
       "checksum": "bbc3c6afaea54d2b896d54be407be23d2efcbd0a4819f3fcbb63ec445656af02",
       "author": "c0w-ar",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -323,7 +323,7 @@
       "group": "Utilities",
       "checksum": "7b89c47c596d7b1d9c85d827ab2840ac43e85165c4df748da1aa2a410cbd37f5",
       "author": "c0w-ar",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
@@ -341,7 +341,7 @@
       "group": "Utilities",
       "checksum": "c5523bc95be449ce7833906e64e18e009be59555cca3830b1b69454a1234b52c",
       "author": "c0w-ar",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "7bb3a04263a791ec919afc796b165f51593accba3ff5881888f39cd65531e2cb"
     },
     {
