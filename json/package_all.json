@@ -1,8 +1,59 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2027-01-01T16:26:43Z",
+  "updated": "2027-01-01T22:35:02Z",
   "packages": [
+    {
+      "id": "blackbox",
+      "name": "blackbox",
+      "kind": "app",
+      "title_id": "PPSA11453",
+      "filename": "PPSA11453.zip",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/PPSA11453.zip",
+      "size": 69471622,
+      "installed_size": 150672968,
+      "elfs": [
+        "PPSA11453/browser-capture.elf",
+        "PPSA11453/lapy.elf",
+        "PPSA11453/link-receiver.elf",
+        "PPSA11453/pkg-helper.elf",
+        "PPSA11453/pkg-installer.elf",
+        "PPSA11453/rar-extract.elf",
+        "PPSA11453/relauncher.elf"
+      ],
+      "source": "https://github.com/D3ATHLY/blackbox/releases",
+      "description": "BlackBox is homebrew game & app package installer for PS5",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "2.3.1",
+      "category": "Games",
+      "group": "Free shops",
+      "sha256": "2fe3769cf7b3dad74fb32d0f01dd89d8294266f30a9fd7c7f56fdea3a75a7579",
+      "author": "D3ATHLY",
+      "stars": 1229,
+      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
+    },
+    {
+      "id": "movian-ps5",
+      "name": "movian_ps5",
+      "kind": "app",
+      "title_id": "PPSA99456",
+      "filename": "Movian-PS5-v77-PPSA99456.zip",
+      "url": "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v77/Movian-PS5-v77-PPSA99456.zip",
+      "size": 7610023,
+      "installed_size": 14900088,
+      "source": "https://github.com/brinza666/movian_ps5/releases",
+      "description": "Independent native Movian media-center homebrew for PS5. Experimental v76 source preview, verified builds, evidence-driven playback and settings roadmap.",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "playback-test-v77",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "709c84afad8b99af7770583076b38744e4d7864360b3714098852a3902c3269c",
+      "author": "brinza666",
+      "stars": 3,
+      "icon_key": "c4ba6fefae566aa6f3edec06abb8b201fe79ea6d8abf2eb457f5ca4f842b6493"
+    },
     {
       "id": "oot64-ps5",
       "name": "oot64-ps5",
@@ -25,14 +76,44 @@
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
-      "id": "pc5-ppsa11018",
+      "id": "orion-media-center",
+      "name": "Orion-Media-Center",
+      "kind": "app",
+      "title_id": "PPSA99062",
+      "filename": "PPSA99062.zip",
+      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.402.000/PPSA99062.zip",
+      "size": 66922742,
+      "installed_size": 127425251,
+      "elfs": [
+        "PPSA99062/assets/payloads/orion-autostart.elf",
+        "PPSA99062/assets/payloads/orion-launcher.elf",
+        "PPSA99062/assets/payloads/orion-pkginstall.elf",
+        "PPSA99062/assets/payloads/orion-playtime.elf",
+        "PPSA99062/assets/payloads/orion-resume.elf",
+        "PPSA99062/assets/payloads/orion-smbshare.elf"
+      ],
+      "source": "https://github.com/XeN-Made/Orion-Media-Center/releases",
+      "description": "A launcher for jailbroken PS5 consoles: games, homebrew, media apps and emulated games in one library.",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.402.000",
+      "category": "Utilities & Tools",
+      "group": "Video players",
+      "sha256": "49b7bfad145debe855f4b2d3096b7c81a7800b9af64284cab3b9fddedab31dea",
+      "author": "XeN-Made",
+      "port": 9062,
+      "stars": 62,
+      "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
+    },
+    {
+      "id": "pc5-ppsa11018-test",
       "name": "PC5",
       "kind": "app",
       "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.6/PPSA11018.zip",
-      "size": 321539875,
-      "installed_size": 924401893,
+      "filename": "PPSA11018-test.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.7-test1/PPSA11018-test.zip",
+      "size": 321551597,
+      "installed_size": 924422665,
       "elfs": [
         "PPSA11018/lapy.elf",
         "PPSA11018/pc5child.elf"
@@ -40,11 +121,11 @@
       "source": "https://github.com/bornaradusin/PC5/releases",
       "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
       "last_update": "2027-01-01",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.6",
+      "added": "2026-12-13T12:03:24Z",
+      "version": "v2.7.7-test1",
       "category": "Games",
       "group": "Emulators",
-      "sha256": "f16de4d2d91d8af4467d1e38595211c64c1ef4066479c9bd7ca8f5778d97b78a",
+      "sha256": "1437924719e89ca8517eb27f4fcdd939ed0cbb7519acf90c0bcd9fae4207a08d",
       "author": "bornaradusin",
       "stars": 270,
       "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
@@ -54,22 +135,22 @@
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.25.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-FAKE99261-14.0.25.zip",
-      "size": 19923325,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.26.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/PS5Upload-Play-FAKE99261-14.0.26.zip",
+      "size": 19923322,
       "installed_size": 52054811,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2027-01-01",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.25",
+      "version": "v14.0.26",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "a2240cdcbfb634af94c382ee00439e121c06134638b1afdb1e0ec95ff4357499",
+      "sha256": "0e3b7c71ed7dac69dac9e363259f4cf12b5b5232d1cfd0cacd63f2780a44ec9d",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2297,
+      "stars": 2301,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -149,7 +230,7 @@
       "group": "Free shops",
       "sha256": "71e57ae419e65b9c4168412af937f0069f31f3ae9103e75248f72eb38abdfd8e",
       "author": "JVK3R",
-      "stars": 413,
+      "stars": 414,
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
@@ -175,7 +256,7 @@
       "group": "Emulators",
       "sha256": "7f48130a8c8667b3f29ed4b1d5a53afdd76458603ab45188ad94d6a973007698",
       "author": "leolobato",
-      "stars": 1274,
+      "stars": 1276,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -196,7 +277,7 @@
       "group": "Recomp ports",
       "sha256": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
       "author": "mateo-cogeanu",
-      "stars": 77,
+      "stars": 79,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -246,7 +327,7 @@
       "sha256": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 265,
+      "stars": 267,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -384,36 +465,6 @@
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
-      "id": "blackbox",
-      "name": "blackbox",
-      "kind": "app",
-      "title_id": "PPSA11453",
-      "filename": "PPSA11453.zip",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/PPSA11453.zip",
-      "size": 69462717,
-      "installed_size": 150643011,
-      "elfs": [
-        "PPSA11453/browser-capture.elf",
-        "PPSA11453/lapy.elf",
-        "PPSA11453/link-receiver.elf",
-        "PPSA11453/pkg-helper.elf",
-        "PPSA11453/pkg-installer.elf",
-        "PPSA11453/rar-extract.elf",
-        "PPSA11453/relauncher.elf"
-      ],
-      "source": "https://github.com/D3ATHLY/blackbox/releases",
-      "description": "BlackBox is homebrew game & app package installer for PS5",
-      "last_update": "2026-12-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "2.3.0",
-      "category": "Games",
-      "group": "Free shops",
-      "sha256": "d2867e67e4b771aa1beb45412848c28bdf1ddf6aca0e5a13a34d86d3d5583bbf",
-      "author": "D3ATHLY",
-      "stars": 1220,
-      "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
-    },
-    {
       "id": "fh-ps5",
       "name": "fh-ps5",
       "kind": "app",
@@ -431,7 +482,7 @@
       "group": "Recomp ports",
       "sha256": "5d0103c5b8b40930ed10b28dd219f637ae8739ab65354c392af3d31d3df1a25a",
       "author": "mshivam019",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
@@ -607,7 +658,7 @@
       "group": "Video players",
       "sha256": "72fbb0892d84a14cd3df193fd5a6761ea8f61fdc2276a1cc10c2063fcbfc8f6e",
       "author": "Sp9nky",
-      "stars": 114,
+      "stars": 113,
       "icon_key": "64ac6e348d19b098b2a300aa1b09867ad80558bcdce62ba15b083604463518ac"
     },
     {
@@ -654,36 +705,6 @@
       "author": "Portablelle",
       "stars": 10,
       "icon_key": "94cce40324ab910d2cb64601c8710d3d6319639dc2857b1e7851c07c79516afb"
-    },
-    {
-      "id": "orion-media-center",
-      "name": "Orion-Media-Center",
-      "kind": "app",
-      "title_id": "PPSA99062",
-      "filename": "PPSA99062.zip",
-      "url": "https://github.com/XeN-Made/Orion-Media-Center/releases/download/01.401.000/PPSA99062.zip",
-      "size": 66912736,
-      "installed_size": 127398344,
-      "elfs": [
-        "PPSA99062/assets/payloads/orion-autostart.elf",
-        "PPSA99062/assets/payloads/orion-launcher.elf",
-        "PPSA99062/assets/payloads/orion-pkginstall.elf",
-        "PPSA99062/assets/payloads/orion-playtime.elf",
-        "PPSA99062/assets/payloads/orion-resume.elf",
-        "PPSA99062/assets/payloads/orion-smbshare.elf"
-      ],
-      "source": "https://github.com/XeN-Made/Orion-Media-Center/releases",
-      "description": "A launcher for jailbroken PS5 consoles: games, homebrew, media apps and emulated games in one library.",
-      "last_update": "2026-12-29",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.401.000",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "2b1f66eb7799a2b3dad3ab6f373d3c9213f570a8eb52cc25e9358fa5e90e9590",
-      "author": "XeN-Made",
-      "port": 9062,
-      "stars": 62,
-      "icon_key": "d1aec1e5b340cbf54dc69f4b2bccfcd428573e50b17335ac56e408fb6adf0add"
     },
     {
       "id": "psflycast",
@@ -874,7 +895,7 @@
       "group": "Emulators",
       "sha256": "9152a157dc78a9390bd5463b8d19667a4fd2977e7d5d85d0a102a5b79aa98687",
       "author": "Press5elect",
-      "stars": 49,
+      "stars": 50,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -899,7 +920,7 @@
       "group": "Audio",
       "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
       "author": "abhi245y",
-      "stars": 35,
+      "stars": 36,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -924,7 +945,7 @@
       "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 110,
+      "stars": 111,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -1042,7 +1063,7 @@
       "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 77,
+      "stars": 78,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1135,7 +1156,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 806,
+      "stars": 810,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1350,7 +1371,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 81,
+      "stars": 82,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1683,7 +1704,7 @@
       "group": "Recomp ports",
       "sha256": "67e92dde0b201698cef7028ce499ecc77b2c5ef46c01aa13c9fc50b4fea1d4dc",
       "author": "bystritskiy",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
@@ -1756,30 +1777,6 @@
       "author": "heydemoura",
       "stars": 507,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
-    },
-    {
-      "id": "movian-ps5",
-      "name": "movian_ps5",
-      "kind": "app",
-      "title_id": "PPSA99456",
-      "filename": "PPSA99456-v64.zip",
-      "url": "https://github.com/brinza666/movian_ps5/releases/download/playback-test-v64/PPSA99456-v64.zip",
-      "size": 7713845,
-      "installed_size": 15248381,
-      "elfs": [
-        "PPSA99456/lapy.elf"
-      ],
-      "source": "https://github.com/brinza666/movian_ps5/releases",
-      "description": "Independent native Movian media-center homebrew for PS5. Experimental v76 source preview, verified builds, evidence-driven playback and settings roadmap.",
-      "last_update": "2026-11-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "playback-test-v64",
-      "category": "Utilities & Tools",
-      "group": "Video players",
-      "sha256": "422c96f03f906c9686f7e475770fc5c169848dd7cfd04887948c9ab3d82f6bae",
-      "author": "brinza666",
-      "stars": 3,
-      "icon_key": "c4ba6fefae566aa6f3edec06abb8b201fe79ea6d8abf2eb457f5ca4f842b6493"
     },
     {
       "id": "prosperoweb-prwb00001",
@@ -1878,7 +1875,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 498,
+      "stars": 499,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -2293,7 +2290,7 @@
       "group": "Recomp ports",
       "sha256": "81b10bef7062b85194ceed1556c1dd7a01e84f7c4fca568c9237ab6d2da17f00",
       "author": "bizkut",
-      "stars": 26,
+      "stars": 27,
       "icon_key": "9cddded3c65e72d54a6413cbc2add1afa01bfee93a1e9ae974eb833bc1900819"
     },
     {
@@ -2384,7 +2381,7 @@
       "group": "Recomp ports",
       "sha256": "d2e9b34eb8f292ae77f62562fbaec10fe9d36bd43d8028aa88fb12cdb1011db2",
       "author": "bystritskiy",
-      "stars": 7,
+      "stars": 6,
       "icon_key": "70ffc491d4e96af50339cfccc5711f9060812201f7edd9f805360c9392b6054a"
     },
     {
@@ -2965,7 +2962,7 @@
       "group": "Emulators",
       "sha256": "5177d7cfa47be6b207e28b1b68c94c7ef6b475168ebc8d23942da135eda8ebf2",
       "author": "heydemoura",
-      "stars": 86,
+      "stars": 87,
       "icon_key": "95409f8e6a3e46fb71bdd04f3ba7b2d0485e9adb774873e9e7b79aa44a22fa46"
     },
     {
@@ -3442,7 +3439,7 @@
       "group": "Recomp ports",
       "sha256": "6fbd56d5e67534cfc6679d2072dc3a753a8f976f37627f5670358b5d8f730053",
       "author": "griches",
-      "stars": 13,
+      "stars": 14,
       "icon_key": "3f109d44710c204dcdb18cb99b6a77e5fbe27966b9e10ab5c4504c84e11c96f1"
     },
     {
@@ -3625,7 +3622,7 @@
       "group": "Emulators",
       "sha256": "e18ce297a1834f98e4faad58f83f03b064b797d956ccc46138b5a8ad257399a3",
       "author": "KernelForgeLabs",
-      "stars": 13,
+      "stars": 12,
       "icon_key": "ff1ff9693f8c29f326b40d6917d56e572f5487e356b4969d51fb1b6d7c5648ea"
     },
     {
@@ -3862,7 +3859,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 10,
+      "stars": 11,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -4614,7 +4611,7 @@
       "group": "Emulators",
       "sha256": "f83275f924c42a1fd0f18c3aa09dc3af04e6c703916fcd1fe9321e8e9d88d705",
       "author": "dmzebro",
-      "stars": 93,
+      "stars": 92,
       "icon_key": "eaaf13d7d15f79f7c580cd8e1e544e8de2f0538bd73b20ed9bb1a7ae053846c2"
     },
     {
@@ -4926,7 +4923,7 @@
       "group": "Game dumps",
       "sha256": "0ffc4af70b23f7a3c6e943732fab76a7b353f03048958df7699b40e2ec539b1d",
       "author": "EchoStretch",
-      "stars": 120,
+      "stars": 121,
       "icon_key": "539167dd7bb5accaeb42274e39036f0bc30c6e32b89215c329b823d0ed9c5678"
     }
   ]
