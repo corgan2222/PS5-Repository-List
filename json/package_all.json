@@ -1,30 +1,97 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2027-01-01T07:55:35Z",
+  "updated": "2027-01-01T16:26:43Z",
   "packages": [
+    {
+      "id": "oot64-ps5",
+      "name": "oot64-ps5",
+      "kind": "app",
+      "title_id": "PPSA99620",
+      "filename": "PPSA99620.zip",
+      "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.3.0/PPSA99620.zip",
+      "size": 30817338,
+      "installed_size": 88607852,
+      "source": "https://github.com/mshivam019/oot64-ps5/releases",
+      "description": "Native PS5 port of Ship of Harkinian (Ocarina of Time): 4K, ~60 FPS, HD textures. Bring your own ROM.",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.3.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "23f0fe181de870113dd4254d8fcd67859ad48fc2ee1fa5464e8992c403be580b",
+      "author": "mshivam019",
+      "stars": 40,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
+    },
+    {
+      "id": "pc5-ppsa11018",
+      "name": "PC5",
+      "kind": "app",
+      "title_id": "PPSA11018",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.6/PPSA11018.zip",
+      "size": 321539875,
+      "installed_size": 924401893,
+      "elfs": [
+        "PPSA11018/lapy.elf",
+        "PPSA11018/pc5child.elf"
+      ],
+      "source": "https://github.com/bornaradusin/PC5/releases",
+      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.7.6",
+      "category": "Games",
+      "group": "Emulators",
+      "sha256": "f16de4d2d91d8af4467d1e38595211c64c1ef4066479c9bd7ca8f5778d97b78a",
+      "author": "bornaradusin",
+      "stars": 270,
+      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
+    },
     {
       "id": "ps5upload",
       "name": "ps5upload",
       "kind": "app",
       "title_id": "FAKE99261",
-      "filename": "PS5Upload-Play-FAKE99261-14.0.23.zip",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/PS5Upload-Play-FAKE99261-14.0.23.zip",
-      "size": 19923335,
+      "filename": "PS5Upload-Play-FAKE99261-14.0.25.zip",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/PS5Upload-Play-FAKE99261-14.0.25.zip",
+      "size": 19923325,
       "installed_size": 52054811,
       "source": "https://github.com/phantomptr/ps5upload/releases",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "last_update": "2027-01-01",
       "added": "2026-12-01T00:00:00Z",
-      "version": "v14.0.23",
+      "version": "v14.0.25",
       "category": "Networking & Servers",
       "group": "Servers",
-      "sha256": "d4763bbd1a861635d7b3da0da0938b53a6a8377f012683d011fa0acb7b79d37f",
+      "sha256": "a2240cdcbfb634af94c382ee00439e121c06134638b1afdb1e0ec95ff4357499",
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2288,
+      "stars": 2297,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "id": "tmm64-ps5",
+      "name": "tmm64-ps5",
+      "kind": "app",
+      "title_id": "PPSA99621",
+      "filename": "PPSA99621.zip",
+      "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.2.0/PPSA99621.zip",
+      "size": 21193654,
+      "installed_size": 73830207,
+      "source": "https://github.com/mshivam019/tmm64-ps5/releases",
+      "description": "Native PS5 port of 2 Ship 2 Harkinian (Majora’s Mask): 4K output, HD texture support. Bring your own ROM.",
+      "last_update": "2027-01-01",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.2.0",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "36d287e2ed1086586a9c8f8023fc33b260796a54ee3d52192f24e3bbae0790d2",
+      "author": "mshivam019",
+      "stars": 21,
+      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
       "id": "crux2",
@@ -86,27 +153,6 @@
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
-      "id": "oot64-ps5",
-      "name": "oot64-ps5",
-      "kind": "app",
-      "title_id": "PPSA99620",
-      "filename": "PPSA99620.zip",
-      "url": "https://github.com/mshivam019/oot64-ps5/releases/download/v1.2.2/PPSA99620.zip",
-      "size": 25542410,
-      "installed_size": 81429616,
-      "source": "https://github.com/mshivam019/oot64-ps5/releases",
-      "description": "Native PS5 port of Ship of Harkinian (Ocarina of Time): 4K, ~60 FPS, HD textures. Bring your own ROM.",
-      "last_update": "2026-12-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2.2",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "b257ee96b993afd6b9e536468489675e231d8c29999490f494153d00d2ca7817",
-      "author": "mshivam019",
-      "stars": 40,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
-    },
-    {
       "id": "playden-ps5",
       "name": "playden-ps5",
       "kind": "app",
@@ -129,7 +175,7 @@
       "group": "Emulators",
       "sha256": "7f48130a8c8667b3f29ed4b1d5a53afdd76458603ab45188ad94d6a973007698",
       "author": "leolobato",
-      "stars": 1269,
+      "stars": 1274,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -150,7 +196,7 @@
       "group": "Recomp ports",
       "sha256": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
       "author": "mateo-cogeanu",
-      "stars": 76,
+      "stars": 77,
       "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
     },
     {
@@ -200,7 +246,7 @@
       "sha256": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 263,
+      "stars": 265,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
     },
     {
@@ -296,27 +342,6 @@
       "icon_key": "c4a001cfffd775c559f4afc1b035ed39f1aa4ef3d471b3f8813dc500f9abda63"
     },
     {
-      "id": "tmm64-ps5",
-      "name": "tmm64-ps5",
-      "kind": "app",
-      "title_id": "PPSA99621",
-      "filename": "PPSA99621.zip",
-      "url": "https://github.com/mshivam019/tmm64-ps5/releases/download/v1.1.2/PPSA99621.zip",
-      "size": 19844694,
-      "installed_size": 71707669,
-      "source": "https://github.com/mshivam019/tmm64-ps5/releases",
-      "description": "Native PS5 port of 2 Ship 2 Harkinian (Majora’s Mask): 4K output, HD texture support. Bring your own ROM.",
-      "last_update": "2026-12-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.1.2",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "d53450f35c79b72d5605e045db9813d4a006f5f274492b5739544d98a78bbe1f",
-      "author": "mshivam019",
-      "stars": 21,
-      "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
-    },
-    {
       "id": "ww-ps5",
       "name": "ww-ps5",
       "kind": "app",
@@ -385,7 +410,7 @@
       "group": "Free shops",
       "sha256": "d2867e67e4b771aa1beb45412848c28bdf1ddf6aca0e5a13a34d86d3d5583bbf",
       "author": "D3ATHLY",
-      "stars": 1216,
+      "stars": 1220,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -473,7 +498,7 @@
       "group": "Recomp ports",
       "sha256": "9a1700c750e40ca9e7f3ff87af42b5a2bcd38cef9c0add7bc064c7a6d9d6063b",
       "author": "saschb2b",
-      "stars": 72,
+      "stars": 73,
       "icon_key": "cb4ca5dfb4bad76ae244ab8572a745305ec01da6da86a03b80d9859e375842d2"
     },
     {
@@ -519,31 +544,6 @@
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
-      "id": "pc5-ppsa11018",
-      "name": "PC5",
-      "kind": "app",
-      "title_id": "PPSA11018",
-      "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018.zip",
-      "size": 321539650,
-      "installed_size": 924401029,
-      "elfs": [
-        "PPSA11018/lapy.elf",
-        "PPSA11018/pc5child.elf"
-      ],
-      "source": "https://github.com/bornaradusin/PC5/releases",
-      "description": "A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration, light bar, adaptive triggers. FPS counter and update check. Games that need a launcher to start are not supported.",
-      "last_update": "2026-12-30",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.7.5",
-      "category": "Games",
-      "group": "Emulators",
-      "sha256": "e7c487f3670353e59670c2bcf0f9a9812e570e25e76fc0d9ebc22f06a1faed55",
-      "author": "bornaradusin",
-      "stars": 270,
-      "icon_key": "08cc4404752718ce73215406cb0388a52af8b502b900e567c2d02600733e10e4"
-    },
-    {
       "id": "ps5-playkaraoke-player",
       "name": "PS5-PlayKaraoke-Player",
       "kind": "app",
@@ -586,7 +586,7 @@
       "sha256": "2da2912b42c547d12b5f2ffb1489b0fd5aa6cb3ce661871b710d7f9e2e0f0c05",
       "author": "Blaze414",
       "port": 8095,
-      "stars": 57,
+      "stars": 58,
       "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
     },
     {
@@ -707,7 +707,7 @@
       "group": "Emulators",
       "sha256": "14ac692dc124ef466acbba31414e9746e3c542866fbd2c33b563d54ce4ceb276",
       "author": "Press5elect",
-      "stars": 46,
+      "stars": 47,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -757,7 +757,7 @@
       "category": "Utilities & Tools",
       "sha256": "0de025359e1cc0598179a78afbed2f452b63219a4c69a98e4d2334d190763d27",
       "author": "abhi245y",
-      "stars": 65,
+      "stars": 66,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -874,7 +874,7 @@
       "group": "Emulators",
       "sha256": "9152a157dc78a9390bd5463b8d19667a4fd2977e7d5d85d0a102a5b79aa98687",
       "author": "Press5elect",
-      "stars": 48,
+      "stars": 49,
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
@@ -899,7 +899,7 @@
       "group": "Audio",
       "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
       "author": "abhi245y",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
     },
     {
@@ -1042,7 +1042,7 @@
       "sha256": "2826b4a846609f8dcb5f2589f8a7a4a7de7d99a23e971ddedfe8b27274a8b634",
       "author": "MiladRTX",
       "port": 2878,
-      "stars": 76,
+      "stars": 77,
       "icon_key": "d87912f628b5125edbd2a86565c56e62a9e111bd517f225e51561e0b5e7bd6f1"
     },
     {
@@ -1135,7 +1135,7 @@
       "group": "Free shops",
       "sha256": "d09651af5acd53fd8fb903740112f762fa61be324f62b2d9e7ba067f6d443250",
       "author": "darkxex",
-      "stars": 802,
+      "stars": 806,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
     },
     {
@@ -1350,7 +1350,7 @@
       "sha256": "581ba3aab68582160b929f40ef8f1259d0893c0793bb98dc8fa8e5fb1a3aae80",
       "author": "sainsaji",
       "port": 9780,
-      "stars": 80,
+      "stars": 81,
       "icon_key": "f4dd6b45b45e6f7e8e8d801bbfb09a817b2d85d55562717e3b4a7fab09c48016"
     },
     {
@@ -1569,7 +1569,7 @@
       "group": "Emulators",
       "sha256": "89543a6967de6d66c4659eb4ad1cb6cee1d632cb048d0bbe68d484d541f18fa1",
       "author": "niakw",
-      "stars": 186,
+      "stars": 187,
       "icon_key": "e96e2459a6b8c92a3a9937547164ad793ecdf714c306289d4f12674079053522"
     },
     {
@@ -1770,7 +1770,7 @@
         "PPSA99456/lapy.elf"
       ],
       "source": "https://github.com/brinza666/movian_ps5/releases",
-      "description": "Native Movian for PS5: v64 experimental preview with SMB2/FTP playback, STPP control and plugin management. Host/WSL tested; current PS5 remote-control verification pending.",
+      "description": "Independent native Movian media-center homebrew for PS5. Experimental v76 source preview, verified builds, evidence-driven playback and settings roadmap.",
       "last_update": "2026-11-24",
       "added": "2026-12-01T00:00:00Z",
       "version": "playback-test-v64",
@@ -1803,7 +1803,7 @@
       "group": "Utilities",
       "sha256": "3d5a85f2cc86a891de46d1b6e9a70a8b8b3806ee3b176fe46791d791c038c2f9",
       "author": "kvaps",
-      "stars": 61,
+      "stars": 60,
       "icon_key": "384df0247d248379fd72e7bf085abcd1f528abe33935787e03ab05299dbb78d6"
     },
     {
@@ -1878,7 +1878,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 496,
+      "stars": 498,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -3512,7 +3512,7 @@
       "group": "Emulators",
       "sha256": "230359c2638f99add3972147e1690e62d8984a37c00181501680bdda7c1096c8",
       "author": "BrinooTk",
-      "stars": 444,
+      "stars": 443,
       "icon_key": "9be67e80b5ac25c643256ae4d7513b5c832c60bc64b7617c861010b6e82856bb"
     },
     {
@@ -3862,7 +3862,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 9,
+      "stars": 10,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -4201,7 +4201,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 849,
+      "stars": 848,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
