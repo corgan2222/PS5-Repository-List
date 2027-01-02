@@ -1,8 +1,123 @@
 {
   "name": "PS5 Packages",
   "icons_url": "package_icons.json",
-  "updated": "2027-01-02T03:08:37Z",
+  "updated": "2027-01-02T11:09:35Z",
   "packages": [
+    {
+      "id": "prosperocraft",
+      "name": "ProsperoCraft",
+      "kind": "app",
+      "title_id": "PPSA99874",
+      "filename": "PPSA99874.zip",
+      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.352/PPSA99874.zip",
+      "size": 197308454,
+      "installed_size": 419759785,
+      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
+      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
+      "last_update": "2027-01-02",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "01.000.352",
+      "category": "Games",
+      "group": "Recomp ports",
+      "sha256": "673187e2bb5642ee7246db5c37b6c2ff2c7cc09bf2d4f5327c028d2864c80564",
+      "author": "mateo-cogeanu",
+      "stars": 79,
+      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86921",
+      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
+      "kind": "app",
+      "title_id": "FAKE86921",
+      "filename": "FAKE86921.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/FAKE86921.zip",
+      "size": 88209531,
+      "installed_size": 88193229,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2027-01-02",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.9",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "980e79c7f7f69c23f37919c7fd3ae6350fb0ca64e2c0e2b2f9f239e7f919515e",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 31,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5-cooling-system-center-pro-fake86922",
+      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
+      "kind": "app",
+      "title_id": "FAKE86922",
+      "filename": "FAKE86922.zip",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/FAKE86922.zip",
+      "size": 48634399,
+      "installed_size": 48633355,
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
+      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+      "last_update": "2027-01-02",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.17.9",
+      "category": "System & Jailbreak",
+      "group": "Fan & cooling",
+      "sha256": "26cc62308fa622661a85ea4eb94edebd882869508d651e5068629033156c4798",
+      "author": "strongt1me",
+      "port": 8086,
+      "stars": 31,
+      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+    },
+    {
+      "id": "ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "kind": "app",
+      "title_id": "PPSA97979",
+      "filename": "PPSA97979.zip",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/PPSA97979.zip",
+      "size": 1900482,
+      "installed_size": 5687107,
+      "elfs": [
+        "PPSA97979/assets/HomeScreenManager.elf"
+      ],
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "last_update": "2027-01-02",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "sha256": "861454b5bb78a83b48d3a9bfcae66f2deaa2a708f0e4c2501db0cf94e2025240",
+      "author": "lazyboy6791",
+      "port": 9797,
+      "stars": 33,
+      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
+    },
+    {
+      "id": "spot5",
+      "name": "spot5",
+      "kind": "app",
+      "title_id": "PPSA99061",
+      "filename": "PPSA99061.zip",
+      "url": "https://github.com/abhi245y/spot5/releases/download/v1.3.0/PPSA99061.zip",
+      "size": 21762783,
+      "installed_size": 93366436,
+      "elfs": [
+        "PPSA99061/assets/mdns-helper.elf",
+        "PPSA99061/assets/spot5-core.elf"
+      ],
+      "source": "https://github.com/abhi245y/spot5/releases",
+      "description": "Unofficial Spotify app for jailbroken PS5 consoles, with background play in games",
+      "last_update": "2027-01-02",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v1.3.0",
+      "category": "Utilities & Tools",
+      "group": "Audio",
+      "sha256": "7f53dcaacda9c6c06ddab895271bb41a50c472592340bf538fcc6ead431a6ca4",
+      "author": "abhi245y",
+      "stars": 41,
+      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
+    },
     {
       "id": "blackbox",
       "name": "blackbox",
@@ -30,7 +145,7 @@
       "group": "Free shops",
       "sha256": "2fe3769cf7b3dad74fb32d0f01dd89d8294266f30a9fd7c7f56fdea3a75a7579",
       "author": "D3ATHLY",
-      "stars": 1230,
+      "stars": 1234,
       "icon_key": "7f6adfe19df1a6641e7ab85f9f0e5191efb0a930f44b37daf6f9a1262a64b154"
     },
     {
@@ -153,7 +268,7 @@
       "group": "Emulators",
       "sha256": "d3422af59afea1c70b76d3646b6c5963ac4d9a04a09e963fa4060e093d74e4fe",
       "author": "leolobato",
-      "stars": 1278,
+      "stars": 1280,
       "icon_key": "f2673fb5d23560d9032b8f9b4845cbff285d036b3a31568c8c1629c906d1d09f"
     },
     {
@@ -176,7 +291,7 @@
       "author": "phantomptr",
       "port": 9120,
       "port_protocol": "tcp",
-      "stars": 2306,
+      "stars": 2311,
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -260,27 +375,6 @@
       "icon_key": "3c00eca6fee17124cc4f2aee9f82c639dde91608bd32d09b12de2ae38f6be704"
     },
     {
-      "id": "prosperocraft",
-      "name": "ProsperoCraft",
-      "kind": "app",
-      "title_id": "PPSA99874",
-      "filename": "PPSA99874.zip",
-      "url": "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip",
-      "size": 197287187,
-      "installed_size": 419721566,
-      "source": "https://github.com/mateo-cogeanu/ProsperoCraft/releases",
-      "description": "Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
-      "last_update": "2026-12-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "01.000.348",
-      "category": "Games",
-      "group": "Recomp ports",
-      "sha256": "05683caef696ddbeb98ac6cac57bec262a9a78113a6bfd552077c787b0cc2cef",
-      "author": "mateo-cogeanu",
-      "stars": 79,
-      "icon_key": "7462e0fbe6ba83fa3c49a36b7d9d7c1d78af19e66fbb8b7c3db03bdcb8d76d77"
-    },
-    {
       "id": "prosperolight",
       "name": "ProsperoLight",
       "kind": "app",
@@ -327,52 +421,8 @@
       "sha256": "f7a3c9a2231336560e0db92f677b8f1609314e59f160fce793fa214b815d558d",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 270,
+      "stars": 274,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86921",
-      "name": "ps5-cooling-system-center-pro (FAKE86921.zip)",
-      "kind": "app",
-      "title_id": "FAKE86921",
-      "filename": "FAKE86921.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86921.zip",
-      "size": 88160283,
-      "installed_size": 88143981,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.8",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "069c23535b808873917c103df1eb5566985d395a1e0412d47f71bb6cad263912",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 31,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
-    },
-    {
-      "id": "ps5-cooling-system-center-pro-fake86922",
-      "name": "ps5-cooling-system-center-pro (FAKE86922.zip)",
-      "kind": "app",
-      "title_id": "FAKE86922",
-      "filename": "FAKE86922.zip",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86922.zip",
-      "size": 48585151,
-      "installed_size": 48584107,
-      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
-      "description": "Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
-      "last_update": "2026-12-31",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.17.8",
-      "category": "System & Jailbreak",
-      "group": "Fan & cooling",
-      "sha256": "7989931bcdefa482af12c13320926c00e4fd07f9596a02fd457ed863bfd92830",
-      "author": "strongt1me",
-      "port": 8086,
-      "stars": 31,
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
       "id": "ps5droid",
@@ -461,7 +511,7 @@
       "group": "Recomp ports",
       "sha256": "3259c0f095be5cbd58efff087c893d96ef2622e33df462366d88a8e3ed155974",
       "author": "mshivam019",
-      "stars": 2,
+      "stars": 3,
       "icon_key": "229ee34705a2944c4fa5f3d917b1b792d6478a9fa43b25c642735f958acc87ab"
     },
     {
@@ -899,31 +949,6 @@
       "icon_key": "86a49c7cb7dd4a8ba5b410476f54e0c6403a13a11b5dd90406fab3d24fbe8429"
     },
     {
-      "id": "spot5",
-      "name": "spot5",
-      "kind": "app",
-      "title_id": "PPSA99061",
-      "filename": "PPSA99061.zip",
-      "url": "https://github.com/abhi245y/spot5/releases/download/v1.2.0/PPSA99061.zip",
-      "size": 12327285,
-      "installed_size": 41046038,
-      "elfs": [
-        "PPSA99061/assets/mdns-helper.elf",
-        "PPSA99061/assets/spot5-core.elf"
-      ],
-      "source": "https://github.com/abhi245y/spot5/releases",
-      "description": "Unofficial Spotify app for jailbroken PS5 consoles, with background play in games",
-      "last_update": "2026-12-28",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v1.2.0",
-      "category": "Utilities & Tools",
-      "group": "Audio",
-      "sha256": "2dac3c4f9a3510166afd2d3a2dda1595bb60bb2c827ae2969980ff4cbe383528",
-      "author": "abhi245y",
-      "stars": 36,
-      "icon_key": "f7bc1b48ae5a57386336c7c1bc1d3d17357adda7be096c1dd4218d2dfe65f230"
-    },
-    {
       "id": "alembic",
       "name": "Alembic",
       "kind": "app",
@@ -945,7 +970,7 @@
       "sha256": "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
       "author": "fthdgn-gh",
       "port": 5940,
-      "stars": 112,
+      "stars": 113,
       "icon_key": "18467a8c58556d0bfe5301b86a688916e34f0ece3503500c2e89acd0cf789cf1"
     },
     {
@@ -990,7 +1015,7 @@
       "category": "Games",
       "sha256": "ba99c6efeb410862c98984754df67a21326637354476d418dff96a72d5cf9a0b",
       "author": "elripalda",
-      "stars": 285,
+      "stars": 286,
       "icon_key": "4b072d2336df85d0a57ebf7d70fa065305f15650fbf6a1cb428ffc6e06e13cf6"
     },
     {
@@ -1014,7 +1039,7 @@
       "group": "Recomp ports",
       "sha256": "69ce583bfdff7bb087beb712e9ffbddb81c1cb46f056814f509c35e6dba9034b",
       "author": "SecondCoat",
-      "stars": 61,
+      "stars": 62,
       "icon_key": "30e25bf8c3b3d417c41580817010de3461da6a7f10d941d943d4b656623fa3f2"
     },
     {
@@ -1158,31 +1183,6 @@
       "author": "darkxex",
       "stars": 812,
       "icon_key": "835d86a0424fb820fff43869bcaf735acab2751d23e5d37dfe6a893d7ca54cca"
-    },
-    {
-      "id": "ps5homescreenmanager",
-      "name": "PS5HomeScreenManager",
-      "kind": "app",
-      "title_id": "PPSA97979",
-      "filename": "PPSA97979.zip",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/PPSA97979.zip",
-      "size": 1380937,
-      "installed_size": 4310787,
-      "elfs": [
-        "PPSA97979/assets/HomeScreenManager.elf"
-      ],
-      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
-      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.5",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "sha256": "cb333f3cc752b7de8f8d4d24285bba70cd8f53374ac9fd6ac22986c9d6410d51",
-      "author": "lazyboy6791",
-      "port": 9797,
-      "stars": 31,
-      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
     },
     {
       "id": "ps5lm",
@@ -1461,7 +1461,7 @@
       "author": "Herbrax",
       "port": 2121,
       "port_protocol": "ftp",
-      "stars": 24,
+      "stars": 25,
       "icon_key": "a9410382e25577673d168480f82e4586f8c0cc72f2bb84e14290694ee255e663"
     },
     {
@@ -1848,7 +1848,7 @@
       "author": "saawant12",
       "port": 34177,
       "port_protocol": "tcp",
-      "stars": 1539,
+      "stars": 1540,
       "icon_key": "2e1c8301021c02e3ace57b98a1a1d852ddcd258436f2328915b8f3aed1d58d71"
     },
     {
@@ -1875,7 +1875,7 @@
       "sha256": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
       "author": "mihawk-99",
       "port": 6769,
-      "stars": 500,
+      "stars": 499,
       "icon_key": "37fb5f9b840aeda0707bb063ec6ae1883a754481f9fad0c310f8bc95d2fddbaa"
     },
     {
@@ -3696,7 +3696,7 @@
       "group": "Emulators",
       "sha256": "4d908862fcb4d4dbb5c9d6d950beeef46fe2755a01c30291cfea9a99ec462fb2",
       "author": "SkaRift",
-      "stars": 13,
+      "stars": 14,
       "icon_key": "d543d8765ee0b970f68720ba657535c71549026472d34977d79303ff8cc05f3d"
     },
     {
@@ -3859,7 +3859,7 @@
       "group": "Emulators",
       "sha256": "9a726c3a4238bfc9651a8c2bd3952cf07972495a3f930cc6d0a5b487140a5991",
       "author": "Swordpdf",
-      "stars": 12,
+      "stars": 13,
       "icon_key": "071809f99beef35ff7c185922ea64159e5fc14a10cfbd4011c382f766dde5ab1"
     },
     {
@@ -4198,7 +4198,7 @@
       "group": "Free shops",
       "sha256": "665d1159e0058e14289c98074b41e62215f0b41a1aed35fd6707fdcbb4cad5dd",
       "author": "overdriveps5",
-      "stars": 848,
+      "stars": 850,
       "icon_key": "5d701c1c61554d123621f41fc1ab73c80aab60e4c080e41d1b7b2e4395483e4a"
     },
     {
@@ -4714,7 +4714,7 @@
       "group": "Emulators",
       "sha256": "bee5db90dd10a7b4c7555772edff96125fc91752eb9d1b0ce4c6fb02eaee8195",
       "author": "tsuramatsu1",
-      "stars": 34,
+      "stars": 35,
       "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
     },
     {

@@ -1,8 +1,27 @@
 {
   "name": "PS5 Payloads - Utilities & Tools",
   "icons_url": "payload_icons.json",
-  "updated": "2026-12-31T18:28:49Z",
+  "updated": "2027-01-02T11:09:35Z",
   "payloads": [
+    {
+      "id": "ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "filename": "HomeScreenManager.elf",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/HomeScreenManager.elf",
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
+      "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/HomeScreenManager.elf",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "last_update": "2027-01-02",
+      "added": "2026-12-01T00:00:00Z",
+      "version": "v2.6",
+      "category": "Utilities & Tools",
+      "group": "Utilities",
+      "checksum": "ccaae84900e9bee092530df7345e460b5d6e644a5482877a45ad7d0d0d142eb6",
+      "author": "lazyboy6791",
+      "port": 9797,
+      "stars": 33,
+      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
+    },
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
@@ -19,7 +38,7 @@
       "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
       "author": "xXBneutzerNameXx",
       "port": 9100,
-      "stars": 270,
+      "stars": 274,
       "fw_min": 403,
       "fw_max": 1360,
       "icon_key": "52e6960c4b9ab4fe19c69cfb760f336cc77f90705b677d1221b0dd1f2cd81fc9"
@@ -359,7 +378,7 @@
       "group": "Utilities",
       "checksum": "40bc5bf14856b819a9b4370e0aa659d80cdabd7d76fca3e2b5fa2fed739dc91a",
       "author": "owendswang",
-      "stars": 39,
+      "stars": 40,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -377,7 +396,7 @@
       "group": "Utilities",
       "checksum": "38852d29f9becadc0ec1b014e57097dd18ee3ddb5e91f81cc8bc5295afecb2bd",
       "author": "owendswang",
-      "stars": 39,
+      "stars": 40,
       "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97"
     },
     {
@@ -415,7 +434,7 @@
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "author": "X-F1REBALL-X",
       "port": 6767,
-      "stars": 384,
+      "stars": 385,
       "icon_key": "4f68a0904e3e5c4bf62135736591be0e638ce7645429eca48b3fbd93ee443a58"
     },
     {
@@ -494,25 +513,6 @@
       "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
     },
     {
-      "id": "ps5homescreenmanager",
-      "name": "PS5HomeScreenManager",
-      "filename": "HomeScreenManager.elf",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
-      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
-      "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
-      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "last_update": "2026-12-24",
-      "added": "2026-12-01T00:00:00Z",
-      "version": "v2.5",
-      "category": "Utilities & Tools",
-      "group": "Utilities",
-      "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
-      "author": "lazyboy6791",
-      "port": 9797,
-      "stars": 31,
-      "icon_key": "e17ffcb8d6b93a9540aed20bdb143230710ed14d5800e14546bc436ddb2bd3e5"
-    },
-    {
       "id": "mediaplayerclassicps5",
       "name": "MediaPlayerClassicPS5",
       "filename": "MediaPlayerClassicPS5-v1.7.2.elf",
@@ -545,7 +545,7 @@
       "group": "Utilities",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "author": "corgan2222",
-      "stars": 20,
+      "stars": 22,
       "icon_key": "500e516ffab7f054701aab30fcb068442e0d210d0634e2c2b96d9088f127e809"
     },
     {
@@ -863,7 +863,7 @@
       "group": "Utilities",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "author": "disco-trooper",
-      "stars": 58,
+      "stars": 59,
       "icon_key": "49647d2cbcb88450f4d8791d3f59fad5aa585aabf0aff77ad29523b7c0eee8f5"
     },
     {
@@ -937,7 +937,7 @@
       "group": "Utilities",
       "checksum": "a992f2ae64af06c6273d9baecbc3a5881aa1937d58493c5c7af8bac9870c3ca6",
       "author": "freefelt",
-      "stars": 8,
+      "stars": 9,
       "icon_key": "5f16fabec1630e17047eece369ae7ec2968ab000ae13ea1150ea2aae00ae352f"
     },
     {
@@ -956,7 +956,7 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
       "author": "Euphoric-Dev",
       "port": 8090,
-      "stars": 35,
+      "stars": 36,
       "icon_key": "2a44bff046f3e7ba4dc59fd804bcbfce1e5c88052b0f8a09ef965851a517a49d"
     },
     {
@@ -1125,7 +1125,7 @@
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "author": "eladharels",
       "port": 8060,
-      "stars": 162,
+      "stars": 163,
       "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
     },
     {
@@ -1348,7 +1348,7 @@
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "author": "diegobarbosaa",
       "port": 8095,
-      "stars": 106,
+      "stars": 107,
       "fw_min": 700,
       "fw_max": 1360,
       "icon_key": "75c489a700e293a345d48d7f28e6efa4d2feac5438d153a8a2677a97abad94d1"

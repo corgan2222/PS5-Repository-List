@@ -1040,10 +1040,10 @@
    "PPSA99072/assets/ps5-discord.elf"
   ]
  },
- "https://github.com/abhi245y/spot5/releases/download/v1.2.0/PPSA99061.zip": {
+ "https://github.com/abhi245y/spot5/releases/download/v1.3.0/PPSA99061.zip": {
   "kind": "app",
   "title_id": "PPSA99061",
-  "installed_size": 41046038,
+  "installed_size": 93366436,
   "elfs": [
    "PPSA99061/assets/mdns-helper.elf",
    "PPSA99061/assets/spot5-core.elf"
@@ -1598,14 +1598,16 @@
    "PPSA99403/store-worker.elf"
   ]
  },
- "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/PPSA97979.zip": {
+ "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/PPSA97979.zip": {
   "kind": "app",
   "title_id": "PPSA97979",
-  "installed_size": 4310787,
+  "installed_size": 5687107,
   "elfs": [
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
+ "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/linux_video_conversion.zip": null,
+ "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/video_conversion_tools.zip": null,
  "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/playden-kit-0.54.zip": null,
  "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/playden-ps5-0.15.0-beta.3.zip": {
   "kind": "app",
@@ -1635,13 +1637,13 @@
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-Windows-ARM64.zip": null,
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-macOS-ARM64.zip": null,
  "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/PS5Suite-macOS-x64.zip": null,
- "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/PPSA99874.zip": {
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.352/PPSA99874.zip": {
   "kind": "app",
   "title_id": "PPSA99874",
-  "installed_size": 419721566,
+  "installed_size": 419759785,
   "elfs": []
  },
- "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.348/client348-openal-source-relink.zip": null,
+ "https://github.com/mateo-cogeanu/ProsperoCraft/releases/download/01.000.352/client352-openal-source-relink.zip": null,
  "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/FGG-PlayPods-GUI-homebrew-v0.1.5.zip": {
   "kind": "payloads",
   "installed_size": 339930,
@@ -2094,16 +2096,16 @@
  },
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-Windows-x64.zip": null,
  "https://github.com/smarkyie/NSP-Box/releases/download/v4.0.0/NSP-Box-v4.0.0-source.zip": null,
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86921.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/FAKE86921.zip": {
   "kind": "app",
   "title_id": "FAKE86921",
-  "installed_size": 88143981,
+  "installed_size": 88193229,
   "elfs": []
  },
- "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/FAKE86922.zip": {
+ "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/FAKE86922.zip": {
   "kind": "app",
   "title_id": "FAKE86922",
-  "installed_size": 48584107,
+  "installed_size": 48633355,
   "elfs": []
  },
  "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.87/PPSA86920.zip": {
