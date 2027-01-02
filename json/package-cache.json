@@ -1606,11 +1606,11 @@
    "PPSA97979/assets/HomeScreenManager.elf"
   ]
  },
- "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-kit-0.53.zip": null,
- "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.2/playden-ps5-0.15.0-beta.2.zip": {
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/playden-kit-0.54.zip": null,
+ "https://github.com/leolobato/playden-ps5/releases/download/v0.15.0-beta.3/playden-ps5-0.15.0-beta.3.zip": {
   "kind": "app",
   "title_id": "FAKE77031",
-  "installed_size": 141638029,
+  "installed_size": 141742020,
   "elfs": [
    "FAKE77031/lapy.elf",
    "FAKE77031/self-update-relaunch.elf",
